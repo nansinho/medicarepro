@@ -49,10 +49,13 @@ export default async function AdminUtilisateursPage() {
       },
       now,
     );
+    const meta = (auth?.user_metadata ?? {}) as { first_name?: unknown; last_name?: unknown };
     return {
       id: profile.id,
       email: profile.email,
       displayName: profile.display_name ?? profile.email.split("@")[0],
+      firstName: typeof meta.first_name === "string" ? meta.first_name : "",
+      lastName: typeof meta.last_name === "string" ? meta.last_name : "",
       role: profile.role === "admin" ? "admin" : "editor",
       status,
       inviteExpiresAt,

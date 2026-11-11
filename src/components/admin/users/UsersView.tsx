@@ -5,6 +5,7 @@ import DataTable from "@/components/admin/kit/DataTable";
 import NewMemberForm from "@/components/admin/users/NewMemberForm";
 import MemberRoleSelect from "@/components/admin/users/MemberRoleSelect";
 import MemberRowActions from "@/components/admin/users/MemberRowActions";
+import MemberNameCell from "@/components/admin/users/MemberNameCell";
 import {
   MEMBER_STATUS_LABELS,
   MEMBER_STATUS_VARIANT,
@@ -27,6 +28,9 @@ export type MemberRow = {
   id: string;
   email: string;
   displayName: string;
+  /** Vides tant que le prénom et le nom n'ont pas été saisis. */
+  firstName: string;
+  lastName: string;
   role: "admin" | "editor";
   status: MemberStatus;
   inviteExpiresAt: string | null;
@@ -38,16 +42,6 @@ const dateTimeFmt = new Intl.DateTimeFormat("fr-FR", {
   timeStyle: "short",
   timeZone: "Europe/Paris",
 });
-
-/** Monogramme d'avatar (2 lettres) dérivé du nom affiché. */
-function monogram(name: string): string {
-  const parts = name.split(/[\s._-]+/).filter(Boolean);
-  const letters =
-    parts.length > 1
-      ? `${parts[0][0]}${parts[parts.length - 1][0]}`
-      : (parts[0]?.slice(0, 2) ?? "");
-  return letters.toUpperCase() || "?";
-}
 
 function statusDetail(row: MemberRow): string | null {
   if (row.status === "invited" && row.inviteExpiresAt) {
@@ -73,7 +67,7 @@ export default function UsersView({
     <PageStack>
       <PageHeader
         title="Utilisateurs"
-        description="L'équipe qui gère le site et la facturation : invitations, rôles, accès."
+        description="L'équipe qui gère le site : invitations, rôles, accès."
       />
 
       <PageColumns
@@ -95,6 +89,11 @@ export default function UsersView({
                   « Renvoyer l&apos;invitation » crée un nouveau lien ; l&apos;ancien
                   cesse aussitôt de fonctionner. Le lien s&apos;affiche aussi ici,
                   pour le transmettre par message.
+                </p>
+                <p>
+                  <b className="text-foreground">Un vrai prénom, un vrai nom.</b>{" "}
+                  Ils signent l&apos;invitation et le journal d&apos;audit. Le
+                  crayon à côté d&apos;un membre les corrige à tout moment.
                 </p>
                 <p>
                   <b className="text-foreground">Un rôle change à la reconnexion.</b>{" "}
@@ -161,29 +160,19 @@ export default function UsersView({
                 role: "grow",
                 truncate: true,
                 /* Sans plancher, la troncature écrase la colonne à une
-                   lettre quand le tableau défile sur mobile. */
-                className: "min-w-[240px]",
+                   lettre quand le tableau défile sur mobile. Il garde aussi
+                   la place des deux champs quand on corrige un nom. */
+                className: "min-w-[300px]",
                 title: (m) => m.email,
                 cell: (m) => (
-                  <span className="flex min-w-0 items-center gap-3">
-                    <span
-                      aria-hidden
-                      className="grid size-8 shrink-0 place-items-center rounded-md bg-primary/10 text-[11px] font-semibold text-primary ring-1 ring-inset ring-primary/15"
-                    >
-                      {monogram(m.displayName)}
-                    </span>
-                    <span className="flex min-w-0 flex-col">
-                      <span className="truncate font-medium text-foreground">
-                        {m.displayName}
-                        {m.id === selfId && (
-                          <span className="font-normal text-muted-foreground"> · vous</span>
-                        )}
-                      </span>
-                      <span className="truncate text-xs text-muted-foreground">
-                        {m.email}
-                      </span>
-                    </span>
-                  </span>
+                  <MemberNameCell
+                    userId={m.id}
+                    email={m.email}
+                    displayName={m.displayName}
+                    firstName={m.firstName}
+                    lastName={m.lastName}
+                    isSelf={m.id === selfId}
+                  />
                 ),
               },
               {

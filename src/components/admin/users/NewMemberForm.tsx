@@ -34,7 +34,7 @@ const ROLES: { value: "editor" | "admin"; title: string; text: string }[] = [
   {
     value: "admin",
     title: "Administrateur",
-    text: "Tout, y compris la facturation, les comptes de l'équipe, les réglages et le journal d'audit.",
+    text: "Tout le contenu, plus les comptes de l'équipe, les réglages du site et le journal d'audit.",
   },
 ];
 
@@ -58,7 +58,8 @@ function CopyButton({ value, label = "Copier" }: { value: string; label?: string
 
 export default function NewMemberForm() {
   const [email, setEmail] = useState("");
-  const [name, setName] = useState("");
+  const [firstName, setFirstName] = useState("");
+  const [lastName, setLastName] = useState("");
   const [role, setRole] = useState<"editor" | "admin">("editor");
 
   const [state, action, pending] = useActionState<NewMemberState, FormData>(
@@ -66,7 +67,8 @@ export default function NewMemberForm() {
       const result = await addMember(prev, formData);
       if (result?.ok) {
         setEmail("");
-        setName("");
+        setFirstName("");
+        setLastName("");
         setRole("editor");
       }
       return result;
@@ -74,7 +76,7 @@ export default function NewMemberForm() {
     null,
   );
 
-  const fieldError = (field: "email" | "name") =>
+  const fieldError = (field: "email" | "firstName" | "lastName") =>
     state && !state.ok && state.field === field ? state.error : undefined;
 
   return (
@@ -82,7 +84,46 @@ export default function NewMemberForm() {
       <CardContent className="flex flex-col gap-4">
         <FieldGrid>
           <Field
-            span="@narrow/page:col-span-3 @wide/page:col-span-7"
+            span="@narrow/page:col-span-3 @wide/page:col-span-3"
+            className="justify-start"
+            label="Prénom"
+            htmlFor="member-first-name"
+            required
+            error={fieldError("firstName")}
+          >
+            <Input
+              id="member-first-name"
+              name="firstName"
+              autoComplete="off"
+              placeholder="Prénom"
+              required
+              maxLength={40}
+              value={firstName}
+              onChange={(e) => setFirstName(e.target.value)}
+            />
+          </Field>
+          <Field
+            span="@narrow/page:col-span-3 @wide/page:col-span-3"
+            className="justify-start"
+            label="Nom"
+            htmlFor="member-last-name"
+            required
+            error={fieldError("lastName")}
+          >
+            <Input
+              id="member-last-name"
+              name="lastName"
+              autoComplete="off"
+              placeholder="Nom"
+              required
+              maxLength={40}
+              value={lastName}
+              onChange={(e) => setLastName(e.target.value)}
+            />
+          </Field>
+          <Field
+            span="@narrow/page:col-span-6 @wide/page:col-span-6"
+            className="justify-start"
             label="Email professionnel"
             htmlFor="member-email"
             required
@@ -100,24 +141,6 @@ export default function NewMemberForm() {
               maxLength={180}
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-            />
-          </Field>
-          <Field
-            span="@narrow/page:col-span-3 @wide/page:col-span-5"
-            label="Nom affiché"
-            htmlFor="member-name"
-            optional
-            error={fieldError("name")}
-            hint="Sinon, le début de l'adresse email."
-          >
-            <Input
-              id="member-name"
-              name="name"
-              autoComplete="off"
-              placeholder="Prénom Nom"
-              maxLength={80}
-              value={name}
-              onChange={(e) => setName(e.target.value)}
             />
           </Field>
         </FieldGrid>

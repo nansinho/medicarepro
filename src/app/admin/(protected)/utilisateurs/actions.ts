@@ -44,7 +44,7 @@ export type NewMemberState =
       replaced: boolean;
     }
   | { ok: true; kind: "direct"; email: string; password: string }
-  | { ok: false; field?: "email" | "name"; error: string }
+  | { ok: false; field?: "email" | "firstName" | "lastName"; error: string }
   | null;
 
 export type MemberRowState =
@@ -52,6 +52,39 @@ export type MemberRowState =
   | { ok: false; error: string };
 
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+/* Prénom et nom : de vrais noms, pas un identifiant. Lettres (accents
+   compris), espaces, tirets, points et apostrophes ; 40 caractères au plus. */
+const NAME_MAX = 40;
+const NAME_RE = /^\p{L}[\p{L}\p{M}' ’.-]*$/u;
+
+type PersonName = { firstName: string; lastName: string };
+
+function cleanName(value: unknown): string {
+  return String(value ?? "").trim().replace(/\s+/g, " ");
+}
+
+function nameError(value: string, label: string): string | null {
+  if (!value) return `${label} obligatoire.`;
+  if (value.length > NAME_MAX) return `${NAME_MAX} caractères au plus.`;
+  if (!NAME_RE.test(value)) {
+    return `${label} : lettres, espaces, tirets et apostrophes seulement.`;
+  }
+  return null;
+}
+
+function fullName(name: PersonName): string {
+  return `${name.firstName} ${name.lastName}`;
+}
+
+/** Ce que GoTrue garde sur le compte : le nom affiché et ses deux parties. */
+function nameMetadata(name: PersonName) {
+  return {
+    display_name: fullName(name),
+    first_name: name.firstName,
+    last_name: name.lastName,
+  };
+}
 
 function parseRole(value: unknown): StaffRole {
   return value === "admin" ? "admin" : "editor";
@@ -126,7 +159,7 @@ async function authUser(service: GuardedContext["service"], userId: string) {
  */
 async function issueInvite(
   { staff, service }: GuardedContext,
-  input: { email: string; role: StaffRole; name?: string },
+  input: { email: string; role: StaffRole; name?: PersonName },
 ): Promise<{ userId: string; link: string; emailSent: boolean }> {
   const { data, error } = await service.auth.admin.generateLink({
     type: "invite",
@@ -134,7 +167,7 @@ async function issueInvite(
     options: {
       redirectTo: staffConfirmRedirect(),
       /* Lu par le trigger handle_new_user à la création du profil. */
-      ...(input.name ? { data: { display_name: input.name } } : {}),
+      ...(input.name ? { data: nameMetadata(input.name) } : {}),
     },
   });
   if (error || !data.user) {
@@ -157,7 +190,10 @@ async function issueInvite(
   }
   await service
     .from("profiles")
-    .update({ role: input.role, ...(input.name ? { display_name: input.name } : {}) })
+    .update({
+      role: input.role,
+      ...(input.name ? { display_name: fullName(input.name) } : {}),
+    })
     .eq("id", data.user.id);
 
   const link = staffConfirmUrl(data.properties.hashed_token, "invite", input.email);
@@ -192,16 +228,20 @@ export async function addMember(
     const { staff, service } = ctx;
 
     const email = String(formData.get("email") ?? "").trim().toLowerCase();
-    const name = String(formData.get("name") ?? "").trim();
+    const name: PersonName = {
+      firstName: cleanName(formData.get("firstName")),
+      lastName: cleanName(formData.get("lastName")),
+    };
     const role = parseRole(formData.get("role"));
     const intent = formData.get("intent") === "direct" ? "direct" : "invite";
 
     if (!EMAIL_RE.test(email) || email.length > 180) {
       return { ok: false, field: "email", error: "Adresse email invalide." };
     }
-    if (name.length > 80) {
-      return { ok: false, field: "name", error: "80 caractères au plus." };
-    }
+    const firstNameError = nameError(name.firstName, "Prénom");
+    if (firstNameError) return { ok: false, field: "firstName", error: firstNameError };
+    const lastNameError = nameError(name.lastName, "Nom");
+    if (lastNameError) return { ok: false, field: "lastName", error: lastNameError };
 
     const { data: existing } = await service
       .from("profiles")
@@ -213,7 +253,7 @@ export async function addMember(
       const { userId, link, emailSent } = await issueInvite(ctx, {
         email,
         role,
-        name: name || undefined,
+        name,
       });
       await logAudit({
         action: existing ? "user.invite_resent" : "user.invite",
@@ -241,7 +281,7 @@ export async function addMember(
       password,
       email_confirm: true,
       app_metadata: { role },
-      user_metadata: { display_name: name || email.split("@")[0] },
+      user_metadata: nameMetadata(name),
     });
     if (error || !data.user) {
       throw new ActionError(
@@ -369,6 +409,52 @@ export async function deleteMember(userId: string): Promise<MemberRowState> {
     };
   } catch (err) {
     return { ok: false, error: errorMessage(err, "La suppression a échoué. Réessayez.") };
+  }
+}
+
+/* ------------------------------------------------------------
+   Prénom et nom d'un membre (le sien compris).
+
+   Le nom vit à deux endroits qui doivent rester d'accord : les
+   métadonnées du compte (lues à la connexion, affichées dans la barre
+   du haut) et le miroir profiles (lu par cette liste).
+   ------------------------------------------------------------ */
+
+export async function renameMember(
+  userId: string,
+  firstNameInput: string,
+  lastNameInput: string,
+): Promise<MemberRowState> {
+  try {
+    const { staff, service } = await requireAdminService();
+    const name: PersonName = {
+      firstName: cleanName(firstNameInput),
+      lastName: cleanName(lastNameInput),
+    };
+    const invalid = nameError(name.firstName, "Prénom") ?? nameError(name.lastName, "Nom");
+    if (invalid) return { ok: false, error: invalid };
+
+    const user = await authUser(service, userId);
+    const { error } = await service.auth.admin.updateUserById(userId, {
+      user_metadata: { ...(user.user_metadata ?? {}), ...nameMetadata(name) },
+    });
+    if (error) throw new ActionError(`Enregistrement impossible : ${error.message}`);
+    await service.from("profiles").update({ display_name: fullName(name) }).eq("id", userId);
+
+    await logAudit({
+      action: "user.rename",
+      entityType: "profiles",
+      entityId: userId,
+      diff: { email: user.email, name: fullName(name) },
+      actorId: staff.id,
+      actorEmail: staff.email,
+    });
+
+    /* Le layout aussi : la barre du haut affiche le nom de la personne connectée. */
+    revalidatePath("/admin", "layout");
+    return { ok: true, message: `Nom enregistré : ${fullName(name)}.` };
+  } catch (err) {
+    return { ok: false, error: errorMessage(err, "L'enregistrement a échoué. Réessayez.") };
   }
 }
 
