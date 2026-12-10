@@ -15,7 +15,14 @@ import { getPosts } from "@/lib/cms/posts";
 import { pageMetadata } from "@/lib/cms/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/");
+  const metadata = await pageMetadata("/");
+  return {
+    ...metadata,
+    other: {
+      ...metadata.other,
+      "business-profile-verification": "OLiIX_m-r6hsniRgqz-ZlGwjFcc5FE0440kWQ5jn0eE",
+    },
+  };
 }
 
 /* Pastilles de conformité sous la photo « complet et conforme ». */
