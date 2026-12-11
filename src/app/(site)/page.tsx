@@ -20,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
     ...metadata,
     other: {
       ...metadata.other,
-      "business-profile-verification": "OLiIX_m-r6hsniRgqz-ZlGwjFcc5FE0440kWQ5jn0eE",
+      "business-profile-verification": "k1_vrp6F0TcsugRxqjd8HTh1QqP_y2cvZx2ScKWpZmw",
     },
   };
 }
