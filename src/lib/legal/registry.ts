@@ -64,18 +64,18 @@ export const LEGAL_DOCUMENTS = {
   confidentialite: {
     key: "confidentialite",
     title: "Politique de Confidentialité",
-    version: "2.1",
+    version: "2.2",
     pageHref: "/confidentialite",
-    pdfHref: "/legal/Politique_Confidentialite_MedicarePro_v2.1.pdf",
-    sha256: "f2bd52ef26135809906ccf93c72d15ebc47544630381f70864b621fc7f8844c6",
+    pdfHref: "/legal/Politique_Confidentialite_MedicarePro_v2.2.pdf",
+    sha256: "ea5072d6feeb1514e57b597c4866316813656e3a136b474d0fe8604439193631",
   },
   cookies: {
     key: "cookies",
     title: "Politique de Cookies",
-    version: "2.1",
+    version: "2.2",
     pageHref: "/cookies",
-    pdfHref: "/legal/Politique_Cookies_MedicarePro_v2.1.pdf",
-    sha256: "8b7369e6c70bae7702b58576749c5626ded25c81b2ce5d9f3b5ef6c1f5674e29",
+    pdfHref: "/legal/Politique_Cookies_MedicarePro_v2.2.pdf",
+    sha256: "d7f6334054e31568a143ee3e3ecb86f58a1d16feff4f91126ec42cc6c7fda532",
   },
 } as const satisfies Record<string, LegalDocument>;
 

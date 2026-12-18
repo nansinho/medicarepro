@@ -5,8 +5,8 @@
  *
  * LES PDF OFFICIELS FONT FOI : les documents contractuels sont les PDF
  * versionnés de public/legal/, référencés par src/lib/legal/registry.ts
- * (CGV v2.1, CGU v1.0, DPA v2.1, Confidentialité v2.1, Cookies v2.1 —
- * tous datés de juillet 2026). Les pages ci-dessous ne retranscrivent PAS
+ * (CGV v2.1, CGU v1.0, DPA v2.1 de juillet 2026 ; Confidentialité v2.2 et
+ * Cookies v2.2 de décembre 2026). Les pages ci-dessous ne retranscrivent PAS
  * leur contenu : elles le présentent brièvement (sans valeur contractuelle)
  * et pointent vers le PDF à télécharger. Toute nouvelle version d'un
  * document passe par le registre (nouveau fichier versionné + sha256),
@@ -251,7 +251,7 @@ export const PAGE_CONFIDENTIALITE = {
         type: "page_hero",
         kicker: "Informations légales",
         title: "Politique de confidentialité",
-        lead: "Comment nous protégeons vos données personnelles et de santé, conformément au RGPD — version 2.1 (juillet 2026). Le document officiel PDF fait foi.",
+        lead: "Comment nous protégeons vos données personnelles et de santé, conformément au RGPD, version 2.2 (décembre 2026). Le document officiel PDF fait foi.",
         image: {
           mediaId: null,
           path: "/images/securite/podologue-medicarepro-servers-section1.jpg",
@@ -272,7 +272,7 @@ export const PAGE_CONFIDENTIALITE = {
           ),
           p(
             "Version officielle en vigueur : ",
-            bold(`Version ${LEGAL_DOCUMENTS.confidentialite.version} — Juillet 2026`),
+            bold(`Version ${LEGAL_DOCUMENTS.confidentialite.version} — Décembre 2026`),
             ".",
           ),
           p(
@@ -313,7 +313,7 @@ export const PAGE_CONFIDENTIALITE = {
             ],
             [
               text(
-                "Les cookies, l'absence de transfert hors Union européenne et le contact du délégué à la protection des données (DPO).",
+                "Les cookies, les transferts hors Union européenne (aucun pour les données des patients et des praticiens ; seule la mesure d'audience du site vitrine fait exception) et le contact du délégué à la protection des données (DPO).",
               ),
             ],
           ),
@@ -522,7 +522,7 @@ export const PAGE_COOKIES = {
         type: "page_hero",
         kicker: "Informations légales",
         title: "Politique de Cookies",
-        lead: "Des cookies techniques uniquement, conformément à la directive ePrivacy et aux recommandations de la CNIL — version 2.1 (juillet 2026). Le document officiel PDF fait foi.",
+        lead: "Des cookies techniques, et une mesure d'audience du site uniquement avec votre accord, conformément à la directive ePrivacy et aux recommandations de la CNIL, version 2.2 (décembre 2026). Le document officiel PDF fait foi.",
         image: {
           mediaId: null,
           path: "/images/fonctionnalites/podologue-medicarepro-section-2.jpg",
@@ -539,13 +539,13 @@ export const PAGE_COOKIES = {
           p(
             "La politique de cookies décrit les cookies et le stockage local utilisés par le site medicarepro.fr et le logiciel MediCare Pro, conformément à la directive ePrivacy, à l'article 82 de la loi Informatique et Libertés et aux recommandations de la CNIL. ",
             bold(
-              "MediCare Pro utilise exclusivement des cookies techniques",
+              "Le logiciel MediCare Pro n'utilise que des cookies techniques",
             ),
-            " : aucun cookie publicitaire, analytique ou de traçage n'est déposé.",
+            " ; sur le site vitrine, la mesure d'audience (Google Analytics) n'est activée qu'avec votre accord. Aucun cookie publicitaire ou de traçage n'est déposé.",
           ),
           p(
             "Version officielle en vigueur : ",
-            bold(`Version ${LEGAL_DOCUMENTS.cookies.version} — Juillet 2026`),
+            bold(`Version ${LEGAL_DOCUMENTS.cookies.version} — Décembre 2026`),
             ".",
           ),
           p(
@@ -566,17 +566,17 @@ export const PAGE_COOKIES = {
             ],
             [
               text(
-                "La liste des cookies techniques utilisés (session, authentification, sécurité, préférences) et leurs finalités.",
+                "La liste des cookies utilisés : cookies techniques (session, authentification, sécurité, préférences) et cookies de mesure d'audience du site vitrine.",
               ),
             ],
             [
               text(
-                "La base légale : des cookies strictement nécessaires, exemptés de consentement préalable.",
+                "La base légale : exemption de consentement pour les cookies techniques, consentement préalable pour la mesure d'audience.",
               ),
             ],
             [
               text(
-                "La gestion des cookies depuis le navigateur et les mesures de sécurité appliquées.",
+                "La gestion de vos choix (lien « Gérer les cookies » en bas de chaque page, réglages du navigateur) et les mesures de sécurité appliquées.",
               ),
             ],
           ),

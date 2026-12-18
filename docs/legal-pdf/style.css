@@ -1,0 +1,94 @@
+/* En-tête et pied de page : gabarits passés à Page.printToPDF (render.mjs). */
+@page {
+  size: A4;
+  margin: 23mm 24mm 22mm 24mm;
+}
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+body {
+  margin: 0;
+  font-family: Cambria, "Cambria Math", serif;
+  font-size: 10.6pt;
+  line-height: 1.45;
+  color: #22262e;
+  /* Cambria compose « î » en i sans point + accent : sans ccmp, le texte
+     du PDF reste copiable et cherchable. */
+  font-feature-settings: "ccmp" 0;
+}
+
+.cover {
+  background: #1f3a8a;
+  color: #fff;
+  padding: 5.5mm 7mm 5mm;
+  margin: 0 0 7mm;
+}
+.cover .kicker {
+  font-family: Montserrat, sans-serif;
+  font-size: 7pt;
+  letter-spacing: 0.32em;
+  color: #c7d2f0;
+  margin: 0 0 1.2mm;
+}
+.cover h1 {
+  font-family: Montserrat, sans-serif;
+  font-size: 19.5pt;
+  line-height: 1.2;
+  margin: 0 0 1.5mm;
+}
+.cover .sub { font-size: 11pt; color: #c7d2f0; margin: 0; }
+
+p { margin: 0 0 2.4mm; text-align: justify; }
+
+h2 {
+  font-family: Montserrat, sans-serif;
+  font-size: 14.5pt;
+  color: #1f3a8a;
+  margin: 6.5mm 0 2.6mm;
+  padding-bottom: 1.4mm;
+  border-bottom: 2px solid #1a9a86;
+  break-after: avoid;
+}
+h3 {
+  font-size: 10.8pt;
+  color: #1f3a8a;
+  margin: 3.5mm 0 1mm;
+  break-after: avoid;
+}
+
+ul { margin: 0 0 2.4mm; padding-left: 6mm; }
+li { font-size: 9.8pt; margin: 0 0 1mm; }
+li::marker { color: #1a9a86; }
+
+table {
+  width: calc(100% - 4mm);
+  border-collapse: collapse;
+  margin: 1mm 0 3mm;
+  font-size: 10.2pt;
+  line-height: 1.35;
+}
+tr { break-inside: avoid; }
+th {
+  background: #1f3a8a;
+  color: #fff;
+  text-align: left;
+  padding: 1.8mm 2.6mm;
+  border: 0.6pt solid #1f3a8a;
+}
+td {
+  padding: 1.3mm 2.6mm;
+  border: 0.6pt solid #dfe5ef;
+  vertical-align: middle;
+}
+table.grid tbody tr:nth-child(even) td { background: #f6f8fc; }
+table.grid td:first-child { font-weight: bold; }
+table.kv td:first-child {
+  width: 34%;
+  background: #eef2fa;
+  color: #1f3a8a;
+  font-weight: bold;
+}
+table.kv td { text-align: left; }
+
+.end { font-size: 8pt; font-style: italic; color: #6b7280; margin-top: 6mm; }
+.keep { break-inside: avoid; }

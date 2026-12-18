@@ -289,7 +289,7 @@ export const SEO_DEFAULTS = {
   "/cookies": {
     title: "Politique de Cookies",
     description:
-      "Politique de cookies de MediCare Pro : cookies techniques uniquement, sans traceur publicitaire ni analytique, conformément à la directive ePrivacy et à la CNIL.",
+      "Politique de cookies de MediCare Pro : cookies techniques, et mesure d'audience du site uniquement avec votre accord, conformément à la directive ePrivacy et à la CNIL.",
     canonical: "/cookies",
     sitemapPriority: 0.2,
     sitemapChangefreq: "yearly",
