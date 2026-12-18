@@ -14,9 +14,9 @@
  *
  * Identité de l'éditeur : MEDICARE PRO, SAS au capital de 1 000 €,
  * 340 chemin du plan marseillais, 13320 Bouc-Bel-Air, SIRET
- * 102 034 121 00016, RCS Aix-en-Provence 102 034 121. Les marqueurs
- * [À COMPLÉTER : …] restants (mentions légales) sont conservés en texte
- * brut (sources : onglet Réglages > Légal du back-office, plus tard).
+ * 102 034 121 00016, RCS Aix-en-Provence 102 034 121, TVA FR57102034121
+ * (vérifiée sur VIES le 18/12/2026). Directeur de la publication : Nicolas
+ * Devaux, président de la SAS (registre national des entreprises).
  */
 import type { ManagedPageContent } from "@/lib/cms/sections.schema";
 import { LEGAL_DOCUMENTS } from "@/lib/legal/registry";
@@ -201,7 +201,7 @@ export const PAGE_MENTIONS = {
             ", société par actions simplifiée (SAS) au capital de 1 000 €, immatriculée au RCS d'Aix-en-Provence sous le numéro 102 034 121 (SIRET 102 034 121 00016), dont le siège social est situé 340 chemin du plan marseillais, 13320 Bouc-Bel-Air, France.",
           ),
           p(
-            "Numéro de TVA intracommunautaire : [À COMPLÉTER]. Directeur de la publication : [À COMPLÉTER : nom du dirigeant].",
+            "Numéro de TVA intracommunautaire : FR57102034121. Directeur de la publication : Nicolas Devaux, président.",
           ),
           p(
             "Contact : ",
