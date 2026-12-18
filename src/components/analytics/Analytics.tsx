@@ -68,16 +68,19 @@ export default function Analytics({ gaId }: { gaId?: string }) {
   }, []);
 
   const granted = Boolean(gaId && consent?.analytics);
+  const tracked = isTrackedPath(pathname);
 
   /* Retrait (ou rétablissement) du consentement sur une page où le traceur
-     est déjà chargé : on coupe l'envoi et on efface les cookies. */
+     est déjà chargé : on coupe l'envoi et on efface les cookies. Le traceur
+     chargé sur le site reste en mémoire si l'on passe ensuite (bouton
+     Retour) vers le back office ou l'espace abonné : l'envoi y est coupé. */
   useEffect(() => {
     if (!gaId || consent === undefined) return;
     const flag = `ga-disable-${gaId}` as const;
-    (window as unknown as Record<string, boolean>)[flag] = !granted;
+    (window as unknown as Record<string, boolean>)[flag] = !granted || !tracked;
     window.gtag?.("consent", "update", { analytics_storage: granted ? "granted" : "denied" });
     if (!granted) clearAnalyticsCookies();
-  }, [gaId, granted, consent]);
+  }, [gaId, granted, consent, tracked]);
 
   /* Clics vers l'inscription, la connexion, le contact, la langue. */
   useEffect(() => {
@@ -105,7 +108,7 @@ export default function Analytics({ gaId }: { gaId?: string }) {
     setSettingsOpen(false);
   }, []);
 
-  if (!gaId || !isTrackedPath(pathname)) return null;
+  if (!gaId || !tracked) return null;
 
   const locale = splitLocale(pathname).locale;
 

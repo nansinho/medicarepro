@@ -1952,7 +1952,7 @@
                       "type": "text"
                     },
                     {
-                      "text": "Version 2.1 — Juillet 2026",
+                      "text": "Version 2.2 — Décembre 2026",
                       "type": "text",
                       "marks": [
                         {
@@ -1983,13 +1983,13 @@
                       "type": "text"
                     },
                     {
-                      "text": "télécharger la politique de confidentialité (PDF, version 2.1)",
+                      "text": "télécharger la politique de confidentialité (PDF, version 2.2)",
                       "type": "text",
                       "marks": [
                         {
                           "type": "link",
                           "attrs": {
-                            "href": "/legal/Politique_Confidentialite_MedicarePro_v2.1.pdf"
+                            "href": "/legal/Politique_Confidentialite_MedicarePro_v2.2.pdf"
                           }
                         }
                       ]
@@ -2092,7 +2092,7 @@
                           "type": "paragraph",
                           "content": [
                             {
-                              "text": "Les cookies, l'absence de transfert hors Union européenne et le contact du délégué à la protection des données (DPO).",
+                              "text": "Les cookies, les transferts hors Union européenne (aucun pour les données des patients et des praticiens ; seule la mesure d'audience du site vitrine fait exception) et le contact du délégué à la protection des données (DPO).",
                               "type": "text"
                             }
                           ]
@@ -2938,7 +2938,7 @@
             "type": "page_hero",
             "kicker": "Informations légales",
             "title": "Politique de Cookies",
-            "lead": "Des cookies techniques uniquement, conformément à la directive ePrivacy et aux recommandations de la CNIL — version 2.1 (juillet 2026). Le document officiel PDF fait foi.",
+            "lead": "Des cookies techniques, et une mesure d'audience du site uniquement avec votre accord, conformément à la directive ePrivacy et aux recommandations de la CNIL, version 2.2 (décembre 2026). Le document officiel PDF fait foi.",
             "image": {
               "mediaId": null,
               "path": "/images/fonctionnalites/podologue-medicarepro-section-2.jpg",
@@ -2968,11 +2968,11 @@
                           "type": "bold"
                         }
                       ],
-                      "text": "MediCare Pro utilise exclusivement des cookies techniques"
+                      "text": "Le logiciel MediCare Pro n'utilise que des cookies techniques"
                     },
                     {
                       "type": "text",
-                      "text": " : aucun cookie publicitaire, analytique ou de traçage n'est déposé."
+                      "text": " ; sur le site vitrine, la mesure d'audience (Google Analytics) n'est activée qu'avec votre accord. Aucun cookie publicitaire ou de traçage n'est déposé."
                     }
                   ]
                 },
@@ -2990,7 +2990,7 @@
                           "type": "bold"
                         }
                       ],
-                      "text": "Version 2.1 — Juillet 2026"
+                      "text": "Version 2.2 — Décembre 2026"
                     },
                     {
                       "type": "text",
@@ -3020,11 +3020,11 @@
                         {
                           "type": "link",
                           "attrs": {
-                            "href": "/legal/Politique_Cookies_MedicarePro_v2.1.pdf"
+                            "href": "/legal/Politique_Cookies_MedicarePro_v2.2.pdf"
                           }
                         }
                       ],
-                      "text": "télécharger la politique de cookies (PDF, version 2.1)"
+                      "text": "télécharger la politique de cookies (PDF, version 2.2)"
                     },
                     {
                       "type": "text",
@@ -3069,7 +3069,7 @@
                           "content": [
                             {
                               "type": "text",
-                              "text": "La liste des cookies techniques utilisés (session, authentification, sécurité, préférences) et leurs finalités."
+                              "text": "La liste des cookies utilisés : cookies techniques (session, authentification, sécurité, préférences) et cookies de mesure d'audience du site vitrine."
                             }
                           ]
                         }
@@ -3083,7 +3083,7 @@
                           "content": [
                             {
                               "type": "text",
-                              "text": "La base légale : des cookies strictement nécessaires, exemptés de consentement préalable."
+                              "text": "La base légale : exemption de consentement pour les cookies techniques, consentement préalable pour la mesure d'audience."
                             }
                           ]
                         }
@@ -3097,7 +3097,7 @@
                           "content": [
                             {
                               "type": "text",
-                              "text": "La gestion des cookies depuis le navigateur et les mesures de sécurité appliquées."
+                              "text": "La gestion de vos choix (lien « Gérer les cookies » en bas de chaque page, réglages du navigateur) et les mesures de sécurité appliquées."
                             }
                           ]
                         }
@@ -3662,7 +3662,7 @@
     },
     "/cookies": {
       "title": "Politique de Cookies",
-      "description": "Politique de cookies de MediCare Pro : cookies techniques uniquement, sans traceur publicitaire ni analytique, conformément à la directive ePrivacy et à la CNIL."
+      "description": "Politique de cookies de MediCare Pro : cookies techniques, et mesure d'audience du site uniquement avec votre accord, conformément à la directive ePrivacy et à la CNIL."
     }
   },
   "footer": {
