@@ -18,7 +18,14 @@ import { getRequestLocale, getUi } from "@/i18n/server";
 import type { Ui } from "@/i18n/ui";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/");
+  const metadata = await pageMetadata("/");
+  return {
+    ...metadata,
+    other: {
+      ...metadata.other,
+      "business-profile-verification": "k1_vrp6F0TcsugRxqjd8HTh1QqP_y2cvZx2ScKWpZmw",
+    },
+  };
 }
 
 /* Pastilles de conformité sous la photo « complet et conforme ». */
