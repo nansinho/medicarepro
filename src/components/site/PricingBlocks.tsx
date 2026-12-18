@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
-import { formatPrice } from "@/components/cms/format";
 import { registerUrl } from "@/lib/appLinks";
+import { formatMoney, formatNumber } from "@/i18n/format";
+import { getRequestLocale, getUi, lp } from "@/i18n/server";
 import type { PricingExample, PricingPlan, SectionContentOf } from "@/lib/cms/sections.schema";
 import { Btn, StarList, fr, rich } from "./Kit";
 import { Icon } from "./icon";
@@ -14,6 +15,9 @@ import b from "./blocks.module.css";
    formule présélectionnée (registerUrl).
    ============================================================ */
 
+/** Prix en euros dans la langue de la page. */
+const euros = (value: number) => formatMoney(value, getRequestLocale());
+
 export function PlansBlock({ plans }: { plans: PricingPlan[] }) {
   /* La formule mise en avant passe en premier. */
   const ordered = [...plans].sort((a, c) => Number(Boolean(c.featured)) - Number(Boolean(a.featured)));
@@ -25,7 +29,7 @@ export function PlansBlock({ plans }: { plans: PricingPlan[] }) {
           <h3>{plan.name}</h3>
           <p className={b.planSub}>{plan.sub}</p>
           <div className={b.planPrice}>
-            <b>{formatPrice(plan.price)}&nbsp;€</b>
+            <b>{euros(plan.price)}</b>
             <span>{plan.unit}</span>
           </div>
           <p className={b.planSecondary}>{fr(plan.secondary)}</p>
@@ -73,8 +77,8 @@ export function ExamplesTable({
             {rows.map((row) => (
               <tr key={row.config}>
                 <td>{row.config}</td>
-                <td className={b.num}>{formatPrice(row.monthly)}&nbsp;€</td>
-                <td className={b.num}>{formatPrice(row.yearly)}&nbsp;€</td>
+                <td className={b.num}>{euros(row.monthly)}</td>
+                <td className={b.num}>{euros(row.yearly)}</td>
               </tr>
             ))}
           </tbody>
@@ -96,7 +100,8 @@ export function SavingsBlock({ content }: { content: SectionContentOf<"savings_c
           <span>{before.label}</span>
           <div className={`${b.bar} ${b.barA}`}>
             <i style={{ width: "100%" }}>
-              {formatPrice(before.price)}&nbsp;€{before.priceNote ?? ""}
+              {euros(before.price)}
+              {before.priceNote ?? ""}
             </i>
           </div>
         </div>
@@ -105,7 +110,8 @@ export function SavingsBlock({ content }: { content: SectionContentOf<"savings_c
           <div className={`${b.bar} ${b.barB}`}>
             <i style={{ width: `${ratio}%` } as CSSProperties}>
               <em>
-                {formatPrice(after.price)}&nbsp;€{after.priceNote ?? ""}
+                {euros(after.price)}
+                {after.priceNote ?? ""}
               </em>
             </i>
           </div>
@@ -117,7 +123,9 @@ export function SavingsBlock({ content }: { content: SectionContentOf<"savings_c
           <div className={b.cmpStats}>
             {content.stats.map((s) => (
               <div key={s.label} className={b.statCard} data-rv-kit="">
-                <b>{s.value}</b>
+                <b>
+                  <bdi dir="ltr">{s.value}</bdi>
+                </b>
                 <span>{fr(s.label)}</span>
               </div>
             ))}
@@ -143,6 +151,7 @@ export function SavingsBlock({ content }: { content: SectionContentOf<"savings_c
 /** Variante détaillée : les outils remplacés, un par un, face à MediCare Pro. */
 function SavingsDetail({ content }: { content: SectionContentOf<"savings_compare"> }) {
   const { before, after } = content;
+  const ui = getUi();
   const cols = Math.min(content.stats.length, 3);
   return (
     <>
@@ -157,9 +166,10 @@ function SavingsDetail({ content }: { content: SectionContentOf<"savings_compare
             </div>
           ))}
           <div className={b.vsTotal}>
-            <span>{before.totalLabel ?? "Total"}</span>
+            <span>{before.totalLabel ?? ui.common.total}</span>
             <b>
-              {formatPrice(before.price)}&nbsp;€{before.priceNote ?? ""}
+              {euros(before.price)}
+              {before.priceNote ?? ""}
             </b>
           </div>
         </div>
@@ -167,13 +177,13 @@ function SavingsDetail({ content }: { content: SectionContentOf<"savings_compare
           {after.badge && <span className={b.vsBadge}>{after.badge}</span>}
           <h3>{after.label}</h3>
           <div className={b.vsPrice}>
-            <b>{formatPrice(after.price)}&nbsp;€</b>
+            <b>{euros(after.price)}</b>
             <span>{after.priceNote ?? ""}</span>
           </div>
           {after.points && <StarList items={after.points} color="var(--brand-teal)" />}
           <div style={{ marginTop: 26 }}>
-            <Btn href="/tarifs" variant="primary" size="lg">
-              Voir les tarifs
+            <Btn href={lp("/tarifs")} variant="primary" size="lg">
+              {ui.common.seePricing}
             </Btn>
           </div>
         </div>
@@ -184,8 +194,10 @@ function SavingsDetail({ content }: { content: SectionContentOf<"savings_compare
           {content.stats.map((s) => (
             <div key={s.label} className={b.statCard} data-rv-kit="">
               <b>
-                {s.value ??
-                  `${s.prefix ?? ""}${new Intl.NumberFormat("fr-FR").format(s.to ?? 0)}${s.suffix ?? ""}`}
+                <bdi dir="ltr">
+                  {s.value ??
+                    `${s.prefix ?? ""}${formatNumber(s.to ?? 0, getRequestLocale())}${s.suffix ?? ""}`}
+                </bdi>
               </b>
               <span>{fr(s.label)}</span>
             </div>

@@ -1,0 +1,142 @@
+{
+  "common": {
+    "home": "الرئيسية",
+    "breadcrumbAria": "مسار التنقّل",
+    "learnMore": "اعرف المزيد",
+    "requestDemo": "اطلب عرضًا توضيحيًا",
+    "contactUs": "تواصل معنا",
+    "seeFurther": "لمعرفة المزيد",
+    "seePricing": "عرض الأسعار",
+    "allAdvantages": "جميع المزايا",
+    "askQuestion": "اطرح سؤالًا",
+    "howItWorks": "كيف يعمل",
+    "total": "الإجمالي"
+  },
+  "header": {
+    "homeAria": "{name}، الصفحة الرئيسية",
+    "navAria": "التنقّل الرئيسي",
+    "seeAll": "عرض الكل",
+    "demoKicker": "عرض توضيحي",
+    "demoTitle": "شاهدوا MediCare Pro أثناء العمل",
+    "demoText": "يقدّم لكم أحد المستشارين البرنامج ويجيب عن أسئلتكم.",
+    "orCall": "أو على الرقم {phone}",
+    "searchAria": "البحث في الموقع",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "mobileNavAria": "قائمة الهاتف",
+    "languageLabel": "اللغة",
+    "languageAria": "اختيار لغة الموقع، اللغة الحالية: {name}"
+  },
+  "promo": {
+    "regionAria": "العرض الحالي",
+    "more": "اعرف المزيد"
+  },
+  "crumbs": {
+    "/fonctionnalites": "الميزات",
+    "/bilans": "تقييمات القدم",
+    "/avantages": "المزايا",
+    "/tarifs": "الأسعار",
+    "/securite": "الأمان وHDS",
+    "/a-propos": "من نحن؟",
+    "/contact": "اتصل بنا",
+    "/mentions-legales": "الإشعارات القانونية",
+    "/confidentialite": "سياسة الخصوصية",
+    "/cgu": "شروط الاستخدام العامة",
+    "/cgv": "الشروط العامة للبيع",
+    "/dpa": "اتفاقية معالجة البيانات",
+    "/cookies": "سياسة ملفات تعريف الارتباط"
+  },
+  "legal": {
+    "notice": "هذه الترجمة مقدّمة لأغراض إعلامية. والنسخة الفرنسية من الوثيقة وحدها هي المرجع المعتمد.",
+    "noticeLink": "قراءة النسخة الفرنسية"
+  },
+  "faq": {
+    "title": "الأسئلة الشائعة",
+    "helpTitle": "لم تجدوا إجابتكم؟",
+    "helpText": "يجيبكم فريقنا عبر الهاتف أو البريد الإلكتروني."
+  },
+  "blog": {
+    "allPosts": "جميع المقالات"
+  },
+  "reviews": {
+    "soonTitle": "قريبًا، الآراء الأولى",
+    "soonText": "يستقبل MediCare Pro عياداته الأولى. وستُنشر هنا قريبًا جدًا آراء أخصائيي علاج القدم الذين يستخدمونه."
+  },
+  "form": {
+    "name": "الاسم الكامل",
+    "email": "البريد الإلكتروني المهني",
+    "emailPlaceholder": "name@clinic.com",
+    "phone": "الهاتف",
+    "phonePlaceholder": "06 00 00 00 00",
+    "practitioners": "عدد الممارسين",
+    "practitioners1": "ممارس واحد",
+    "practitioners2": "من 2 إلى 3 ممارسين",
+    "practitioners4": "4 ممارسين أو أكثر",
+    "message": "رسالتكم",
+    "messagePlaceholder": "حدّثونا عن عيادتكم…",
+    "honeypot": "لا تملأ هذا الحقل",
+    "sending": "جارٍ الإرسال…",
+    "error": "تعذّر الإرسال. أعيدوا المحاولة أو راسلونا مباشرة."
+  },
+  "footer": {
+    "homeAria": "MediCare Pro، الصفحة الرئيسية",
+    "socialAria": "MediCare Pro على {network}",
+    "contactHeading": "اتصل بنا",
+    "citiesHeading": "البرنامج في مدينتكم",
+    "cityLink": "برنامج علاج القدم في {city}",
+    "legalAria": "معلومات قانونية",
+    "languagesAria": "لغات الموقع"
+  },
+  "social": {
+    "railAria": "MediCare Pro على شبكات التواصل الاجتماعي",
+    "newTab": "{network} (علامة تبويب جديدة)"
+  },
+  "search": {
+    "dialogAria": "البحث في الموقع",
+    "placeholder": "ابحثوا عن صفحة، أو مقال، أو سؤال…",
+    "inputAria": "بحث",
+    "recent": "عمليات البحث الأخيرة",
+    "quick": "وصول سريع",
+    "unavailable": "البحث غير متاح مؤقتًا.",
+    "loading": "جارٍ التحميل…",
+    "noResults": "لا توجد نتائج لـ «{query}»",
+    "navigate": "للتنقّل",
+    "enterKey": "Enter",
+    "open": "للفتح",
+    "escKey": "Esc",
+    "close": "للإغلاق",
+    "typePage": "صفحة",
+    "typeArticle": "مقال",
+    "quickLinks": {
+      "/fonctionnalites": "الميزات",
+      "/bilans": "التقييمات",
+      "/tarifs": "الأسعار",
+      "/securite": "الأمان",
+      "/contact": "اتصل بنا"
+    },
+    "shortcut": "لفتح البحث",
+    "clear": "مسح"
+  },
+  "notFound": {
+    "title": "هذه الصفحة غير موجودة",
+    "sub": "ربما تغيّر عنوانها.",
+    "text": "عودوا إلى الصفحة الرئيسية أو اختاروا قسمًا أدناه.",
+    "home": "العودة إلى الرئيسية",
+    "contact": "تواصل معنا",
+    "links": {
+      "/fonctionnalites": "الميزات",
+      "/bilans": "تقييمات القدم",
+      "/tarifs": "الأسعار",
+      "/blog": "المدونة"
+    }
+  },
+  "home": {
+    "compliance": {
+      "hds": "HDS",
+      "rgpd": "GDPR",
+      "eidas": "eIDAS",
+      "vitale": "Carte Vitale · ApCV",
+      "fec": "تصدير FEC"
+    }
+  }
+}

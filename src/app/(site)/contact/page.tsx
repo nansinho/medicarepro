@@ -8,6 +8,7 @@ import { Icon } from "@/components/site/icon";
 import { ACCENTS, CYCLE } from "@/components/site/palette";
 import { getPageSections, pick } from "@/lib/cms/pages";
 import { pageMetadata } from "@/lib/cms/seo";
+import { getUi, lp } from "@/i18n/server";
 import f from "@/components/site/form.module.css";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -20,14 +21,15 @@ export default async function ContactPage() {
   const channels = pick(sections, "channels", "contact_channels");
   const steps = pick(sections, "steps", "contact_steps");
   const crossLinks = pick(sections, "cross_links", "cross_links");
+  const ui = getUi();
 
   return (
     <>
       <PageHead
         content={hero}
         crumbs={[
-          { label: "Accueil", href: "/" },
-          { label: "Contact", href: "/contact" },
+          { label: ui.common.home, href: lp("/") },
+          { label: ui.crumbs["/contact"], href: lp("/contact") },
         ]}
         textOnly
       />
@@ -48,7 +50,10 @@ export default async function ContactPage() {
                     </span>
                     <span>
                       <b>{ch.title}</b>
-                      <span>{ch.value}</span>
+                      {/* Adresse et numéro gardent leur sens de lecture en arabe. */}
+                      <span dir={/^[\d\s+().-]+$|@/.test(ch.value) ? "ltr" : undefined}>
+                        {ch.value}
+                      </span>
                       <small>{ch.note}</small>
                     </span>
                   </>

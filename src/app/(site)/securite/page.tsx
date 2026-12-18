@@ -6,6 +6,7 @@ import { CtaBlock, IconCards, ShowcaseSplit, StatsBlock } from "@/components/sit
 import { CardFrame } from "@/components/site/Visuals";
 import { getPageSections, pick } from "@/lib/cms/pages";
 import { pageMetadata } from "@/lib/cms/seo";
+import { getUi, lp } from "@/i18n/server";
 
 export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/securite");
@@ -24,14 +25,15 @@ export default async function SecuritePage() {
   const host = pick(sections, "host", "host_band");
   const portal = pick(sections, "portal", "portal_cards");
   const cta = pick(sections, "cta", "cta_panel");
+  const ui = getUi();
 
   return (
     <>
       <PageHead
         content={hero}
         crumbs={[
-          { label: "Accueil", href: "/" },
-          { label: "Sécurité et HDS", href: "/securite" },
+          { label: ui.common.home, href: lp("/") },
+          { label: ui.crumbs["/securite"], href: lp("/securite") },
         ]}
         variant={4}
       />
@@ -73,7 +75,7 @@ export default async function SecuritePage() {
           text={host.text}
           items={host.points}
           starColor="var(--brand-indigo)"
-          cta={{ label: "Poser une question", href: "/contact" }}
+          cta={{ label: ui.common.askQuestion, href: lp("/contact") }}
         />
       </Section>
 

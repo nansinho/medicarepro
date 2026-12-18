@@ -13,26 +13,34 @@ import { getPageSections, pick } from "@/lib/cms/pages";
 import { getFaqItems } from "@/lib/cms/collections";
 import { getPosts } from "@/lib/cms/posts";
 import { pageMetadata } from "@/lib/cms/seo";
+import { DEFAULT_LOCALE } from "@/i18n/config";
+import { getRequestLocale, getUi } from "@/i18n/server";
+import type { Ui } from "@/i18n/ui";
 
 export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/");
 }
 
 /* Pastilles de conformité sous la photo « complet et conforme ». */
-const COMPLIANCE = [
-  { label: "HDS", color: "var(--brand-indigo)", icon: <ShieldCheck aria-hidden="true" /> },
-  { label: "RGPD", color: "var(--brand-green-ink)", icon: <Lock aria-hidden="true" /> },
-  { label: "eIDAS", color: "var(--brand-violet)", icon: <FileSignature aria-hidden="true" /> },
-  { label: "Carte Vitale · ApCV", color: "var(--brand-teal-ink)", icon: <Invoice aria-hidden="true" /> },
-  { label: "Export FEC", color: "var(--brand-amber-ink)", icon: <Calculator aria-hidden="true" /> },
-];
+function compliance(t: Ui["home"]["compliance"]) {
+  return [
+    { label: t.hds, color: "var(--brand-indigo)", icon: <ShieldCheck aria-hidden="true" /> },
+    { label: t.rgpd, color: "var(--brand-green-ink)", icon: <Lock aria-hidden="true" /> },
+    { label: t.eidas, color: "var(--brand-violet)", icon: <FileSignature aria-hidden="true" /> },
+    { label: t.vitale, color: "var(--brand-teal-ink)", icon: <Invoice aria-hidden="true" /> },
+    { label: t.fec, color: "var(--brand-amber-ink)", icon: <Calculator aria-hidden="true" /> },
+  ];
+}
 
 export default async function Home() {
+  /* Le blog n'existe qu'en français : ailleurs, pas d'aperçu des articles. */
+  const french = getRequestLocale() === DEFAULT_LOCALE;
   const [sections, faqItems, posts] = await Promise.all([
     getPageSections("/"),
     getFaqItems(),
-    getPosts(),
+    french ? getPosts() : Promise.resolve([]),
   ]);
+  const ui = getUi();
   const hero = pick(sections, "hero_split", "page_hero");
   const essentials = pick(sections, "essentials", "essentials");
   const complete = pick(sections, "complete", "showcase");
@@ -55,7 +63,7 @@ export default async function Home() {
         <ShowcaseSplit
           content={complete}
           variant={0}
-          visualAfter={<Badges items={COMPLIANCE} />}
+          visualAfter={<Badges items={compliance(ui.home.compliance)} />}
         />
       </Section>
 

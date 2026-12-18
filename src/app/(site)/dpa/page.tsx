@@ -7,5 +7,5 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function DpaPage() {
-  return <LegalPage slug="/dpa" label="Accord de traitement des données" />;
+  return <LegalPage slug="/dpa" />;
 }

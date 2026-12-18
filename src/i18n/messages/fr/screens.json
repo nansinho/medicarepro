@@ -1,0 +1,480 @@
+{
+  "common": {
+    "monthInitials": ["J", "F", "M", "A", "M", "J", "J", "A", "S"],
+    "steps": {
+      "impression": "Empreinte",
+      "manufacturing": "Fabrication",
+      "delivery": "Délivrance",
+      "check": "Contrôle"
+    }
+  },
+  "side": {
+    "items": {
+      "dashboard": "Tableau de bord",
+      "agenda": "Agenda",
+      "patients": "Patients",
+      "bilans": "Bilans",
+      "orthoses": "Orthèses",
+      "billing": "Facturation",
+      "accounting": "Comptabilité",
+      "messages": "Messagerie"
+    },
+    "footer": "Cabinet · 2 praticiens",
+    "initials": "CP"
+  },
+  "phone": {
+    "greeting": "Bonjour Mme D.",
+    "appointmentLabel": "Rendez-vous",
+    "appointmentDate": "Mer. 30 sept · 09:00",
+    "appointmentType": "Bilan de suivi",
+    "insolesLabel": "Mes semelles",
+    "insolesDelivered": "Délivrées le 14/09",
+    "insolesCheck": "Contrôle le 14/10",
+    "cta": "Prendre rendez-vous"
+  },
+  "agenda": {
+    "url": "app.medicarepro.fr/agenda",
+    "title": "Agenda",
+    "sub": "Semaine du 28 septembre · 2 praticiens",
+    "weekView": "Semaine",
+    "newAppointment": "Rendez-vous",
+    "days": [
+      { "name": "Lun", "num": "28" },
+      { "name": "Mar", "num": "29" },
+      { "name": "Mer", "num": "30" },
+      { "name": "Jeu", "num": "1" },
+      { "name": "Ven", "num": "2" }
+    ],
+    "week": [
+      [
+        { "title": "Soin de pédicurie", "who": "Patient A." },
+        { "title": "Bilan postural", "who": "M. B." },
+        { "title": "Soin" },
+        { "title": "Essayage orthèses", "who": "M. R." }
+      ],
+      [{ "title": "Tournée à domicile", "who": "4 patients · tablette" }],
+      [
+        { "title": "Bilan diabétique", "who": "Mme D." },
+        { "title": "Soin" },
+        { "title": "Soin" },
+        { "title": "Moulage orthèses", "who": "Patient C." }
+      ],
+      [
+        { "title": "Soin" },
+        { "title": "Bilan sport", "who": "M. L." },
+        { "title": "Bilan pédiatrie", "who": "Enfant E." },
+        { "title": "Soin" }
+      ],
+      [
+        { "title": "Soin de pédicurie", "who": "Patient F." },
+        { "title": "Délivrance orthèses", "who": "M. R." },
+        { "title": "Soins à domicile", "who": "2 patients" }
+      ]
+    ],
+    "legend": {
+      "care": "Soins",
+      "bilans": "Bilans",
+      "orthoses": "Orthèses",
+      "home": "Domicile",
+      "reminders": "Rappels J-2 envoyés"
+    }
+  },
+  "bilan": {
+    "url": "app.medicarepro.fr/patients/mme-d/bilans/diabetique",
+    "title": "Bilan pied diabétique",
+    "sub": "Mme D. · 67 ans · diabète de type 2 · bilan de suivi",
+    "saved": "Enregistré",
+    "compare": "Comparer",
+    "monofilament": "Monofilament 10 g",
+    "sitesPerFoot": "3 sites par pied",
+    "leftScore": "GAUCHE 3/3",
+    "rightScore": "DROIT 2/3",
+    "perceived": "Perçu",
+    "notPerceived": "Non perçu",
+    "vascular": {
+      "title": "Vasculaire",
+      "ipsLeft": { "label": "IPS gauche", "value": "1,02" },
+      "ipsRight": { "label": "IPS droit", "value": "0,97" },
+      "pedalPulses": { "label": "Pouls pédieux", "value": "perçus" }
+    },
+    "footExam": {
+      "title": "Examen du pied",
+      "deformity": { "label": "Déformation", "value": "non" },
+      "ulcerHistory": { "label": "Antécédent d'ulcération", "value": "non" }
+    },
+    "grade": {
+      "title": "Gradation du risque",
+      "auto": "Auto",
+      "value": "Grade 1",
+      "desc": "Neuropathie sensitive isolée"
+    }
+  },
+  "ortho": {
+    "url": "app.medicarepro.fr/patients/m-r/ortheses/2",
+    "title": "Orthèses plantaires",
+    "sub": "M. R. · paire n° 2 · prescrite le 14/09",
+    "delivery": "Délivrance le 02/10",
+    "elements": "Éléments posés",
+    "leftFoot": "Pied gauche",
+    "brc": "BRC",
+    "brcSize": "3 mm",
+    "wedge": "Coin sup.",
+    "wedgeSize": "4 mm",
+    "heelPad": "Talonnette",
+    "heelPadMaterial": "EVA 25 Sh",
+    "traceability": {
+      "title": "Traçabilité",
+      "base": { "label": "Base", "value": "EVA 45 Shore" },
+      "cover": { "label": "Recouvrement", "value": "microfibre" },
+      "lot": { "label": "Lot", "value": "L-2609-114" }
+    },
+    "followUpTitle": "Suivi de l'appareillage",
+    "portal": {
+      "title": "Portail patient",
+      "visible": { "label": "Visible par M. R.", "value": "oui" }
+    }
+  },
+  "invoice": {
+    "url": "app.medicarepro.fr/facturation",
+    "title": "Facturation",
+    "sub": "Septembre 2026",
+    "export": "Export comptable",
+    "toast": "Facture {number} générée à la clôture du bilan et envoyée à Mme D.",
+    "toastNumber": "F-2026-0412",
+    "kpis": {
+      "collected": { "label": "Encaissé ce mois", "value": "4 812 €" },
+      "pending": { "label": "En attente", "value": "186 €" },
+      "issued": { "label": "Factures émises", "value": "138" }
+    },
+    "columns": {
+      "number": "N°",
+      "patient": "Patient",
+      "act": "Acte",
+      "amount": "Montant",
+      "status": "Statut"
+    },
+    "rows": [
+      { "number": "F-2026-0412", "patient": "Mme D.", "act": "Bilan pied diabétique", "amount": "45,00 €", "status": "Envoyée" },
+      { "number": "F-2026-0411", "patient": "M. R.", "act": "Orthèses plantaires (paire)", "amount": "180,00 €", "status": "Payée" },
+      { "number": "F-2026-0410", "patient": "Patient A.", "act": "Soin de pédicurie", "amount": "38,00 €", "status": "Payée" },
+      { "number": "F-2026-0409", "patient": "Patient F.", "act": "Soin à domicile", "amount": "45,00 €", "status": "Relance J+7" },
+      { "number": "F-2026-0408", "patient": "M. B.", "act": "Bilan postural", "amount": "60,00 €", "status": "Payée" }
+    ]
+  },
+  "ai": {
+    "url": "app.medicarepro.fr/patients/patient-a/compte-rendu",
+    "title": "Compte-rendu de consultation",
+    "sub": "Patient A. · consultation du 28/09",
+    "draft": "Brouillon IA à valider",
+    "dictatedTitle": "Observations dictées",
+    "dictation": "Douleur talon droit au premier lever depuis trois mois. Palpation douloureuse à l'insertion de l'aponévrose. Hyperkératose sous M2 M3 à droite. Pied pronateur à la marche, FPI plus 8. Proposer orthèses sur moulage, étirements, revoir dans six semaines.",
+    "reasonTitle": "Motif",
+    "reason": "Talalgie droite matinale évoluant depuis trois mois.",
+    "examTitle": "Examen clinique",
+    "exam": "Douleur à la palpation de l'insertion calcanéenne de l'aponévrose plantaire. Hyperkératose en regard des têtes métatarsiennes 2 et 3 droites. Pied pronateur à la marche (FPI-6 : +8).",
+    "planTitle": "Conduite à tenir",
+    "plan": "Orthèses plantaires sur moulage, étirements du triceps sural, conseils de chaussage. Contrôle à six semaines.",
+    "edit": "Modifier",
+    "validate": "Valider et joindre au dossier"
+  },
+  "accounting": {
+    "url": "app.medicarepro.fr/comptabilite",
+    "title": "Comptabilité",
+    "sub": "Exercice 2026 · au 26 septembre",
+    "ledger": "Grand livre",
+    "fecExport": "Export FEC",
+    "kpis": {
+      "income": { "label": "Recettes", "value": "41 280 €" },
+      "expenses": { "label": "Dépenses", "value": "12 940 €" },
+      "result": { "label": "Résultat", "value": "28 340 €" }
+    },
+    "chartTitle": "Recettes et dépenses par mois",
+    "legendIncome": "Recettes",
+    "legendExpenses": "Dépenses",
+    "chartTick": "{n} k",
+    "entriesTitle": "Dernières écritures",
+    "autoMapping": "Mapping PCG auto",
+    "entries": {
+      "services": { "label": "706 · Prestations de services", "value": "5 580,00 €" },
+      "supplies": { "label": "6061 · Fournitures non stockables", "value": "312,40 €" }
+    }
+  },
+  "signature": {
+    "url": "app.medicarepro.fr/patients/mme-d/documents/consentement",
+    "title": "Consentement éclairé",
+    "sub": "Mme D. · soins de pédicurie-podologie",
+    "signed": "Signé",
+    "documentTitle": "Document",
+    "documentInfo": "PDF · 2 pages",
+    "documentHeading": "Consentement aux soins de pédicurie-podologie",
+    "checks": {
+      "careInfo": "Information reçue sur les soins proposés",
+      "risksInfo": "Information reçue sur les risques et alternatives",
+      "recordKept": "Conservation du dossier au cabinet"
+    },
+    "patientSignature": "Signature du patient",
+    "signedBy": "Mme D. · 28/09/2026",
+    "esign": {
+      "title": "Signature électronique",
+      "standard": "eIDAS",
+      "signer": { "label": "Signataire", "value": "Mme D." },
+      "method": { "label": "Méthode", "value": "à distance, code SMS" },
+      "timestamp": { "label": "Horodatage", "value": "28/09 · 10:42:17" }
+    },
+    "archive": {
+      "title": "Archivage",
+      "hash": { "label": "Empreinte", "value": "SHA-256 · 9f3c…e21" },
+      "storedIn": { "label": "Rangé dans", "value": "dossier de Mme D." }
+    },
+    "status": {
+      "title": "Statut",
+      "enforceable": "Opposable",
+      "value": "Signé",
+      "desc": "horodaté et archivé"
+    }
+  },
+  "vitale": {
+    "url": "app.medicarepro.fr/facturation/carte-vitale",
+    "title": "Carte Vitale",
+    "sub": "Lecteur connecté · lecture du 28/09 à 09:02",
+    "success": "Lecture réussie",
+    "cardRead": "Carte lue",
+    "cardChip": "Carte Vitale",
+    "cardBrand": "carte Vitale",
+    "cardName": "Mme D.",
+    "cardNumber": "2 58 •• •• ••• ••• 42",
+    "apcv": {
+      "title": "Application carte Vitale",
+      "chip": "ApCV",
+      "smartphone": { "label": "Lecture par smartphone", "value": "acceptée" }
+    },
+    "identity": {
+      "title": "Identité du patient",
+      "name": { "label": "Nom", "value": "Mme D." },
+      "birth": { "label": "Naissance", "value": "••/••/1958" },
+      "scheme": { "label": "Régime", "value": "Général" },
+      "fund": { "label": "Caisse", "value": "CPAM 13" }
+    },
+    "rights": {
+      "title": "Droits",
+      "healthInsurance": { "label": "Assurance maladie", "value": "ouverts" },
+      "supplementary": { "label": "Complémentaire", "value": "renseignée" }
+    },
+    "record": {
+      "title": "Dossier",
+      "secured": "Sécurisé",
+      "verified": "Identité vérifiée",
+      "ready": "Prête pour la télétransmission des actes."
+    }
+  },
+  "portal": {
+    "url": "app.medicarepro.fr/espace-patient",
+    "side": {
+      "items": {
+        "home": "Accueil",
+        "appointments": "Rendez-vous",
+        "documents": "Documents",
+        "insoles": "Mes semelles",
+        "messages": "Messagerie"
+      },
+      "footer": "Espace de Mme D.",
+      "initials": "MD"
+    },
+    "title": "Bonjour Mme D.",
+    "sub": "Votre espace patient · cabinet de podologie",
+    "book": "Prendre rendez-vous",
+    "next": {
+      "title": "Prochain rendez-vous",
+      "date": "Mer. 30 sept · 09:00",
+      "detail": "Bilan de suivi · durée 45 min",
+      "move": "Déplacer",
+      "addToCalendar": "Ajouter au calendrier"
+    },
+    "insoles": {
+      "title": "Mes semelles",
+      "pair": "Paire n° 2",
+      "checkPlanned": "Contrôle prévu le 14/10 au cabinet."
+    },
+    "documents": {
+      "title": "Mes documents",
+      "report": { "label": "Compte-rendu du 28/09", "value": "PDF" },
+      "invoice": "Facture F-2026-0412",
+      "paid": "Payée",
+      "consent": { "label": "Consentement signé", "value": "PDF" }
+    },
+    "messages": {
+      "title": "Messagerie",
+      "newCount": "1 nouveau",
+      "from": "Cabinet",
+      "body": "Pensez à apporter vos chaussures habituelles pour le contrôle des semelles."
+    }
+  },
+  "stats": {
+    "url": "app.medicarepro.fr/statistiques",
+    "title": "Statistiques",
+    "sub": "Septembre 2026 · 2 cabinets",
+    "allPractices": "Tous les cabinets",
+    "kpis": {
+      "consultations": { "label": "Consultations", "value": "312" },
+      "orthosisPairs": { "label": "Paires d'orthèses", "value": "24" },
+      "revenue": { "label": "Chiffre d'affaires", "value": "14 280 €" },
+      "newPatients": { "label": "Nouveaux patients", "value": "38" }
+    },
+    "chartTitle": "Consultations par mois",
+    "traceTitle": "Traçabilité des orthèses",
+    "vigilance": "Matériovigilance",
+    "lots": [
+      { "label": "L-2609-114 · M. R.", "status": "Délivrée" },
+      { "label": "L-2609-108 · Patient C.", "status": "Fabrication" },
+      { "label": "L-2608-097 · Mme T.", "status": "Contrôlée" },
+      { "label": "L-2608-091 · M. B.", "status": "Contrôlée" }
+    ]
+  },
+  "chute": {
+    "url": "app.medicarepro.fr/patients/m-l/bilans/chutes",
+    "title": "Bilan de risque de chute",
+    "sub": "M. L. · 81 ans · suivi à domicile",
+    "highRisk": "Risque élevé",
+    "tests": {
+      "title": "Tests fonctionnels",
+      "tug": { "label": "Timed Up and Go", "value": "16,2 s" },
+      "oneLeg": { "label": "Appui unipodal", "value": "3 s" },
+      "chairStand": { "label": "Chair stand test (5 levers)", "value": "17,8 s" },
+      "gaitSpeed": { "label": "Vitesse de marche", "value": "0,7 m/s" }
+    },
+    "risks": {
+      "title": "Facteurs de risque",
+      "count": "5 sur 8",
+      "items": [
+        "Chute dans l'année",
+        "Peur de tomber",
+        "Troubles de la marche",
+        "Plus de quatre médicaments",
+        "Chaussage inadapté",
+        "Troubles visuels",
+        "Hypotension orthostatique",
+        "Vit seul"
+      ]
+    },
+    "classification": {
+      "title": "Classification du risque",
+      "auto": "Auto",
+      "value": "Élevé",
+      "desc": "suivi rapproché",
+      "scale": ["Faible", "Modéré", "Élevé", "Très élevé"]
+    },
+    "recommendations": {
+      "title": "Recommandations",
+      "footwear": { "label": "Chaussage et orthèses", "value": "à adapter" },
+      "balance": { "label": "Exercices d'équilibre", "value": "remis" },
+      "review": { "label": "Réévaluation", "value": "dans 3 mois" }
+    }
+  },
+  "posturo": {
+    "url": "app.medicarepro.fr/patients/m-b/bilans/posturologie",
+    "title": "Bilan postural",
+    "sub": "M. B. · 34 ans · lombalgies récurrentes",
+    "saved": "Enregistré",
+    "frontView": "Vue de face",
+    "plumbLine": "Fil à plomb",
+    "sensors": [
+      { "label": "Pied", "status": "À corriger" },
+      { "label": "Œil", "status": "À explorer" },
+      { "label": "Mandibule (ATM)", "status": "Normal" },
+      { "label": "Peau, cicatrices", "status": "Normal" }
+    ],
+    "tests": {
+      "title": "Tests posturaux",
+      "romberg": { "label": "Romberg", "value": "oscillations yeux fermés" },
+      "fukuda": { "label": "Fukuda", "value": "rotation 40° à droite" },
+      "convergence": { "label": "Convergence oculaire", "value": "insuffisance gauche" },
+      "oneLeg": { "label": "Appui unipodal", "value": "12 s · 7 s" }
+    }
+  },
+  "pwa": {
+    "url": "app.medicarepro.fr/tournee",
+    "title": "Tournée à domicile",
+    "sub": "Jeudi 1er octobre · 4 patients",
+    "synced": "Synchronisé il y a 2 s",
+    "visitsTitle": "Visites du jour",
+    "visits": [
+      { "who": "Mme G.", "act": "Soin de pédicurie", "status": "Fait" },
+      { "who": "M. P.", "act": "Soin et bilan du pied", "status": "Fait" },
+      { "who": "Mme V.", "act": "Soin de pédicurie", "status": "En cours" },
+      { "who": "M. H.", "act": "Contrôle des semelles", "status": "À venir" }
+    ],
+    "scans": {
+      "title": "Documents scannés",
+      "camera": "Caméra",
+      "prescription1": { "label": "Ordonnance · Mme G.", "value": "09:12" },
+      "prescription2": { "label": "Ordonnance · M. P.", "value": "09:51" }
+    },
+    "webApp": {
+      "title": "Application web (PWA)",
+      "installedOn": { "label": "Installée sur", "value": "tablette" },
+      "backup": { "label": "Sauvegarde", "value": "en temps réel" }
+    }
+  },
+  "consultation": {
+    "url": "app.medicarepro.fr/patients/mme-d/consultation",
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "patients": "Patients",
+      "agenda": "Agenda",
+      "stats": "Statistiques",
+      "accounting": "Comptabilité",
+      "traceability": "Traçabilité",
+      "practice": "Cabinet"
+    },
+    "pageTitle": "Patients",
+    "userInitials": "DC",
+    "title": "Nouvelle consultation",
+    "patientInitials": "MD",
+    "patientName": "Mme D.",
+    "born": "née le 12/03/1959",
+    "consent": "Consentement signé le 14/08/2026",
+    "editPatient": "Modifier le patient",
+    "types": ["Soins", "Posturo", "Bilan + OP", "Soins diabétique", "Podopédiatrie", "Bilan personnalisé"],
+    "bilansTitle": "Bilans",
+    "bilans": {
+      "common": "Commun",
+      "static": "Statique",
+      "dynamic": "Dynamique",
+      "trophic": "Trophique",
+      "vascular": "Vasculaire",
+      "morphological": "Morphologique",
+      "articular": "Articulaire",
+      "neurological": "Neurologique",
+      "footwear": "Chaussant"
+    },
+    "specificTitle": "Bilans spécifiques",
+    "specific": {
+      "posturology": "Posturologie",
+      "sport": "Sport",
+      "pediatrics": "Pédiatrie"
+    },
+    "clinicalTests": "Tests cliniques",
+    "reasonTitle": "Motif de la consultation",
+    "trace": {
+      "title": "Traçabilité · lot stérilisé",
+      "help": "Scannez le QR du lot, la consultation sera enregistrée automatiquement.",
+      "scan": "Scanner un QR code",
+      "or": "ou saisissez l'étiquette du kit :",
+      "autoclave": "Autoclave",
+      "choose": "Choisir…",
+      "cycle": "N° de cycle",
+      "cyclePlaceholder": "ex. 128",
+      "kitType": "Type de kit",
+      "kitNumber": "N° de kit",
+      "link": "Lier le kit"
+    },
+    "dateLabel": "Date de la consultation *",
+    "date": "26/09/2026",
+    "firstVisit": "Première consultation",
+    "reasonLabel": "Motif de consultation *",
+    "quickLabel": "Motifs rapides :",
+    "quick": ["Bilan/orthèses plantaires", "Soins pédicurie", "Autres et appareillage"],
+    "pain": "Évaluation de la douleur",
+    "addPain": "Ajouter une douleur"
+  }
+}

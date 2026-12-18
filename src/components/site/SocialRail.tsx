@@ -1,3 +1,5 @@
+import { fmt } from "@/i18n/format";
+import { getUi } from "@/i18n/server";
 import { Icon } from "./icon";
 import c from "./chrome.module.css";
 
@@ -8,8 +10,9 @@ type SocialLink = { label: string; icon: string; href: string };
  *  pas recouvrir le contenu ; en dessous, le pied de page prend le relais. */
 export default function SocialRail({ socials }: { socials: SocialLink[] }) {
   if (socials.length === 0) return null;
+  const ui = getUi();
   return (
-    <nav className={c.rail} aria-label="MediCare Pro sur les réseaux sociaux">
+    <nav className={c.rail} aria-label={ui.social.railAria}>
       <ul>
         {socials.map((s) => (
           <li key={s.label}>
@@ -17,7 +20,7 @@ export default function SocialRail({ socials }: { socials: SocialLink[] }) {
               href={s.href}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`${s.label} (nouvel onglet)`}
+              aria-label={fmt(ui.social.newTab, { network: s.label })}
               data-label={s.label}
             >
               <Icon name={s.icon} />

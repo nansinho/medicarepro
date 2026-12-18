@@ -1,0 +1,142 @@
+{
+  "common": {
+    "home": "Accueil",
+    "breadcrumbAria": "Fil d'Ariane",
+    "learnMore": "En savoir plus",
+    "requestDemo": "Demander une démo",
+    "contactUs": "Nous contacter",
+    "seeFurther": "Pour aller plus loin",
+    "seePricing": "Voir les tarifs",
+    "allAdvantages": "Tous les avantages",
+    "askQuestion": "Poser une question",
+    "howItWorks": "Comment ça marche",
+    "total": "Total"
+  },
+  "header": {
+    "homeAria": "{name}, accueil",
+    "navAria": "Navigation principale",
+    "seeAll": "Tout voir",
+    "demoKicker": "Démonstration",
+    "demoTitle": "Voir MediCare Pro en action",
+    "demoText": "Un conseiller vous présente le logiciel et répond à vos questions.",
+    "orCall": "ou au {phone}",
+    "searchAria": "Rechercher sur le site",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "mobileNavAria": "Menu mobile",
+    "languageLabel": "Langue",
+    "languageAria": "Choisir la langue du site, langue actuelle : {name}"
+  },
+  "promo": {
+    "regionAria": "Offre du moment",
+    "more": "En savoir plus"
+  },
+  "crumbs": {
+    "/fonctionnalites": "Fonctionnalités",
+    "/bilans": "Bilans podologiques",
+    "/avantages": "Avantages",
+    "/tarifs": "Tarifs",
+    "/securite": "Sécurité et HDS",
+    "/a-propos": "Qui sommes-nous ?",
+    "/contact": "Contact",
+    "/mentions-legales": "Mentions légales",
+    "/confidentialite": "Politique de confidentialité",
+    "/cgu": "Conditions générales d'utilisation",
+    "/cgv": "Conditions générales de vente",
+    "/dpa": "Accord de traitement des données",
+    "/cookies": "Politique de cookies"
+  },
+  "legal": {
+    "notice": "Cette traduction est fournie à titre d'information. Seule la version française du document fait foi.",
+    "noticeLink": "Lire la version française"
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "helpTitle": "Vous ne trouvez pas votre réponse ?",
+    "helpText": "Notre équipe vous répond, par téléphone ou par e-mail."
+  },
+  "blog": {
+    "allPosts": "Tous les articles"
+  },
+  "reviews": {
+    "soonTitle": "Bientôt, les premiers avis",
+    "soonText": "MediCare Pro accueille ses premiers cabinets. Les avis de nos podologues utilisateurs seront publiés ici très prochainement."
+  },
+  "form": {
+    "name": "Nom et prénom",
+    "email": "Email professionnel",
+    "emailPlaceholder": "vous@cabinet.fr",
+    "phone": "Téléphone",
+    "phonePlaceholder": "06 00 00 00 00",
+    "practitioners": "Nombre de praticiens",
+    "practitioners1": "1 praticien",
+    "practitioners2": "2 à 3 praticiens",
+    "practitioners4": "4 praticiens ou plus",
+    "message": "Votre message",
+    "messagePlaceholder": "Parlez-nous de votre cabinet…",
+    "honeypot": "Ne pas remplir",
+    "sending": "Envoi en cours…",
+    "error": "L'envoi a échoué. Réessayez ou écrivez-nous directement."
+  },
+  "footer": {
+    "homeAria": "MediCare Pro, accueil",
+    "socialAria": "MediCare Pro sur {network}",
+    "contactHeading": "Contact",
+    "citiesHeading": "Le logiciel dans votre ville",
+    "cityLink": "Logiciel podologue {city}",
+    "legalAria": "Informations légales",
+    "languagesAria": "Langues du site"
+  },
+  "social": {
+    "railAria": "MediCare Pro sur les réseaux sociaux",
+    "newTab": "{network} (nouvel onglet)"
+  },
+  "search": {
+    "dialogAria": "Rechercher sur le site",
+    "placeholder": "Rechercher une page, un article, une question…",
+    "inputAria": "Rechercher",
+    "recent": "Recherches récentes",
+    "quick": "Accès rapide",
+    "unavailable": "La recherche est momentanément indisponible.",
+    "loading": "Chargement…",
+    "noResults": "Aucun résultat pour « {query} »",
+    "navigate": "naviguer",
+    "enterKey": "Entrée",
+    "open": "ouvrir",
+    "escKey": "Échap",
+    "close": "fermer",
+    "typePage": "Page",
+    "typeArticle": "Article",
+    "quickLinks": {
+      "/fonctionnalites": "Fonctionnalités",
+      "/bilans": "Bilans",
+      "/tarifs": "Tarifs",
+      "/securite": "Sécurité",
+      "/contact": "Contact"
+    },
+    "shortcut": "pour ouvrir la recherche",
+    "clear": "Effacer"
+  },
+  "notFound": {
+    "title": "Cette page est introuvable",
+    "sub": "Elle a peut-être changé d'adresse.",
+    "text": "Revenez à l'accueil ou choisissez une rubrique ci-dessous.",
+    "home": "Retour à l'accueil",
+    "contact": "Nous contacter",
+    "links": {
+      "/fonctionnalites": "Fonctionnalités",
+      "/bilans": "Bilans podologiques",
+      "/tarifs": "Tarifs",
+      "/blog": "Blog"
+    }
+  },
+  "home": {
+    "compliance": {
+      "hds": "HDS",
+      "rgpd": "RGPD",
+      "eidas": "eIDAS",
+      "vitale": "Carte Vitale · ApCV",
+      "fec": "Export FEC"
+    }
+  }
+}

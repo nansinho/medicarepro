@@ -7,5 +7,5 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function CgvPage() {
-  return <LegalPage slug="/cgv" label="Conditions générales de vente" />;
+  return <LegalPage slug="/cgv" />;
 }

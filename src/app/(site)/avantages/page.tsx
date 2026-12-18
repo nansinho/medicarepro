@@ -12,6 +12,7 @@ import { SavingsBlock } from "@/components/site/PricingBlocks";
 import { getPageSections, pick } from "@/lib/cms/pages";
 import { getTestimonials } from "@/lib/cms/collections";
 import { pageMetadata } from "@/lib/cms/seo";
+import { getUi, lp } from "@/i18n/server";
 
 export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/avantages");
@@ -38,6 +39,7 @@ export default async function AvantagesPage() {
   const stats = pick(sections, "stats", "stats_band");
   const portal = pick(sections, "portal", "portal_cards");
   const cta = pick(sections, "cta", "cta_panel");
+  const ui = getUi();
 
   /* Une couleur par section colorée, dans l'ordre de la page. */
   const tints = showcases.reduce<Tint[]>((acc, section) => {
@@ -51,8 +53,8 @@ export default async function AvantagesPage() {
       <PageHead
         content={hero}
         crumbs={[
-          { label: "Accueil", href: "/" },
-          { label: "Avantages", href: "/avantages" },
+          { label: ui.common.home, href: lp("/") },
+          { label: ui.crumbs["/avantages"], href: lp("/avantages") },
         ]}
         variant={1}
       />

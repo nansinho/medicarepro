@@ -6,6 +6,15 @@ import { getPublishedCities } from "./cities";
 import { TAGS, CACHE_SAFETY_REVALIDATE } from "./tags";
 import { publicClient } from "@/lib/supabase/public";
 import type { SeoDefault } from "@/data/content/site";
+import {
+  DEFAULT_LOCALE,
+  LOCALES,
+  LOCALE_INFO,
+  isTranslatedPath,
+  localizePath,
+  type Locale,
+} from "@/i18n/config";
+import { localeContent } from "@/i18n/content";
 
 /* ============================================================
    SEO par route : les valeurs codées (SEO_DEFAULTS) servent de
@@ -93,14 +102,48 @@ export async function getSeo(path: string): Promise<ResolvedSeo> {
   };
 }
 
-/** Metadata Next d'une route gérée (à appeler dans generateMetadata). */
-export async function pageMetadata(path: string): Promise<Metadata> {
+/** Versions linguistiques d'une page traduite (balises hreflang) ;
+ *  x-default : le français, langue d'origine du site. */
+export function languageAlternates(path: string): Record<string, string> {
+  return Object.fromEntries([
+    ...LOCALES.map((l) => [LOCALE_INFO[l].hreflang, localizePath(path, l)]),
+    ["x-default", path],
+  ]);
+}
+
+/** Metadata Next d'une route gérée (à appeler dans generateMetadata).
+ *  Hors français : titre et description traduits, adresse canonique de
+ *  la langue ; l'indexation suit le réglage de la page française. */
+export async function pageMetadata(
+  path: string,
+  locale: Locale = DEFAULT_LOCALE,
+): Promise<Metadata> {
   const seo = await getSeo(path);
+  const languages = isTranslatedPath(path) ? { languages: languageAlternates(path) } : {};
+  const robots = seo.noindex ? { robots: { index: false, follow: false } } : {};
+  if (locale === DEFAULT_LOCALE) {
+    return {
+      title: seo.titleAbsolute ? { absolute: seo.title } : seo.title,
+      description: seo.description,
+      alternates: { canonical: seo.canonical, ...languages },
+      ...robots,
+    };
+  }
+  const t = localeContent(locale).seo[path] ?? { title: seo.title, description: seo.description };
+  const url = localizePath(path, locale);
   return {
-    title: seo.titleAbsolute ? { absolute: seo.title } : seo.title,
-    description: seo.description,
-    alternates: { canonical: seo.canonical },
-    ...(seo.noindex ? { robots: { index: false, follow: false } } : {}),
+    title: seo.titleAbsolute ? { absolute: t.title } : t.title,
+    description: t.description,
+    alternates: { canonical: url, ...languages },
+    openGraph: {
+      title: seo.titleAbsolute ? t.title : `${t.title} | MediCare Pro`,
+      description: t.description,
+      url,
+      locale: LOCALE_INFO[locale].og,
+      type: "website",
+      siteName: "MediCare Pro",
+    },
+    ...robots,
   };
 }
 
@@ -114,12 +157,31 @@ export async function getSitemapEntries(): Promise<MetadataRoute.Sitemap> {
   for (const path of Object.keys(SEO_DEFAULTS)) {
     const seo = await getSeo(path);
     if (seo.sitemapInclude === false || seo.noindex) continue;
-    pages.push({
-      url: `${SITE_URL}${path}`,
-      lastModified: seo.updatedAt ? new Date(seo.updatedAt) : buildDate,
-      changeFrequency: seo.sitemapChangefreq,
-      priority: seo.sitemapPriority,
-    });
+    const lastModified = seo.updatedAt ? new Date(seo.updatedAt) : buildDate;
+    if (!isTranslatedPath(path)) {
+      pages.push({
+        url: `${SITE_URL}${path}`,
+        lastModified,
+        changeFrequency: seo.sitemapChangefreq,
+        priority: seo.sitemapPriority,
+      });
+      continue;
+    }
+    /* Page traduite : une entrée par langue, chacune avec ses versions. */
+    const alternates = {
+      languages: Object.fromEntries(
+        Object.entries(languageAlternates(path)).map(([lang, href]) => [lang, `${SITE_URL}${href}`]),
+      ),
+    };
+    for (const locale of LOCALES) {
+      pages.push({
+        url: `${SITE_URL}${localizePath(path, locale)}`,
+        lastModified,
+        changeFrequency: seo.sitemapChangefreq,
+        priority: seo.sitemapPriority,
+        alternates,
+      });
+    }
   }
 
   const posts = (await getPosts()).map((post) => {

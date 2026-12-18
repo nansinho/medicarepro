@@ -7,5 +7,5 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function MentionsLegalesPage() {
-  return <LegalPage slug="/mentions-legales" label="Mentions légales" />;
+  return <LegalPage slug="/mentions-legales" />;
 }

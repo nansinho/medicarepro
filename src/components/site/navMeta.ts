@@ -106,3 +106,11 @@ const INTRO_BY_PATH: Record<string, string> = {
 export function navIntro(href: string): string | undefined {
   return INTRO_BY_PATH[href.split("#")[0]];
 }
+
+/** Textes français des panneaux de menu (lignes d'explication par lien,
+ *  accroches par groupe) : la source des traductions. */
+export function navTexts(): { meta: Record<string, string>; intro: Record<string, string> } {
+  const meta: Record<string, string> = {};
+  for (const [href, m] of Object.entries(BY_PATH)) if (m.d) meta[href] = m.d;
+  return { meta, intro: { ...INTRO_BY_PATH } };
+}

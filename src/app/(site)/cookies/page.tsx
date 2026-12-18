@@ -7,5 +7,5 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function CookiesPage() {
-  return <LegalPage slug="/cookies" label="Politique de cookies" />;
+  return <LegalPage slug="/cookies" />;
 }

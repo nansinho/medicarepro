@@ -121,7 +121,7 @@ export function Headset(props: IconProps) {
 
 export function ArrowRight(props: IconProps) {
   return (
-    <svg {...base} {...props}>
+    <svg {...base} data-rtl-flip="" {...props}>
       <path d="M5 12h14M13 6l6 6-6 6" />
     </svg>
   );
@@ -366,7 +366,7 @@ export function EyeOff(props: IconProps) {
 
 export function ChevronLeft(props: IconProps) {
   return (
-    <svg {...base} strokeWidth={2.2} {...props}>
+    <svg {...base} strokeWidth={2.2} data-rtl-flip="" {...props}>
       <path d="m15 18-6-6 6-6" />
     </svg>
   );
@@ -374,7 +374,7 @@ export function ChevronLeft(props: IconProps) {
 
 export function ChevronRight(props: IconProps) {
   return (
-    <svg {...base} strokeWidth={2.2} {...props}>
+    <svg {...base} strokeWidth={2.2} data-rtl-flip="" {...props}>
       <path d="m9 18 6-6-6-6" />
     </svg>
   );

@@ -8,18 +8,25 @@ import SearchOverlay, { prefetchSearchIndex } from "@/components/SearchOverlay";
 import { ArrowRight, Burger, Caret, Close, Phone, Search, User } from "@/components/icons";
 import { loginUrl } from "@/lib/appLinks";
 import type { MenuItem } from "@/data/content/site";
+import { delocalizePath } from "@/i18n/config";
+import { useLocale, useLp, useUi } from "@/i18n/client";
+import { around, fmt } from "@/i18n/format";
 import { Icon } from "./icon";
-import { navIntro, navMeta } from "./navMeta";
+import { LanguageLinks, LanguageMenu } from "./LanguageSwitcher";
+import { navMeta } from "./navMeta";
 import c from "./chrome.module.css";
 
 type HeaderSettings = { logoLabel: string; loginLabel: string };
 type ContactSettings = { phone: string; phoneHref: string };
+/** Lignes d'explication des liens et accroches des groupes du menu, dans la
+ *  langue de la page, rangées par adresse française. */
+export type NavTexts = { meta: Record<string, string>; intro: Record<string, string> };
 
 const cx = (...v: (string | false | undefined)[]) => v.filter(Boolean).join(" ");
 
 /** Pastille colorée d'une entrée de sous-menu. */
 function MenuIcon({ href }: { href: string }) {
-  const m = navMeta(href);
+  const m = navMeta(delocalizePath(href));
   return (
     <i className={c.mi} style={{ "--c": m.c, "--t": m.t } as CSSProperties}>
       <Icon name={m.icon} />
@@ -31,12 +38,19 @@ export default function SiteHeader({
   nav,
   header,
   contact,
+  navTexts,
 }: {
   nav: MenuItem[];
   header: HeaderSettings;
   contact: ContactSettings;
+  navTexts: NavTexts;
 }) {
   const pathname = usePathname();
+  const locale = useLocale();
+  const ui = useUi();
+  const lp = useLp();
+  const navDesc = (href: string) => navTexts.meta[delocalizePath(href)];
+  const navIntro = (href: string) => navTexts.intro[delocalizePath(href).split("#")[0]];
   const [scrolled, setScrolled] = useState(false);
   const [openDesk, setOpenDesk] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -46,7 +60,8 @@ export default function SiteHeader({
 
   const isActive = (href: string) => {
     const path = href.split("#")[0];
-    return path === "/" ? pathname === "/" : pathname === path || pathname.startsWith(`${path}/`);
+    const home = path === "/" || path === `/${locale}`;
+    return home ? pathname === path : pathname === path || pathname.startsWith(`${path}/`);
   };
   /* Un groupe est actif si l'une de ses pages l'est ; les ancres (/tarifs#faq)
      ne comptent pas, sinon deux groupes s'allument pour la même page. */
@@ -97,11 +112,11 @@ export default function SiteHeader({
   return (
     <header className={cx(c.hdr, scrolled && c.scrolled)}>
       <div className={cx(c.w, c.bar)}>
-        <Link href="/" className={c.logo} aria-label={`${header.logoLabel}, accueil`}>
+        <Link href={lp("/")} className={c.logo} aria-label={fmt(ui.header.homeAria, { name: header.logoLabel })}>
           <BrandLogo size={42} />
         </Link>
 
-        <nav aria-label="Navigation principale" className={c.navWrap}>
+        <nav aria-label={ui.header.navAria} className={c.navWrap}>
           <ul className={c.nav} ref={navRef}>
             {nav.map((item) =>
               item.children && item.children.length > 0 ? (
@@ -131,7 +146,7 @@ export default function SiteHeader({
                         )}
                         {!item.children.some((ch) => ch.href === item.href) && (
                           <Link href={item.href} className={c.menuAll}>
-                            Tout voir
+                            {ui.header.seeAll}
                             <ArrowRight aria-hidden="true" />
                           </Link>
                         )}
@@ -139,7 +154,7 @@ export default function SiteHeader({
                       <div className={c.menuGrid}>
                         {item.children.map((ch) => {
                           const courant = isActive(ch.href) && !ch.href.includes("#");
-                          const desc = navMeta(ch.href).d;
+                          const desc = navDesc(ch.href);
                           return (
                             <Link
                               key={ch.href + ch.label}
@@ -156,20 +171,20 @@ export default function SiteHeader({
                           );
                         })}
                       </div>
-                      {!item.children.some((ch) => ch.href.startsWith("/contact")) && (
-                        <Link href="/contact" className={c.menuCard}>
-                          <span className={c.menuCardKicker}>Démonstration</span>
-                          <span className={c.menuCardTitle}>Voir MediCare Pro en action</span>
-                          <span className={c.menuCardText}>
-                            Un conseiller vous présente le logiciel et répond à vos questions.
-                          </span>
+                      {!item.children.some((ch) => delocalizePath(ch.href).startsWith("/contact")) && (
+                        <Link href={lp("/contact")} className={c.menuCard}>
+                          <span className={c.menuCardKicker}>{ui.header.demoKicker}</span>
+                          <span className={c.menuCardTitle}>{ui.header.demoTitle}</span>
+                          <span className={c.menuCardText}>{ui.header.demoText}</span>
                           <span className={c.menuCardCta}>
-                            Demander une démo
+                            {ui.common.requestDemo}
                             <ArrowRight aria-hidden="true" />
                           </span>
                           <span className={c.menuCardPhone}>
                             <Phone aria-hidden="true" />
-                            ou au {contact.phone}
+                            {around(ui.header.orCall, "phone")[0]}
+                            <bdi dir="ltr">{contact.phone}</bdi>
+                            {around(ui.header.orCall, "phone")[1]}
                           </span>
                         </Link>
                       )}
@@ -198,10 +213,10 @@ export default function SiteHeader({
           <button
             type="button"
             className={c.iconBtn}
-            aria-label="Rechercher sur le site"
+            aria-label={ui.header.searchAria}
             onClick={() => setSearchOpen(true)}
-            onMouseEnter={prefetchSearchIndex}
-            onFocus={prefetchSearchIndex}
+            onMouseEnter={() => prefetchSearchIndex(locale)}
+            onFocus={() => prefetchSearchIndex(locale)}
           >
             <Search aria-hidden="true" />
           </button>
@@ -211,13 +226,14 @@ export default function SiteHeader({
           </a>
           {/* L'appel à l'action de la page, pas un raccourci vers « Contact » :
               c'est ce qu'on attend d'un visiteur qui découvre le logiciel. */}
-          <Link href="/contact" className={c.cta}>
-            Demander une démo
+          <LanguageMenu />
+          <Link href={lp("/contact")} className={c.cta}>
+            {ui.common.requestDemo}
           </Link>
           <button
             type="button"
             className={cx(c.iconBtn, c.burger)}
-            aria-label={mobileOpen ? "Fermer le menu" : "Ouvrir le menu"}
+            aria-label={mobileOpen ? ui.header.closeMenu : ui.header.openMenu}
             aria-expanded={mobileOpen}
             aria-controls="menu-mobile"
             onClick={() => setMobileOpen((v) => !v)}
@@ -230,7 +246,7 @@ export default function SiteHeader({
       {/* Menu mobile : panneau pleine largeur sous la barre, jamais une fenêtre centrée. */}
       <div id="menu-mobile" className={c.mpanel} hidden={!mobileOpen}>
         <div className={c.w}>
-          <nav className={c.mnav} aria-label="Menu mobile">
+          <nav className={c.mnav} aria-label={ui.header.mobileNavAria}>
             {nav.map((item) =>
               item.children && item.children.length > 0 ? (
                 <div key={item.label} className={cx(c.mgroup, openGroup === item.label && c.open)}>
@@ -264,17 +280,18 @@ export default function SiteHeader({
             )}
           </nav>
           <div className={c.mactions}>
-            <Link href="/contact" className={c.mPrimary} onClick={() => setMobileOpen(false)}>
-              Demander une démo
+            <Link href={lp("/contact")} className={c.mPrimary} onClick={() => setMobileOpen(false)}>
+              {ui.common.requestDemo}
             </Link>
             <a href={loginUrl()} className={c.mOutline}>
               {header.loginLabel}
             </a>
             <a href={contact.phoneHref} className={c.mTel}>
               <Phone aria-hidden="true" />
-              {contact.phone}
+              <bdi dir="ltr">{contact.phone}</bdi>
             </a>
           </div>
+          <LanguageLinks className={c.mlangs} label={ui.header.languageLabel} />
         </div>
       </div>
 

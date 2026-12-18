@@ -6,6 +6,7 @@ import { ExamplesTable, PlansBlock, SavingsBlock } from "@/components/site/Prici
 import { getPageSections, pick } from "@/lib/cms/pages";
 import { getFaqItems, getPricingExamples, getPricingPlans } from "@/lib/cms/collections";
 import { pageMetadata } from "@/lib/cms/seo";
+import { getUi, lp } from "@/i18n/server";
 
 export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/tarifs");
@@ -22,6 +23,7 @@ export default async function TarifsPage() {
   const pricing = pick(sections, "pricing", "pricing");
   const savings = pick(sections, "savings", "savings_compare");
   const faq = pick(sections, "faq", "faq");
+  const ui = getUi();
 
   return (
     <>
@@ -31,8 +33,8 @@ export default async function TarifsPage() {
       <PageHead
         content={hero}
         crumbs={[
-          { label: "Accueil", href: "/" },
-          { label: "Tarifs", href: "/tarifs" },
+          { label: ui.common.home, href: lp("/") },
+          { label: ui.crumbs["/tarifs"], href: lp("/tarifs") },
         ]}
         textOnly
       />
@@ -58,7 +60,7 @@ export default async function TarifsPage() {
           title={pricing.ctaBand.title}
           lead={pricing.ctaBand.text}
           primary={pricing.ctaBand.cta}
-          secondary={{ label: "Demander une démo", href: "/contact" }}
+          secondary={{ label: ui.common.requestDemo, href: lp("/contact") }}
         />
         <div style={{ marginTop: 40 }}>
           <LinksRow

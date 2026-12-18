@@ -7,5 +7,5 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function ConfidentialitePage() {
-  return <LegalPage slug="/confidentialite" label="Politique de confidentialité" />;
+  return <LegalPage slug="/confidentialite" />;
 }

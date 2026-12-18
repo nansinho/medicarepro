@@ -2,9 +2,17 @@ import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import { Mail, MapPin, Phone, ShieldCheck } from "@/components/icons";
 import type { CityListItem } from "@/lib/cms/cities";
-import { FOOTER_CREDIT, FOOTER_CTA, FOOTER_SEO } from "@/data/content/site";
+import type {
+  FOOTER_CREDIT,
+  FOOTER_CTA,
+  FOOTER_SEO,
+  FooterCol,
+} from "@/data/content/site";
+import { fmt } from "@/i18n/format";
+import { getUi, lp } from "@/i18n/server";
 import { Icon } from "./icon";
 import { fr } from "./Kit";
+import { LanguageLinks } from "./LanguageSwitcher";
 import f from "./footer.module.css";
 
 type FooterSettings = {
@@ -14,51 +22,16 @@ type FooterSettings = {
 };
 type ContactSettings = { phone: string; phoneHref: string; email: string; address: string };
 type SocialLink = { label: string; icon: string; href: string };
-type Col = { title: string; links: { label: string; href: string }[] };
+type Col = FooterCol;
 
-const COLS: Col[] = [
-  {
-    title: "Le logiciel",
-    links: [
-      { label: "Toutes les fonctionnalités", href: "/fonctionnalites" },
-      { label: "Bilans podologiques", href: "/bilans" },
-      { label: "Agenda et rappels", href: "/fonctionnalites#agenda" },
-      { label: "Facturation et carte Vitale", href: "/fonctionnalites#facturation" },
-      { label: "Comptabilité", href: "/fonctionnalites#comptabilite" },
-      { label: "Sécurité et HDS", href: "/securite" },
-    ],
-  },
-  {
-    title: "Découvrir",
-    links: [
-      { label: "Tarifs", href: "/tarifs" },
-      { label: "Avantages", href: "/avantages" },
-      { label: "Démonstration personnalisée", href: "/contact" },
-      { label: "Reprise de vos données", href: "/contact" },
-      { label: "Questions fréquentes", href: "/tarifs#faq" },
-      { label: "Partout en France", href: "/logiciel-podologue" },
-    ],
-  },
-  {
-    title: "MediCare Pro",
-    links: [
-      { label: "Qui sommes-nous ?", href: "/a-propos" },
-      { label: "Blog", href: "/blog" },
-      { label: "Nous contacter", href: "/contact" },
-      { label: "Plan du site", href: "/plan-du-site" },
-      { label: "Charte graphique", href: "/charte-graphique" },
-    ],
-  },
-];
-
-const LEGAL = [
-  { label: "Mentions légales", href: "/mentions-legales" },
-  { label: "Confidentialité", href: "/confidentialite" },
-  { label: "CGU", href: "/cgu" },
-  { label: "CGV", href: "/cgv" },
-  { label: "DPA", href: "/dpa" },
-  { label: "Cookies", href: "/cookies" },
-];
+/** Textes et liens du pied de page, dans la langue de la page. */
+export type FooterContent = {
+  cta: typeof FOOTER_CTA;
+  seo: typeof FOOTER_SEO;
+  credit: typeof FOOTER_CREDIT;
+  cols: FooterCol[];
+  legal: { label: string; href: string }[];
+};
 
 function LinkCol({ col }: { col: Col }) {
   return (
@@ -80,13 +53,17 @@ export default function SiteFooter({
   contact,
   socials,
   cities,
+  content,
 }: {
   footer: FooterSettings;
   contact: ContactSettings;
   socials: SocialLink[];
   /** Villes publiées : maillage interne vers les pages locales. */
   cities: CityListItem[];
+  content: FooterContent;
 }) {
+  const ui = getUi();
+  const { cta: FOOTER_CTA, seo: FOOTER_SEO, credit: FOOTER_CREDIT, cols: COLS, legal: LEGAL } = content;
   return (
     <footer className={f.foot}>
       <div className={f.w}>
@@ -109,7 +86,7 @@ export default function SiteFooter({
         {/* Marque, coordonnées et colonnes de liens */}
         <div className={f.main}>
           <div className={f.brand}>
-            <Link href="/" aria-label="MediCare Pro, accueil">
+            <Link href={lp("/")} aria-label={ui.footer.homeAria}>
               <BrandLogo size={40} variant="light" />
             </Link>
             <p>{fr(footer.tagline)}</p>
@@ -132,7 +109,7 @@ export default function SiteFooter({
                       href={s.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label={`MediCare Pro sur ${s.label}`}
+                      aria-label={fmt(ui.footer.socialAria, { network: s.label })}
                     >
                       <Icon name={s.icon} />
                     </a>
@@ -147,13 +124,15 @@ export default function SiteFooter({
           ))}
 
           <div className={`${f.col} ${f.colContact}`}>
-            <h2>Contact</h2>
+            <h2>{ui.footer.contactHeading}</h2>
             <ul className={f.contact}>
               <li>
                 <i aria-hidden="true">
                   <Phone />
                 </i>
-                <a href={contact.phoneHref}>{contact.phone}</a>
+                <a href={contact.phoneHref}>
+                  <bdi dir="ltr">{contact.phone}</bdi>
+                </a>
               </li>
               <li>
                 <i aria-hidden="true">
@@ -188,11 +167,13 @@ export default function SiteFooter({
           ))}
           {cities.length > 0 && (
             <>
-              <h3>Le logiciel dans votre ville</h3>
+              <h3>{ui.footer.citiesHeading}</h3>
               <ul className={f.searches}>
                 {cities.slice(0, 24).map((city) => (
                   <li key={city.slug}>
-                    <Link href={`/logiciel-podologue/${city.slug}`}>Logiciel podologue {city.name}</Link>
+                    <Link href={`/logiciel-podologue/${city.slug}`}>
+                      {fmt(ui.footer.cityLink, { city: city.name })}
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -210,7 +191,7 @@ export default function SiteFooter({
 
         {/* Barre légale et crédit */}
         <div className={f.bottom}>
-          <nav className={f.legal} aria-label="Informations légales">
+          <nav className={f.legal} aria-label={ui.footer.legalAria}>
             <span>{footer.copyright}</span>
             {LEGAL.map((l) => (
               <Link key={l.href} href={l.href}>
@@ -218,6 +199,7 @@ export default function SiteFooter({
               </Link>
             ))}
           </nav>
+          <LanguageLinks className={f.langs} label={ui.footer.languagesAria} />
           <p className={f.credit} style={{ margin: 0 }}>
             {FOOTER_CREDIT.label}{" "}
             <a href={FOOTER_CREDIT.href} target="_blank" rel="noopener">

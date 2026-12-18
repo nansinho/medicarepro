@@ -15,6 +15,22 @@
   background: #fff;
 }
 
+/* Pages en arabe : police arabe pour le texte, les titres et les écrans du
+   logiciel (Poppins et Inter n'ont pas l'alphabet arabe). */
+.rtl {
+  /* Arabe d'abord, puis les polices latines du site (relevées sur <html>,
+     voir globals.css) pour les noms de marque et sigles en alphabet latin. */
+  --font-body: var(--font-arabic), var(--font-latin-body), system-ui, sans-serif;
+  --font-head: var(--font-arabic), var(--font-latin-head), system-ui, sans-serif;
+  --font-app: var(--font-arabic), var(--font-latin-app), system-ui, sans-serif;
+  /* Sens des petits glissements au survol (flèches) : vers la gauche. */
+  --dir: -1;
+}
+/* Flèches et chevrons de sens (« suivant », fil d'Ariane) : retournés. */
+.rtl :global([data-rtl-flip]) {
+  scale: -1 1;
+}
+
 .w {
   width: min(var(--site-max), 100% - 2 * var(--site-gut));
   margin-inline: auto;
@@ -79,7 +95,7 @@
   border-color: rgba(255, 255, 255, 0.55);
 }
 .promoBtn:hover svg {
-  transform: translateX(2px);
+  transform: translateX(calc(2px * var(--dir, 1)));
 }
 @media (max-width: 600px) {
   .promo {
@@ -255,7 +271,7 @@
   transition: transform 0.2s;
 }
 .menuAll:hover svg {
-  transform: translateX(3px);
+  transform: translateX(calc(3px * var(--dir, 1)));
 }
 .menuGrid {
   display: grid;
@@ -352,7 +368,7 @@
   height: 14px;
 }
 .menuCard:hover .menuCardCta svg {
-  transform: translateX(3px);
+  transform: translateX(calc(3px * var(--dir, 1)));
 }
 
 /* Pastille d'une entrée : icône de la couleur de son module. */
@@ -447,6 +463,148 @@
 }
 .burger {
   display: none;
+}
+
+/* ---------- Sélecteur de langue ----------
+   Même hauteur, même coin, même teinte que la loupe et la connexion ; la
+   liste se déplie sous le bouton, alignée sur son bord extérieur. */
+.lang {
+  position: relative;
+}
+.langBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 40px;
+  padding: 0 10px 0 11px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--tint-blue);
+  color: var(--brand-blue-d);
+  font: 600 14px/1 var(--font-body);
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.langBtn:hover,
+.lang.open .langBtn {
+  background: #dbe8fa;
+}
+.langBtn svg {
+  width: 17px;
+  height: 17px;
+}
+.langBtn .langCaret {
+  width: 13px;
+  height: 13px;
+  transition: transform 0.2s;
+}
+.lang.open .langCaret {
+  transform: rotate(180deg);
+}
+.langMenu {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + 10px);
+  z-index: 60;
+  width: 250px;
+  padding: 10px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px var(--site-line),
+    0 24px 48px -20px rgba(20, 27, 52, 0.38);
+}
+.langMenu[hidden] {
+  display: none;
+}
+/* Filet aux couleurs du logo en tête de la liste, comme les menus. */
+.langMenu::before {
+  content: "";
+  position: absolute;
+  inset: 0 14px auto;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: var(--grad-logo);
+}
+.langTitle {
+  margin: 6px 10px 8px;
+  font: 600 12px/1 var(--font-body);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--site-muted, #6b7280);
+}
+.langMenu ul {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.langItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  font: 500 15px/1.2 var(--font-body);
+  color: var(--site-ink);
+  transition: background-color 0.15s;
+}
+.langItem:hover {
+  background: var(--tint-blue);
+}
+.langItem.cur {
+  font-weight: 600;
+  color: var(--brand-blue-d);
+}
+.langCode {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 24px;
+  border-radius: 6px;
+  background: var(--tint-blue);
+  font: 700 11.5px/1 var(--font-body);
+  letter-spacing: 0.04em;
+  color: var(--brand-blue-d);
+}
+.langItem.cur .langCode {
+  background: var(--brand-blue);
+  color: #fff;
+}
+.langCheck {
+  width: 16px;
+  height: 16px;
+  margin-inline-start: auto;
+  color: var(--brand-blue);
+}
+
+/* Langues dans le menu mobile : une rangée de liens sous les actions. */
+.mlangs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  padding: 0 0 24px;
+}
+.mlangs > svg {
+  width: 18px;
+  height: 18px;
+  margin-inline-end: 4px;
+  color: var(--brand-blue-d);
+}
+.mlangs a {
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: var(--tint-blue);
+  font: 500 14.5px/1 var(--font-body);
+  color: var(--site-ink);
+}
+.mlangs a[aria-current] {
+  background: var(--brand-blue);
+  color: #fff;
 }
 
 /* Connexion réduite à son icône tant que le conteneur n'a pas sa pleine
@@ -549,6 +707,12 @@
   }
 }
 /* Trois boutons à droite : l'écart se resserre pour tenir à 320px. */
+/* Petits écrans : les langues passent dans le menu mobile. */
+@media (max-width: 480px) {
+  .lang {
+    display: none;
+  }
+}
 @media (max-width: 360px) {
   .bar {
     column-gap: 8px;
@@ -586,7 +750,7 @@
   background: none;
   font: 500 17px/1.2 var(--font-body);
   color: var(--site-ink);
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 }
 .mhead svg {

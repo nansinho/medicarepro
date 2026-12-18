@@ -1,0 +1,3870 @@
+{
+  "pages": {
+    "/": {
+      "title": "Accueil",
+      "sections": [
+        {
+          "key": "hero_split",
+          "type": "page_hero",
+          "content": {
+            "sub": "Tout votre cabinet réuni,\nde l'examen à la facture.",
+            "ctas": [
+              {
+                "href": "/tarifs",
+                "label": "Découvrir l'offre"
+              },
+              {
+                "href": "/contact",
+                "label": "Demander une démo"
+              }
+            ],
+            "lead": "Bilans podologiques normés, orthèses plantaires, agenda, facturation et comptabilité dans une seule application, hébergée en France.",
+            "type": "page_hero",
+            "title": "Le logiciel qui simplifie la vie des podologues",
+            "trust": [
+              {
+                "icon": "Foot",
+                "label": "**13 bilans** podologiques normés"
+              },
+              {
+                "icon": "ShieldCheck",
+                "label": "**Hébergé en France** (HDS)"
+              },
+              {
+                "icon": "Headset",
+                "label": "**Support** 7j/7"
+              },
+              {
+                "icon": "Clock",
+                "label": "**1 jour** pour démarrer"
+              }
+            ],
+            "kicker": "MediCare Pro · logiciel de podologie",
+            "mockup": "consultation",
+            "highlight": {
+              "cta": "Nouveauté",
+              "icon": "ShieldCheck",
+              "text": "Scannez le QR du lot : la consultation s'enregistre.",
+              "title": "Traçabilité des kits stérilisés"
+            }
+          }
+        },
+        {
+          "key": "essentials",
+          "type": "essentials",
+          "content": {
+            "type": "essentials",
+            "cards": [
+              {
+                "cta": {
+                  "href": "/fonctionnalites#agenda",
+                  "label": "En savoir plus"
+                },
+                "text": "Vos patients réservent en ligne. Les rappels SMS et email partent à J-7 et J-2, sans que vous y pensiez.",
+                "label": "Agenda",
+                "title": "Réservez.\nC'est rappelé.",
+                "accent": "blue"
+              },
+              {
+                "cta": {
+                  "href": "/fonctionnalites#facturation",
+                  "label": "En savoir plus"
+                },
+                "text": "Chaque acte génère sa facture, numérotée et envoyée au patient. Carte Vitale et ApCV intégrées.",
+                "label": "Facturation",
+                "title": "Soignez.\nC'est facturé.",
+                "accent": "amber"
+              },
+              {
+                "cta": {
+                  "href": "/fonctionnalites#statistiques",
+                  "label": "En savoir plus"
+                },
+                "text": "Éléments, matériaux et lot de chaque paire sont rattachés au dossier, prêts pour la matériovigilance.",
+                "label": "Orthèses plantaires",
+                "title": "Prescrivez.\nC'est tracé.",
+                "accent": "violet"
+              },
+              {
+                "cta": {
+                  "href": "/fonctionnalites#ia",
+                  "label": "En savoir plus"
+                },
+                "text": "Vos observations sont mises en forme par l'IA dans un compte-rendu clinique, que vous relisez et validez.",
+                "label": "Compte-rendu",
+                "title": "Dictez.\nC'est rédigé.",
+                "accent": "teal"
+              }
+            ],
+            "title": "Tout votre cabinet,\nen quelques gestes",
+            "kicker": "Les essentiels",
+            "highlight": {
+              "cta": {
+                "href": "/bilans",
+                "label": "Découvrir les bilans"
+              },
+              "note": "Le grade de risque du pied diabétique se calcule pendant l'examen.",
+              "text": "Pied diabétique, chutes, posturologie, sport, pédiatrie… Vous menez l'examen, le logiciel applique la grille, calcule le score et le compare au bilan précédent.",
+              "label": "Bilans podologiques",
+              "title": "13 bilans normés, scores calculés pour vous."
+            }
+          }
+        },
+        {
+          "key": "complete",
+          "type": "showcase",
+          "content": {
+            "cta": {
+              "href": "/contact",
+              "label": "Échanger avec un conseiller"
+            },
+            "icon": "ShieldCheck",
+            "text": "Une solution fiable, pensée pour les pédicures-podologues libéraux, au cabinet comme à domicile :",
+            "tone": "white",
+            "type": "showcase",
+            "image": {
+              "alt": "Une praticienne utilise MediCare Pro sur son ordinateur",
+              "path": "/images/fonctionnalites/podologue-medicarepro-section-4.jpg",
+              "mediaId": null
+            },
+            "title": "Un logiciel de podologie complet et conforme :",
+            "kicker": "",
+            "points": [
+              "**Un logiciel 100 % en ligne**, sur ordinateur, tablette et smartphone.",
+              "**13 bilans podologiques normés** avec les scores calculés automatiquement.",
+              "**Des orthèses plantaires tracées**, de l'empreinte au contrôle.",
+              "**Une facturation automatique** à chaque acte, avec lecture de la carte Vitale.",
+              "**Une comptabilité tenue au fil de l'eau**, avec export FEC pour votre AGA.",
+              "**Un accompagnement humain :** support 7j/7 par chat et reprise de vos données."
+            ],
+            "reverse": false
+          }
+        },
+        {
+          "key": "offer",
+          "type": "offer_band",
+          "content": {
+            "cta": {
+              "href": "/tarifs",
+              "label": "J'en profite"
+            },
+            "fine": "Soit 298,08 € TTC par an. Collaborateur supplémentaire : +15 € TTC par mois. Secrétariat inclus.",
+            "type": "offer_band",
+            "title": "Offre 12 mois :",
+            "compare": "(au lieu de 29,88 €/mois sans engagement)",
+            "headline": "MediCare Pro à **24,84 €/mois** seulement"
+          }
+        },
+        {
+          "key": "included",
+          "type": "showcase",
+          "content": {
+            "cta": {
+              "href": "/tarifs",
+              "label": "Voir les tarifs"
+            },
+            "icon": "Layers",
+            "text": "",
+            "tone": "soft",
+            "type": "showcase",
+            "title": "L'offre MediCare Pro inclut :",
+            "kicker": "",
+            "mockup": "bilan",
+            "points": [
+              "**Un logiciel accessible depuis n'importe quel navigateur**, sans installation.",
+              "**Installable sur mobile et tablette (PWA)** pour vos soins à domicile, avec scan des ordonnances.",
+              "**Un portail patient** : rendez-vous en ligne, documents et suivi des semelles.",
+              "**La signature électronique eIDAS** pour vos consentements.",
+              "**Des comptes-rendus assistés par IA**, relus et validés par vous.",
+              "**Le secrétariat inclus**, sans surcoût."
+            ],
+            "reverse": true
+          }
+        },
+        {
+          "key": "charge",
+          "type": "showcase",
+          "content": {
+            "cta": {
+              "href": "/contact",
+              "label": "Je prends rendez-vous"
+            },
+            "icon": "Clock",
+            "text": "Avec **MediCare Pro**, gagnez du temps, évitez les oublis et simplifiez la gestion de votre cabinet :",
+            "tone": "white",
+            "type": "showcase",
+            "image": {
+              "alt": "Une podologue examine le pied d'un patient",
+              "path": "/images/fonctionnalites/podologue-medicarepro-section-1.jpg",
+              "mediaId": null
+            },
+            "title": "Un logiciel conçu pour alléger votre charge mentale",
+            "kicker": "",
+            "points": [
+              "**Gagnez du temps** : la facture part à la fin de l'acte, sans ressaisie.",
+              "**Moins de rendez-vous manqués** grâce aux rappels automatiques à J-7 et J-2.",
+              "**Des bilans sans calcul** : les scores et grades se calculent pendant l'examen.",
+              "**Une comptabilité à jour**, prête pour votre AGA."
+            ],
+            "reverse": false
+          }
+        },
+        {
+          "key": "why",
+          "type": "showcase",
+          "content": {
+            "cta": {
+              "href": "/tarifs",
+              "label": "Je saute le pas"
+            },
+            "icon": "Star",
+            "text": "",
+            "tone": "soft",
+            "type": "showcase",
+            "image": {
+              "alt": "Deux pédicures-podologues en tenue blanche",
+              "path": "/images/duo-praticiens.jpg",
+              "mediaId": null
+            },
+            "title": "Pourquoi choisir MediCare Pro ?",
+            "kicker": "",
+            "points": [
+              "**Pensé pour la podologie** : bilans, orthèses et vocabulaire du métier.",
+              "**Compatible avec tous vos appareils** : Mac, PC, tablette et smartphone.",
+              "**Hébergement certifié HDS** en France, chez OVHcloud.",
+              "**Un prix unique**, toutes fonctionnalités incluses.",
+              "**Plusieurs praticiens** dans un même cabinet, pour 15 € de plus par collaborateur.",
+              "**Reprise de vos données** : nous vous accompagnons à l'installation."
+            ],
+            "reverse": true
+          }
+        },
+        {
+          "key": "faq",
+          "type": "faq",
+          "content": {
+            "type": "faq",
+            "title": "Des questions sur MediCare Pro ?\nOn vous répond ici !",
+            "kicker": "Questions fréquentes"
+          }
+        },
+        {
+          "key": "blog",
+          "type": "blog_teaser",
+          "content": {
+            "type": "blog_teaser",
+            "limit": 3,
+            "title": "Retrouvez nos derniers articles",
+            "kicker": "Blog"
+          }
+        }
+      ]
+    },
+    "/fonctionnalites": {
+      "title": "Fonctionnalités",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "ctas": [
+              {
+                "href": "/contact",
+                "label": "Demander une démo"
+              },
+              {
+                "href": "/tarifs",
+                "label": "Voir les tarifs"
+              }
+            ],
+            "lead": "Facturation, signature, comptabilité, agenda, bilans et accès sur mobile (PWA).\nSix outils premium réunis, à partir de 24,84 €/mois.",
+            "type": "page_hero",
+            "title": "Tout votre cabinet,\n**automatisé.**",
+            "kicker": "Fonctionnalités",
+            "mockup": "stats"
+          }
+        },
+        {
+          "key": "showcase",
+          "type": "feature_showcase",
+          "content": {
+            "type": "feature_showcase",
+            "tones": [
+              "white",
+              "soft",
+              "white",
+              "soft",
+              "white",
+              "soft",
+              "white",
+              "soft",
+              "white",
+              "soft"
+            ],
+            "collection": "features",
+            "backgrounds": [
+              {
+                "image": {
+                  "alt": "",
+                  "path": "/images/fonctionnalites/podologue-medicarepro-section-1.jpg",
+                  "mediaId": null
+                },
+                "index": 3
+              },
+              {
+                "image": {
+                  "alt": "",
+                  "path": "/images/fonctionnalites/podologue-medicarepro-section-4.jpg",
+                  "mediaId": null
+                },
+                "index": 7
+              }
+            ]
+          }
+        },
+        {
+          "key": "stats",
+          "type": "stats_band",
+          "content": {
+            "type": "stats_band",
+            "stats": [
+              {
+                "to": 10,
+                "icon": "Grid",
+                "label": "fonctionnalités majeures incluses",
+                "suffix": ""
+              },
+              {
+                "to": 13,
+                "icon": "FileText",
+                "label": "bilans podologiques inclus",
+                "suffix": ""
+              },
+              {
+                "to": 260,
+                "icon": "Calculator",
+                "label": "par mois vs outils séparés",
+                "prefix": "−",
+                "suffix": " €"
+              },
+              {
+                "to": 100,
+                "icon": "Refresh",
+                "label": "automatique, sans ressaisie",
+                "suffix": " %"
+              }
+            ],
+            "title": "Un seul outil, tout votre cabinet",
+            "kicker": "En chiffres"
+          }
+        },
+        {
+          "key": "portal",
+          "type": "portal_cards",
+          "content": {
+            "type": "portal_cards",
+            "cards": [
+              {
+                "href": "/bilans",
+                "icon": "FileText",
+                "text": "13 bilans normés avec scores calculés automatiquement : diabétique, risque de chute, posturologie et plus.",
+                "title": "Bilans podologiques"
+              },
+              {
+                "href": "/securite",
+                "icon": "ShieldCheck",
+                "text": "Hébergement HDS en France, conformité RGPD, chiffrement et sauvegardes quotidiennes de vos données patients.",
+                "title": "Sécurité & conformité"
+              },
+              {
+                "href": "/avantages",
+                "icon": "CheckCircle",
+                "text": "Simplicité, tout-en-un, gain de temps : pourquoi les podologues choisissent MediCare Pro au quotidien.",
+                "title": "Les avantages"
+              }
+            ],
+            "title": "Tout ce que MediCare Pro vous apporte",
+            "kicker": "Explorer en détail",
+            "linkLabel": "Découvrir"
+          }
+        },
+        {
+          "key": "cta",
+          "type": "cta_panel",
+          "content": {
+            "lead": "Facturation, bilans, agenda, comptabilité et signature électronique, à partir de 24,84 €/mois, tout inclus.",
+            "type": "cta_panel",
+            "title": "Tout votre cabinet, réuni dans une seule application",
+            "kicker": "Prêt à gagner du temps ?",
+            "primary": {
+              "href": "app:register:annual",
+              "label": "Je m'abonne"
+            },
+            "secondary": {
+              "href": "/contact",
+              "label": "Demander une démo"
+            }
+          }
+        }
+      ]
+    },
+    "/bilans": {
+      "title": "Bilans",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "ctas": [
+              {
+                "href": "/contact",
+                "label": "Demander une démo"
+              },
+              {
+                "href": "/tarifs",
+                "label": "Voir les tarifs"
+              }
+            ],
+            "lead": "Bilans cliniques complets, grilles validées et recommandations.\nAucun autre logiciel ne propose autant d'évaluations spécialisées.",
+            "type": "page_hero",
+            "badge": "Exclusivité MediCare Pro",
+            "image": {
+              "alt": "Une pédicure-podologue examine le pied d'un patient",
+              "path": "/images/fonctionnalites/podologue-medicarepro-section-hero.jpg",
+              "mediaId": null
+            },
+            "title": "13 bilans podologiques normés, **scores calculés pour vous.**",
+            "imagePos": "30% 50%"
+          }
+        },
+        {
+          "key": "showcase",
+          "type": "feature_showcase",
+          "content": {
+            "type": "feature_showcase",
+            "tones": [
+              "soft",
+              "white",
+              "soft"
+            ],
+            "collection": "bilans",
+            "backgrounds": [
+              {
+                "image": {
+                  "alt": "Podologue évaluant un risque de chute",
+                  "path": "/images/fonctionnalites/podologue-medicarepro-section-4.jpg",
+                  "mediaId": null
+                },
+                "index": 1
+              }
+            ]
+          }
+        },
+        {
+          "key": "benefits",
+          "type": "benefit_band",
+          "content": {
+            "type": "benefit_band",
+            "items": [
+              {
+                "icon": "Calculator",
+                "text": "Plus de calcul manuel : chaque grille produit son score instantanément.",
+                "title": "Scores calculés automatiquement"
+              },
+              {
+                "icon": "BadgeCheck",
+                "text": "Des évaluations validées, conformes aux référentiels podologiques.",
+                "title": "Grilles cliniques normées"
+              },
+              {
+                "icon": "TrendingUp",
+                "text": "Comparez les évaluations d'une consultation à l'autre, sans ressaisie.",
+                "title": "Suivi comparatif dans le temps"
+              },
+              {
+                "icon": "FileText",
+                "text": "Chaque bilan s'enregistre dans le dossier, prêt à l'export.",
+                "title": "Rattaché au dossier patient"
+              }
+            ],
+            "title": "Des bilans conçus pour la clinique",
+            "kicker": "Pourquoi ces bilans"
+          }
+        },
+        {
+          "key": "groups",
+          "type": "bilan_groups",
+          "content": {
+            "type": "bilan_groups",
+            "title": "Les 13 bilans spécialisés",
+            "groups": [
+              {
+                "items": [
+                  {
+                    "icon": "BadgeCheck",
+                    "text": "Évaluation posturale complète : genu varum/valgum, scoliose, bassin, rachis.",
+                    "title": "Bilan statique"
+                  },
+                  {
+                    "icon": "Refresh",
+                    "text": "Analyse de la marche, déroulé du pas, appui et propulsion.",
+                    "title": "Bilan dynamique"
+                  },
+                  {
+                    "icon": "Eye",
+                    "text": "État de la peau, lésions, hyperkératoses, mycoses, ongles.",
+                    "title": "Bilan cutané / trophique"
+                  },
+                  {
+                    "icon": "CheckCircle",
+                    "text": "Pouls, IPS (index de pression systolique), signes d'insuffisance veineuse/artérielle.",
+                    "title": "Bilan vasculaire"
+                  },
+                  {
+                    "icon": "Foot",
+                    "text": "Forme du pied, hallux valgus, orteils en griffe, voûte plantaire.",
+                    "title": "Examen morphologique du pied"
+                  },
+                  {
+                    "icon": "FileText",
+                    "text": "Mobilité hanche, genou, cheville, sous-talienne, métatarso-phalangienne.",
+                    "title": "Bilan articulaire"
+                  },
+                  {
+                    "icon": "Grid",
+                    "text": "Monofilament, diapason, réflexes, proprioception, force motrice.",
+                    "title": "Bilan neurologique"
+                  },
+                  {
+                    "icon": "FileText",
+                    "text": "Tests spécifiques du membre inférieur (Thomas, Ober, tiroir…).",
+                    "title": "Tests membres inférieurs"
+                  }
+                ],
+                "title": "Bilans d'examen clinique"
+              },
+              {
+                "items": [
+                  {
+                    "icon": "Eye",
+                    "text": "Romberg, test unipodal, TUG, Fukuda, convergence oculaire, ATM, capteurs posturaux.",
+                    "title": "Bilan posturologie"
+                  },
+                  {
+                    "icon": "Insole",
+                    "text": "Profil athlète, analyse biomécanique, proprioception, instabilité cheville, pression plantaire.",
+                    "title": "Bilan sport"
+                  },
+                  {
+                    "icon": "Info",
+                    "text": "7+ critères de risque, TUG, test unipodal, chair stand test, classification du risque.",
+                    "title": "Bilan chutes"
+                  },
+                  {
+                    "icon": "Shield",
+                    "text": "45+ champs : monofilament, IPS, grade de risque (0-3), auto-examen, recommandations.",
+                    "title": "Bilan diabétique"
+                  },
+                  {
+                    "icon": "User",
+                    "text": "Foot Posture Index (FPI), genu valgum/varum, torsion tibiale, oculomotricité, marche.",
+                    "title": "Bilan pédiatrie"
+                  }
+                ],
+                "title": "Bilans spécifiques"
+              }
+            ],
+            "kicker": "La liste complète"
+          }
+        },
+        {
+          "key": "steps",
+          "type": "timeline",
+          "content": {
+            "type": "timeline",
+            "steps": [
+              {
+                "text": "Sélectionnez le bilan normé adapté à votre patient parmi les 13 évaluations spécialisées intégrées.",
+                "title": "Choisissez le bilan"
+              },
+              {
+                "text": "Renseignez les items dans une interface claire, sans ressaisie. Tout est rattaché automatiquement au dossier patient.",
+                "title": "Saisissez vos observations"
+              },
+              {
+                "text": "L'application calcule les scores normés instantanément et sécurise votre suivi dans le temps. Gagnez du temps à chaque consultation.",
+                "title": "Obtenez le score automatiquement"
+              }
+            ],
+            "title": "Des scores calculés en 3 étapes",
+            "kicker": "Comment ça marche"
+          }
+        },
+        {
+          "key": "stats",
+          "type": "stats_band",
+          "content": {
+            "type": "stats_band",
+            "stats": [
+              {
+                "to": 13,
+                "icon": "FileText",
+                "label": "bilans podologiques inclus",
+                "suffix": ""
+              },
+              {
+                "to": 45,
+                "icon": "Calculator",
+                "label": "champs sur le bilan diabétique",
+                "prefix": "+",
+                "suffix": ""
+              },
+              {
+                "to": 100,
+                "icon": "Refresh",
+                "label": "scores calculés automatiquement",
+                "suffix": " %"
+              },
+              {
+                "to": 0,
+                "icon": "BadgeCheck",
+                "label": "de supplément, tout est inclus",
+                "suffix": " €"
+              }
+            ],
+            "title": "Des bilans qui font la différence",
+            "kicker": "En chiffres"
+          }
+        },
+        {
+          "key": "cta",
+          "type": "cta_panel",
+          "content": {
+            "lead": "Scores calculés, grilles validées et suivi patient, à partir de 24,84 €/mois, sans supplément ni option payante.",
+            "type": "cta_panel",
+            "title": "Les 13 bilans inclus dans votre abonnement",
+            "kicker": "Tout inclus, sans option",
+            "primary": {
+              "href": "app:register:annual",
+              "label": "Commencer maintenant"
+            },
+            "secondary": {
+              "href": "/tarifs",
+              "label": "Voir les tarifs"
+            }
+          }
+        },
+        {
+          "key": "cross_links",
+          "type": "cross_links",
+          "content": {
+            "type": "cross_links",
+            "links": [
+              {
+                "href": "/avantages",
+                "label": "Les avantages"
+              },
+              {
+                "href": "/fonctionnalites",
+                "label": "Toutes les fonctionnalités"
+              },
+              {
+                "href": "/securite",
+                "label": "Sécurité & conformité"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "/avantages": {
+      "title": "Avantages",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "ctas": [
+              {
+                "href": "/tarifs",
+                "label": "Découvrir l'offre"
+              },
+              {
+                "href": "/contact",
+                "label": "Demander une démo"
+              }
+            ],
+            "lead": "Tout-en-un, simple, rapide et économique : voici pourquoi les podologues choisissent MediCare Pro pour gérer leur cabinet au quotidien, à partir de 24,84 €/mois, tout inclus.",
+            "type": "page_hero",
+            "image": {
+              "alt": "Ordinateur portable et stéthoscope sur le bureau d'un cabinet",
+              "path": "/images/about-app.jpg",
+              "mediaId": null
+            },
+            "title": "Un seul logiciel, **tout votre cabinet simplifié.**",
+            "trust": [
+              {
+                "icon": "Layers",
+                "label": "Tout-en-un"
+              },
+              {
+                "icon": "Sparkles",
+                "label": "Simple à prendre en main"
+              },
+              {
+                "icon": "Clock",
+                "label": "Gain de temps"
+              },
+              {
+                "icon": "Wallet",
+                "label": "Jusqu'à 260 €/mois économisés"
+              }
+            ],
+            "kicker": "Avantages"
+          }
+        },
+        {
+          "key": "showcase_1",
+          "type": "showcase",
+          "content": {
+            "icon": "Layers",
+            "text": "Fini les outils dispersés et les abonnements multiples. Patients, factures, comptabilité, agenda, bilans et signature : tout est réuni au même endroit, sans ressaisie.",
+            "tone": "soft",
+            "type": "showcase",
+            "title": "Tout votre cabinet dans une seule application",
+            "kicker": "Tout-en-un",
+            "mockup": "pwa",
+            "points": [
+              "Patients, factures, compta et agenda centralisés",
+              "Aucune double saisie d'un outil à l'autre",
+              "Une seule facture mensuelle, un seul interlocuteur",
+              "10 fonctionnalités majeures incluses"
+            ],
+            "reverse": false
+          }
+        },
+        {
+          "key": "showcase_2",
+          "type": "showcase",
+          "content": {
+            "icon": "Sparkles",
+            "text": "Une interface claire, pensée pour les podologues et non pour les informaticiens. Vous êtes opérationnel dès le premier jour, sans manuel ni formation coûteuse.",
+            "tone": "white",
+            "type": "showcase",
+            "title": "Une prise en main immédiate, sans formation",
+            "kicker": "Simplicité",
+            "mockup": "agenda",
+            "points": [
+              "Interface intuitive et épurée",
+              "Opérationnel dès le premier jour",
+              "Aucune formation requise",
+              "Support humain réactif si besoin"
+            ],
+            "reverse": true
+          }
+        },
+        {
+          "key": "showcase_3",
+          "type": "showcase",
+          "content": {
+            "icon": "Zap",
+            "text": "L'administratif tourne tout seul : factures générées automatiquement, scores de bilans calculés, rappels de rendez-vous envoyés. Vous vous concentrez sur vos patients.",
+            "tone": "soft",
+            "type": "showcase",
+            "image": {
+              "alt": "Podologue qui gagne du temps grâce à l'automatisation",
+              "path": "/images/fonctionnalites/podologue-medicarepro-section-2.jpg",
+              "mediaId": null
+            },
+            "title": "Des heures gagnées chaque semaine",
+            "kicker": "Gain de temps",
+            "points": [
+              "Facturation générée 100 % automatiquement",
+              "Scores et grades de bilans calculés",
+              "Rappels de rendez-vous par email et SMS",
+              "Beaucoup moins d'administratif au quotidien"
+            ],
+            "reverse": false
+          }
+        },
+        {
+          "key": "showcase_4",
+          "type": "showcase",
+          "content": {
+            "icon": "FileText",
+            "text": "13 bilans podologiques normés, du pied diabétique au risque de chute en passant par la posturologie, avec scores et grades calculés automatiquement pour un suivi fiable.",
+            "tone": "white",
+            "type": "showcase",
+            "title": "Les bilans les plus complets du marché",
+            "kicker": "Cliniquement complet",
+            "mockup": "bilan",
+            "points": [
+              "13 bilans podologiques inclus",
+              "Scores et grades calculés automatiquement",
+              "Grilles cliniques validées",
+              "Suivi comparatif dans le temps"
+            ],
+            "reverse": true
+          }
+        },
+        {
+          "key": "showcase_5",
+          "type": "showcase",
+          "content": {
+            "icon": "ShieldCheck",
+            "text": "Hébergement HDS en France chez OVHcloud, conformité RGPD, chiffrement de bout en bout et sauvegardes incluses : la sécurité de vos patients est garantie, sans surcoût.",
+            "tone": "soft",
+            "type": "showcase",
+            "image": {
+              "alt": "Infrastructure sécurisée hébergeant les données MediCare Pro",
+              "path": "/images/securite/podologue-medicarepro-servers-section1.jpg",
+              "mediaId": null
+            },
+            "title": "Vos données protégées au plus haut niveau",
+            "kicker": "Confiance",
+            "points": [
+              "Hébergement HDS en France",
+              "Conformité RGPD",
+              "Chiffrement de bout en bout",
+              "Sauvegardes quotidiennes incluses"
+            ],
+            "reverse": false
+          }
+        },
+        {
+          "key": "savings",
+          "type": "savings_compare",
+          "content": {
+            "lead": "Un podologue dépense en moyenne 285 €/mois en outils séparés. MediCare Pro centralise tout à partir de 24,84 €/mois.",
+            "tone": "soft",
+            "type": "savings_compare",
+            "after": {
+              "badge": "Tout inclus",
+              "label": "MediCare Pro",
+              "price": 24.84,
+              "points": [
+                "Agenda et prise de RDV inclus",
+                "Comptabilité intégrée",
+                "Sans aucune option cachée"
+              ],
+              "priceNote": "/mois"
+            },
+            "stats": [
+              {
+                "to": 260,
+                "icon": "TrendingUp",
+                "label": "économisés par mois",
+                "prefix": "−",
+                "suffix": " €"
+              },
+              {
+                "to": 3120,
+                "icon": "Wallet",
+                "label": "économisés par an, en moyenne",
+                "suffix": " €"
+              }
+            ],
+            "title": "Un seul abonnement, pas cinq factures",
+            "before": {
+              "label": "Sans MediCare Pro",
+              "price": 285,
+              "tools": [
+                {
+                  "icon": "Calendar",
+                  "label": "Agenda & prise de RDV en ligne",
+                  "price": "150 €"
+                },
+                {
+                  "icon": "Invoice",
+                  "label": "Logiciel de facturation",
+                  "price": "40 €"
+                },
+                {
+                  "icon": "Calculator",
+                  "label": "Expert-comptable / comptabilité",
+                  "price": "60 €"
+                },
+                {
+                  "icon": "Signature",
+                  "label": "Signature électronique",
+                  "price": "20 €"
+                },
+                {
+                  "icon": "Server",
+                  "label": "Sauvegarde sécurisée",
+                  "price": "15 €"
+                }
+              ],
+              "priceNote": "/mois",
+              "totalLabel": "Total mensuel"
+            },
+            "kicker": "Économies réalisées"
+          }
+        },
+        {
+          "key": "reviews",
+          "type": "reviews",
+          "content": {
+            "tone": "white",
+            "type": "reviews",
+            "title": "Ils nous font confiance",
+            "kicker": "Avis de podologues"
+          }
+        },
+        {
+          "key": "stats",
+          "type": "stats_band",
+          "content": {
+            "type": "stats_band",
+            "stats": [
+              {
+                "to": 260,
+                "icon": "TrendingUp",
+                "label": "économisés par mois en moyenne",
+                "prefix": "−",
+                "suffix": " €"
+              },
+              {
+                "to": 10,
+                "icon": "Layers",
+                "label": "fonctionnalités majeures incluses",
+                "suffix": ""
+              },
+              {
+                "to": 13,
+                "icon": "FileText",
+                "label": "bilans podologiques inclus",
+                "suffix": ""
+              },
+              {
+                "to": 3120,
+                "icon": "Wallet",
+                "label": "économisés par an, en moyenne",
+                "suffix": " €"
+              }
+            ],
+            "title": "Le tout-en-un qui change la donne",
+            "kicker": "En chiffres"
+          }
+        },
+        {
+          "key": "portal",
+          "type": "portal_cards",
+          "content": {
+            "type": "portal_cards",
+            "cards": [
+              {
+                "href": "/fonctionnalites",
+                "icon": "Layers",
+                "stat": "10 fonctionnalités",
+                "text": "Facturation, signature, comptabilité, agenda, bilans et accès sur mobile (PWA) : le détail de tout ce qui est inclus.",
+                "title": "Toutes les fonctionnalités"
+              },
+              {
+                "href": "/tarifs",
+                "icon": "Calculator",
+                "stat": "24,84 €/mois",
+                "text": "Un seul abonnement à 24,84 €/mois, sans option cachée. Comparez et calculez vos économies.",
+                "title": "Tarifs tout inclus"
+              },
+              {
+                "href": "/bilans",
+                "icon": "FileText",
+                "stat": "13 bilans",
+                "text": "Le catalogue de bilans le plus complet du marché, avec scores calculés automatiquement.",
+                "title": "Les 13 bilans podologiques"
+              }
+            ],
+            "title": "Explorer MediCare Pro",
+            "kicker": "Aller plus loin",
+            "linkLabel": "Découvrir"
+          }
+        },
+        {
+          "key": "cta",
+          "type": "cta_panel",
+          "content": {
+            "lead": "Tout-en-un, sans option cachée, et plus de 3 000 € économisés par an en moyenne face aux outils séparés.",
+            "type": "cta_panel",
+            "title": "Tout votre cabinet réuni, pour 24,84 €/mois",
+            "trust": [
+              {
+                "icon": "ShieldCheck",
+                "label": "Hébergé en France (HDS)"
+              },
+              {
+                "icon": "Wallet",
+                "label": "Sans engagement"
+              },
+              {
+                "icon": "Clock",
+                "label": "Opérationnel en 1 jour"
+              }
+            ],
+            "kicker": "Prêt à simplifier votre cabinet ?",
+            "primary": {
+              "href": "app:register:annual",
+              "label": "Je m'abonne"
+            },
+            "secondary": {
+              "href": "/contact",
+              "label": "Demander une démo"
+            }
+          }
+        }
+      ]
+    },
+    "/tarifs": {
+      "title": "Tarifs",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "lead": "Pas d'option payante, pas de module en supplément : un logiciel de podologie complet, toutes fonctionnalités incluses, à partir de 24,84 €/mois.",
+            "type": "page_hero",
+            "image": {
+              "alt": "",
+              "path": "/images/fonctionnalites/podologue-medicarepro-section-4.jpg",
+              "mediaId": null
+            },
+            "title": "Un prix unique, tout compris, sans surprise",
+            "kicker": "Tarifs"
+          }
+        },
+        {
+          "key": "pricing",
+          "type": "pricing",
+          "content": {
+            "type": "pricing",
+            "title": "Une offre unique, **tout inclus**",
+            "ctaBand": {
+              "cta": {
+                "href": "app:register:annual",
+                "label": "Je m'abonne"
+              },
+              "note": "Offre 12 mois · 24,84 €/mois TTC",
+              "text": "Tout inclus. Économisez plus de 3 000 € par an.",
+              "title": "Arrêtez de payer 285 €/mois pour 24,84 €"
+            },
+            "navLinks": [
+              {
+                "href": "/securite",
+                "label": "← Sécurité"
+              },
+              {
+                "href": "/avantages",
+                "label": "Les avantages →"
+              },
+              {
+                "href": "/fonctionnalites",
+                "label": "Toutes les fonctionnalités →"
+              }
+            ],
+            "subtitle": "Pas d'options payantes, pas de modules en supplément. Toutes les fonctionnalités sont incluses.",
+            "tableHead": {
+              "config": "Configuration",
+              "yearly": "Annuel",
+              "monthly": "Mensuel"
+            },
+            "examplesTitle": "Exemples de tarification"
+          }
+        },
+        {
+          "key": "savings",
+          "type": "savings_compare",
+          "content": {
+            "lead": "Un podologue dépense en moyenne 285 €/mois en outils séparés. MediCare Pro centralise tout à partir de 24,84 €/mois.",
+            "type": "savings_compare",
+            "after": {
+              "label": "MediCare Pro, tout inclus",
+              "price": 24.84,
+              "priceNote": "/mois"
+            },
+            "stats": [
+              {
+                "label": "par mois face aux outils séparés",
+                "value": "−260 €"
+              },
+              {
+                "label": "sur l'offre 12 mois (60,48 €/an)",
+                "value": "−17 %"
+              },
+              {
+                "label": "d'option cachée, tout est inclus",
+                "value": "0 €"
+              }
+            ],
+            "title": "Combien coûte un logiciel de podologie ?",
+            "before": {
+              "label": "Outils séparés",
+              "price": 285,
+              "priceNote": "/mois"
+            },
+            "kicker": "Économies réalisées",
+            "result": "Soit **+3 000 € économisés par an**, en moyenne."
+          }
+        },
+        {
+          "key": "faq",
+          "type": "faq",
+          "content": {
+            "type": "faq",
+            "title": "Vous vous demandez…",
+            "kicker": "Questions fréquentes"
+          }
+        }
+      ]
+    },
+    "/securite": {
+      "title": "Sécurité",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "ctas": [
+              {
+                "href": "/contact",
+                "label": "Poser une question"
+              },
+              {
+                "href": "/tarifs",
+                "label": "Voir les tarifs"
+              }
+            ],
+            "lead": "Bilans podologiques, ordonnances, documents signés : tout ce que contient un dossier patient est hébergé en HDS chez OVHcloud en France, chiffré de bout en bout et conforme RGPD.",
+            "type": "page_hero",
+            "image": {
+              "alt": "Connexion sécurisée au logiciel depuis un smartphone",
+              "path": "/images/securite/podologue-medicarepro-servers-hero.jpg",
+              "mediaId": null
+            },
+            "title": "Vos dossiers patients et vos bilans, **protégés au plus haut niveau.**",
+            "trust": [
+              {
+                "icon": "BadgeCheck",
+                "label": "Certifié HDS"
+              },
+              {
+                "icon": "Shield",
+                "label": "Conforme RGPD"
+              },
+              {
+                "icon": "Lock",
+                "label": "Chiffré de bout en bout"
+              },
+              {
+                "icon": "Globe",
+                "label": "Données en France"
+              }
+            ],
+            "kicker": "Sécurité & conformité"
+          }
+        },
+        {
+          "key": "showcase_1",
+          "type": "showcase",
+          "content": {
+            "icon": "Server",
+            "text": "Les dossiers et bilans de vos patients sont hébergés chez un prestataire certifié Hébergeur de Données de Santé (HDS), exclusivement sur le territoire français. Aucune donnée patient ne quitte la France.",
+            "tone": "soft",
+            "type": "showcase",
+            "image": {
+              "alt": "Baies de serveurs hébergeant les données de santé MediCare Pro",
+              "path": "/images/securite/podologue-medicarepro-servers-section1.jpg",
+              "mediaId": null
+            },
+            "title": "Hébergement HDS en France",
+            "kicker": "Infrastructure",
+            "points": [
+              "Certification HDS conforme à l'article L.1111-8 du Code de la santé publique",
+              "Datacenters situés sur le sol français",
+              "Redondance et haute disponibilité de l'infrastructure",
+              "Isolation stricte des environnements de production"
+            ],
+            "reverse": false
+          }
+        },
+        {
+          "key": "showcase_2",
+          "type": "showcase",
+          "content": {
+            "icon": "Globe",
+            "text": "Nous nous appuyons sur OVHcloud, leader européen du cloud et hébergeur certifié HDS. Les données de votre patientèle sont stockées dans ses datacenters français, sous souveraineté européenne, à l'abri des législations extra-européennes.",
+            "tone": "white",
+            "type": "showcase",
+            "image": {
+              "alt": "Couloir de datacenter OVHcloud hébergeant MediCare Pro",
+              "path": "/images/securite/podologue-medicarepro-servers-section2.jpg",
+              "mediaId": null
+            },
+            "title": "Hébergé chez OVHcloud, datacenters en France",
+            "kicker": "Hébergeur",
+            "points": [
+              "OVHcloud : hébergeur certifié HDS et souveraineté européenne",
+              "Datacenters Tier III+ en France, sécurisés 24h/24",
+              "Aucune dépendance au Cloud Act américain",
+              "Engagement de réversibilité de vos données"
+            ],
+            "reverse": true
+          }
+        },
+        {
+          "key": "showcase_3",
+          "type": "showcase",
+          "content": {
+            "icon": "Lock",
+            "text": "Du bilan diabétique à la facture, vos données sont chiffrées en transit et au repos. Les communications passent par des canaux TLS et le stockage est protégé par un chiffrement AES robuste : même en cas d'accès physique, les données restent illisibles.",
+            "tone": "soft",
+            "type": "showcase",
+            "image": {
+              "alt": "Flux de données chiffrées illustré par du code binaire",
+              "path": "/images/securite/podologue-medicarepro-servers-section3.jpg",
+              "mediaId": null
+            },
+            "title": "Chiffrement de bout en bout",
+            "kicker": "Chiffrement",
+            "points": [
+              "Chiffrement AES-256 des données au repos",
+              "Connexions chiffrées TLS 1.3 de bout en bout",
+              "Authentification forte pour bloquer tout accès non autorisé",
+              "Cloisonnement des accès par rôle (podologue, cabinet)"
+            ],
+            "reverse": false
+          }
+        },
+        {
+          "key": "showcase_4",
+          "type": "showcase",
+          "content": {
+            "icon": "Shield",
+            "text": "Le traitement des données de votre cabinet respecte le Règlement Général sur la Protection des Données : finalités déclarées, minimisation, consentement et respect intégral des droits de vos patients. Vous restez maître de vos données.",
+            "tone": "white",
+            "type": "showcase",
+            "image": {
+              "alt": "Conformité RGPD et souveraineté des données européennes",
+              "path": "/images/securite/podologue-medicarepro-servers-section4.jpg",
+              "mediaId": null
+            },
+            "title": "Conformité RGPD & droits des patients",
+            "kicker": "Conformité",
+            "points": [
+              "Finalités de traitement déclarées et limitées",
+              "Droit d'accès, de rectification et d'effacement garantis",
+              "Registre des traitements tenu à jour",
+              "Sous-traitants conformes RGPD et localisés en Europe"
+            ],
+            "reverse": true
+          }
+        },
+        {
+          "key": "guarantees",
+          "type": "stats_band",
+          "content": {
+            "type": "stats_band",
+            "stats": [
+              {
+                "to": 99.9,
+                "icon": "Server",
+                "label": "de disponibilité garantie",
+                "suffix": " %",
+                "decimals": 1
+              },
+              {
+                "to": 256,
+                "icon": "Key",
+                "label": "de chiffrement AES des données",
+                "suffix": " bits"
+              },
+              {
+                "to": 24,
+                "icon": "Refresh",
+                "label": "fréquence des sauvegardes",
+                "suffix": " h"
+              },
+              {
+                "to": 100,
+                "icon": "Globe",
+                "label": "des données hébergées en France",
+                "suffix": " %"
+              }
+            ],
+            "title": "La sécurité, mesurée et garantie",
+            "kicker": "Nos garanties"
+          }
+        },
+        {
+          "key": "host",
+          "type": "host_band",
+          "content": {
+            "text": "MediCare Pro s'appuie sur OVHcloud, leader européen du cloud et acteur reconnu de l'hébergement de données de santé. Vos données patients restent en France, sous protection européenne.",
+            "type": "host_band",
+            "title": "Un hébergement souverain, en qui vous pouvez avoir confiance",
+            "kicker": "Infrastructure de confiance",
+            "points": [
+              "Hébergeur agréé pour les données de santé (HDS)",
+              "Souveraineté européenne, hors Cloud Act",
+              "Datacenters français sécurisés en continu"
+            ],
+            "logoCaption": "Hébergeur certifié HDS"
+          }
+        },
+        {
+          "key": "portal",
+          "type": "portal_cards",
+          "content": {
+            "type": "portal_cards",
+            "cards": [
+              {
+                "href": "/fonctionnalites",
+                "icon": "FileText",
+                "text": "Facturation, signature, comptabilité, agenda, bilans et accès sur mobile (PWA) : tout votre cabinet réuni.",
+                "title": "Toutes les fonctionnalités"
+              },
+              {
+                "href": "/tarifs",
+                "icon": "CheckCircle",
+                "text": "Un seul abonnement, sans option cachée. Sécurité, mises à jour et support compris.",
+                "title": "Tarifs tout inclus"
+              },
+              {
+                "href": "/bilans",
+                "icon": "BadgeCheck",
+                "text": "Des bilans normés avec scores calculés automatiquement, pour un suivi patient sécurisé.",
+                "title": "Les 13 bilans podologiques"
+              }
+            ],
+            "title": "Découvrir MediCare Pro",
+            "kicker": "Aller plus loin",
+            "linkLabel": "Découvrir"
+          }
+        },
+        {
+          "key": "cta",
+          "type": "cta_panel",
+          "content": {
+            "lead": "Hébergement HDS en France, chiffrement de bout en bout et conformité RGPD : tout est inclus, à partir de 24,84 €/mois.",
+            "type": "cta_panel",
+            "title": "Vos données patients, entre de bonnes mains",
+            "kicker": "Vos patients méritent le meilleur",
+            "primary": {
+              "href": "app:register:annual",
+              "label": "Je m'abonne"
+            },
+            "secondary": {
+              "href": "/contact",
+              "label": "Demander une démo"
+            }
+          }
+        }
+      ]
+    },
+    "/a-propos": {
+      "title": "À propos",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "ctas": [
+              {
+                "href": "/contact",
+                "label": "Nous contacter"
+              },
+              {
+                "href": "/fonctionnalites",
+                "label": "Découvrir le logiciel"
+              }
+            ],
+            "lead": "Notre mission : réunir tout ce dont un cabinet de podologie a besoin dans une seule application, simple et conforme.",
+            "type": "page_hero",
+            "image": {
+              "alt": "",
+              "path": "/images/bilans-cabinet.jpg",
+              "mediaId": null
+            },
+            "title": "Conçu par des podologues, pour des podologues",
+            "kicker": "À propos",
+            "imagePos": "center 45%"
+          }
+        },
+        {
+          "key": "story",
+          "type": "story",
+          "content": {
+            "type": "story",
+            "title": "Né dans un cabinet, pas dans un open space.",
+            "kicker": "Notre histoire",
+            "signature": "L'équipe MediCare Pro",
+            "paragraphs": [
+              "MediCare Pro est parti d'un constat simple : un podologue jongle en moyenne avec **quatre logiciels** (patients, agenda, facturation, comptabilité) pour près de **285 € par mois**. Des outils qui ne se parlent pas, et des heures d'administratif qui s'accumulent le soir.",
+              "Nous avons donc construit l'outil que nous aurions voulu trouver : **une seule application**, du dossier patient à la comptabilité, pensée pour les journées réelles d'un cabinet, pas pour une plaquette commerciale.",
+              "Chaque fonctionnalité est née d'une demande de praticien ; c'est encore comme ça que MediCare Pro évolue aujourd'hui."
+            ]
+          }
+        },
+        {
+          "key": "timeline",
+          "type": "timeline",
+          "content": {
+            "type": "timeline",
+            "steps": [
+              {
+                "text": "Quatre logiciels, près de 285 € par mois, et des soirées entières perdues en paperasse : la gestion du cabinet grignote le temps de soin.",
+                "title": "Le constat"
+              },
+              {
+                "text": "Plutôt que d'empiler un outil de plus, tout réunir dans une seule application pensée pour les journées réelles d'un podologue.",
+                "title": "Le déclic"
+              },
+              {
+                "text": "Dossiers patients, 13 bilans normés, facturation, agenda et comptabilité prennent forme, testés en cabinet, pas en salle de réunion.",
+                "title": "Le produit"
+              },
+              {
+                "text": "Une communauté de podologues qui fait évoluer l'outil en continu, une fonctionnalité à la fois.",
+                "title": "Aujourd'hui"
+              }
+            ]
+          }
+        },
+        {
+          "key": "stats",
+          "type": "stats_band",
+          "content": {
+            "type": "stats_band",
+            "stats": [
+              {
+                "to": 13,
+                "icon": "FileText",
+                "label": "bilans podologiques normés, scores calculés automatiquement",
+                "suffix": "",
+                "decimals": 0
+              },
+              {
+                "to": 3120,
+                "icon": "Wallet",
+                "label": "économisés par an en moyenne face aux outils séparés",
+                "suffix": " €",
+                "decimals": 0
+              },
+              {
+                "to": 100,
+                "icon": "ShieldCheck",
+                "label": "des données hébergées en France, certifié HDS",
+                "suffix": " %",
+                "decimals": 0
+              },
+              {
+                "to": 24.84,
+                "icon": "Invoice",
+                "label": "par mois tout compris, sans option cachée",
+                "suffix": " €",
+                "decimals": 2
+              }
+            ],
+            "title": "MediCare Pro aujourd'hui",
+            "kicker": "En chiffres"
+          }
+        },
+        {
+          "key": "values",
+          "type": "values",
+          "content": {
+            "type": "values",
+            "items": [
+              {
+                "icon": "CheckCircle",
+                "text": "Une prise en main immédiate, sans formation.",
+                "title": "Simplicité"
+              },
+              {
+                "icon": "Grid",
+                "text": "Patients, factures, compta, agenda : un seul outil.",
+                "title": "Tout-en-un"
+              },
+              {
+                "icon": "ShieldCheck",
+                "text": "RGPD et données de santé hébergées en HDS.",
+                "title": "Conformité"
+              },
+              {
+                "icon": "Lock",
+                "text": "Chiffrement complet, authentification forte.",
+                "title": "Sécurité"
+              },
+              {
+                "icon": "Clock",
+                "text": "Facturation et bilans automatisés.",
+                "title": "Gain de temps"
+              }
+            ],
+            "title": "Pensé pour votre quotidien",
+            "kicker": "Nos engagements",
+            "teaserHref": "/avantages"
+          }
+        },
+        {
+          "key": "reviews",
+          "type": "reviews",
+          "content": {
+            "tone": "white",
+            "type": "reviews",
+            "title": "Ils nous font confiance",
+            "kicker": "Avis de podologues"
+          }
+        },
+        {
+          "key": "cross_links",
+          "type": "cross_links",
+          "content": {
+            "type": "cross_links",
+            "links": [
+              {
+                "href": "/avantages",
+                "label": "Les avantages"
+              },
+              {
+                "href": "/securite",
+                "label": "Sécurité des données"
+              },
+              {
+                "href": "/bilans",
+                "label": "Les bilans podologiques"
+              }
+            ]
+          }
+        },
+        {
+          "key": "cta_band",
+          "type": "cta_band",
+          "content": {
+            "cta": {
+              "href": "app:register:annual",
+              "label": "Je m'abonne"
+            },
+            "text": "Abonnez-vous dès aujourd'hui et centralisez tout votre cabinet.",
+            "tone": "soft",
+            "type": "cta_band",
+            "title": "Ne laissez plus l'administratif vous freiner"
+          }
+        }
+      ]
+    },
+    "/contact": {
+      "title": "Contact",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "lead": "Une question, une démo, un abonnement ? Notre équipe vous répond sous 24 h ouvrées. Hébergement HDS en France, données conformes RGPD.",
+            "type": "page_hero",
+            "image": {
+              "alt": "",
+              "path": "/images/fonctionnalites/podologue-medicarepro-section-1.jpg",
+              "mediaId": null
+            },
+            "title": "Parlons de votre cabinet de podologie",
+            "kicker": "Contact"
+          }
+        },
+        {
+          "key": "channels",
+          "type": "contact_channels",
+          "content": {
+            "form": {
+              "sub": "Dites-nous en un mot où en est votre cabinet, on s'occupe du reste.",
+              "title": "Demander une démo",
+              "consent": "J'accepte que mes données soient traitées conformément à la politique de confidentialité.",
+              "footNote": "Données hébergées en France (HDS), chiffrées et conformes RGPD.",
+              "submitLabel": "Envoyer ma demande",
+              "successText": "Merci pour votre confiance. Un membre de l'équipe revient vers vous sous 24 h ouvrées pour organiser la suite.",
+              "successTitle": "Message bien reçu !"
+            },
+            "text": "Une question sur les tarifs, la migration de vos données ou la conformité HDS ? Choisissez le canal qui vous arrange, on vous répond vite, et sans jargon.",
+            "type": "contact_channels",
+            "title": "Une équipe qui connaît vos journées",
+            "kicker": "Nous écrire",
+            "hdsLine": "Vos données sont hébergées en France (HDS), chiffrées et conformes RGPD.",
+            "channels": [
+              {
+                "href": "mailto:contact@medicarepro.fr",
+                "icon": "Mail",
+                "note": "Réponse sous 24 h ouvrées",
+                "title": "Par email",
+                "value": "contact@medicarepro.fr"
+              },
+              {
+                "href": "tel:+33762596653",
+                "icon": "Phone",
+                "note": "Du lundi au vendredi, 9 h – 18 h",
+                "title": "Par téléphone",
+                "value": "07 62 59 66 53"
+              },
+              {
+                "icon": "Headset",
+                "note": "Gratuit et sans engagement",
+                "title": "Démo en visio",
+                "value": "30 minutes, sur vos cas concrets"
+              }
+            ]
+          }
+        },
+        {
+          "key": "steps",
+          "type": "contact_steps",
+          "content": {
+            "type": "contact_steps",
+            "steps": [
+              {
+                "text": "Sous 24 h ouvrées, par email ou téléphone, selon votre préférence.",
+                "title": "On vous répond"
+              },
+              {
+                "text": "Une démo personnalisée de 30 minutes, sur les cas concrets de votre cabinet.",
+                "title": "On vous montre"
+              },
+              {
+                "text": "Import de vos données et cabinet opérationnel en une journée.",
+                "title": "Vous démarrez"
+              }
+            ],
+            "title": "De votre message à un cabinet équipé",
+            "kicker": "Et ensuite ?"
+          }
+        },
+        {
+          "key": "cross_links",
+          "type": "cross_links",
+          "content": {
+            "type": "cross_links",
+            "links": [
+              {
+                "href": "/tarifs",
+                "label": "Voir les tarifs"
+              },
+              {
+                "href": "/fonctionnalites",
+                "label": "Les fonctionnalités"
+              },
+              {
+                "href": "/securite",
+                "label": "Sécurité des données"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "/mentions-legales": {
+      "title": "Mentions légales",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "lead": "Informations relatives à l'éditeur et à l'hébergement du site medicarepro.fr.",
+            "type": "page_hero",
+            "image": {
+              "alt": "",
+              "path": "/images/about-app.jpg",
+              "mediaId": null
+            },
+            "title": "Mentions légales",
+            "kicker": "Informations légales"
+          }
+        },
+        {
+          "key": "body",
+          "type": "rich_text",
+          "content": {
+            "body": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "Éditeur du site",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Le site medicarepro.fr est édité par ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "MEDICARE PRO",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "text": ", société par actions simplifiée (SAS) au capital de 1 000 €, immatriculée au RCS d'Aix-en-Provence sous le numéro 102 034 121 (SIRET 102 034 121 00016), dont le siège social est situé 340 chemin du plan marseillais, 13320 Bouc-Bel-Air, France.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Numéro de TVA intracommunautaire : [À COMPLÉTER]. Directeur de la publication : [À COMPLÉTER : nom du dirigeant].",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Contact : ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "contact@medicarepro.fr",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "mailto:contact@medicarepro.fr"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": ".",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "Hébergement",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Le site est hébergé par OVHcloud (OVH SAS), 2 rue Kellermann, 59100 Roubaix, France — téléphone : 1007 — ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "www.ovhcloud.com",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "rel": "noopener noreferrer",
+                            "href": "https://www.ovhcloud.com",
+                            "target": "_blank"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": ". Les données de santé traitées par l'application MediCare Pro sont hébergées en France chez un hébergeur certifié HDS (Hébergeur de Données de Santé).",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "Prestataire de paiement",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Paiement sécurisé par carte bancaire : Monetico Paiement (Crédit Industriel et Commercial — CIC / Euro-Information). Les reconductions d'abonnement sont opérées par le CIC sur la carte enregistrée lors de la souscription. Les données de carte bancaire sont saisies exclusivement sur les pages de paiement sécurisées de Monetico et ne transitent jamais par le site medicarepro.fr.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "Propriété intellectuelle",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "L'ensemble des contenus du site (textes, visuels, logos, interfaces, marque « MediCare Pro ») est protégé par le droit de la propriété intellectuelle. Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable de l'éditeur est interdite et constitue une contrefaçon sanctionnée par le Code de la propriété intellectuelle.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "Données personnelles",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Les traitements de données personnelles réalisés via ce site sont décrits dans notre ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "politique de confidentialité",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/confidentialite"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": ".",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "Droit applicable",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Le présent site est soumis au droit français. En cas de litige, et à défaut de résolution amiable, les tribunaux français seront seuls compétents.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "type": "rich_text"
+          }
+        }
+      ]
+    },
+    "/confidentialite": {
+      "title": "Politique de confidentialité",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "lead": "Comment nous collectons, utilisons et protégeons vos données personnelles, conformément au RGPD.",
+            "type": "page_hero",
+            "image": {
+              "alt": "",
+              "path": "/images/securite/podologue-medicarepro-servers-section1.jpg",
+              "mediaId": null
+            },
+            "title": "Politique de confidentialité",
+            "kicker": "Informations légales"
+          }
+        },
+        {
+          "key": "body",
+          "type": "rich_text",
+          "content": {
+            "body": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "La politique de confidentialité décrit comment ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "MEDICARE PRO",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "text": " collecte, traite, conserve et protège les données personnelles — y compris les données de santé — dans le cadre du site medicarepro.fr et du logiciel MediCare Pro, conformément au RGPD et à la loi Informatique et Libertés.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Version officielle en vigueur : ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "Version 2.1 — Juillet 2026",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "text": ".",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Le document officiel ci-dessous fait foi",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "text": " — cette page n'en est qu'une présentation, sans valeur contractuelle : ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "télécharger la politique de confidentialité (PDF, version 2.1)",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/legal/Politique_Confidentialite_MedicarePro_v2.1.pdf"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": ".",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "Ce que couvre ce document",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "bulletList",
+                  "content": [
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "text": "L'identité du responsable et du sous-traitant : MediCare Pro agit en sous-traitant (art. 28 RGPD) pour le compte des praticiens, responsables du traitement des données de leurs patients.",
+                              "type": "text"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "text": "Les données personnelles collectées, les finalités et les bases légales de chaque traitement.",
+                              "type": "text"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "text": "Les destinataires des données et les durées de conservation appliquées.",
+                              "type": "text"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "text": "Les mesures de sécurité et l'hébergement des données de santé en France chez un hébergeur certifié HDS.",
+                              "type": "text"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "text": "Vos droits (accès, rectification, effacement, limitation, opposition, portabilité) et leurs modalités d'exercice.",
+                              "type": "text"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "text": "Les cookies, l'absence de transfert hors Union européenne et le contact du délégué à la protection des données (DPO).",
+                              "type": "text"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "Exercer vos droits",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Pour exercer vos droits sur vos données, écrivez-nous à ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "contact@medicarepro.fr",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "mailto:contact@medicarepro.fr"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": ". Vous pouvez également introduire une réclamation auprès de la CNIL (",
+                      "type": "text"
+                    },
+                    {
+                      "text": "www.cnil.fr",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "rel": "noopener noreferrer",
+                            "href": "https://www.cnil.fr",
+                            "target": "_blank"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": "). Pour en savoir plus sur nos mesures techniques, consultez la page ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "Sécurité",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/securite"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": ".",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "type": "rich_text"
+          }
+        }
+      ]
+    },
+    "/cgu": {
+      "title": "Conditions générales d'utilisation",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "lead": "Les présentes conditions régissent l'utilisation du site vitrine medicarepro.fr.",
+            "type": "page_hero",
+            "image": {
+              "alt": "",
+              "path": "/images/fonctionnalites/podologue-medicarepro-section-2.jpg",
+              "mediaId": null
+            },
+            "title": "Conditions générales d'utilisation",
+            "kicker": "Informations légales"
+          }
+        },
+        {
+          "key": "body",
+          "type": "rich_text",
+          "content": {
+            "body": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "1. Objet",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Les présentes conditions générales d'utilisation (CGU) encadrent l'accès et l'utilisation du site medicarepro.fr (le « Site »), édité par MEDICARE PRO, SAS au capital de 1 000 € (voir les ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "mentions légales",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/mentions-legales"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": "). En naviguant sur le Site, l'utilisateur accepte les présentes CGU sans réserve.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "2. Description du service",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Le Site est un site vitrine présentant MediCare Pro, logiciel de gestion de cabinet destiné aux pédicures-podologues : dossiers patients, facturation, comptabilité, agenda, bilans podologiques et signature électronique. La souscription à l'abonnement s'effectue en ligne sur le Site et est régie par les ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "conditions générales de vente",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/cgv"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": ". L'utilisation du logiciel s'effectue sur l'application dédiée (app.medicarepro.fr), régie par ses conditions contractuelles propres.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "3. Accès au Site",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Le Site est accessible gratuitement, 24 h/24 et 7 j/7, sous réserve des opérations de maintenance et des aléas techniques. L'éditeur ne saurait être tenu responsable d'une indisponibilité temporaire du Site.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "4. Propriété intellectuelle",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Tous les éléments du Site (textes, visuels, logos, marque « MediCare Pro », interfaces) sont protégés par le droit de la propriété intellectuelle et demeurent la propriété exclusive de l'éditeur. Toute reproduction non autorisée constitue une contrefaçon.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "5. Responsabilité",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Les informations publiées sur le Site (dont les contenus du blog à destination des professionnels) sont fournies à titre informatif et ne constituent ni un avis médical, ni un engagement contractuel. L'éditeur s'efforce d'assurer l'exactitude des informations mais ne peut la garantir de manière absolue.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "6. Liens externes",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Le Site peut contenir des liens vers des sites tiers. L'éditeur n'exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "7. Données personnelles",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Les traitements de données personnelles liés au Site sont décrits dans la ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "politique de confidentialité",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/confidentialite"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": ".",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "text": "8. Droit applicable",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Les présentes CGU sont soumises au droit français. Tout litige relatif à leur interprétation ou leur exécution relève, à défaut de résolution amiable, de la compétence des tribunaux français.",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Dernière mise à jour : [À COMPLÉTER : date].",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "type": "rich_text"
+          }
+        }
+      ]
+    },
+    "/cgv": {
+      "title": "Conditions générales de vente",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "type": "page_hero",
+            "kicker": "Informations légales",
+            "title": "Conditions générales de vente",
+            "lead": "Conditions applicables à la souscription de l'abonnement MediCare Pro par les professionnels — version 2.1 (juillet 2026). Le document officiel PDF fait foi.",
+            "image": {
+              "mediaId": null,
+              "path": "/images/fonctionnalites/podologue-medicarepro-section-2.jpg",
+              "alt": ""
+            }
+          }
+        },
+        {
+          "key": "body",
+          "type": "rich_text",
+          "content": {
+            "type": "rich_text",
+            "body": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Les conditions générales de vente (CGV) régissent la souscription à l'abonnement au logiciel SaaS MediCare Pro, édité par "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "text": "MEDICARE PRO"
+                    },
+                    {
+                      "type": "text",
+                      "text": ", SAS au capital de 1 000 €, RCS Aix-en-Provence 102 034 121 (voir les "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/mentions-legales"
+                          }
+                        }
+                      ],
+                      "text": "mentions légales"
+                    },
+                    {
+                      "type": "text",
+                      "text": "). Elles s'appliquent exclusivement aux professionnels de santé agissant dans le cadre de leur activité ; toute souscription emporte leur acceptation sans réserve."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Version officielle en vigueur : "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "text": "Version 2.1 — Juillet 2026"
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "text": "Le document officiel ci-dessous fait foi"
+                    },
+                    {
+                      "type": "text",
+                      "text": " — cette page n'en est qu'une présentation, sans valeur contractuelle : "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/legal/CGV_MedicarePro_v2.1.pdf"
+                          }
+                        }
+                      ],
+                      "text": "télécharger les CGV (PDF, version 2.1)"
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Ce que couvre ce document"
+                    }
+                  ]
+                },
+                {
+                  "type": "bulletList",
+                  "content": [
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "La souscription en ligne à l'abonnement et la description du service."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "Les offres et tarifs en vigueur, la facturation et le paiement (carte bancaire via Monetico)."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "Le renouvellement de l'abonnement : reconduction automatique mensuelle par carte pour l'offre sans engagement (montant, périodicité, modalités d'arrêt) ; paiement annuel unique, sans reconduction, renouvelé sur rappel pour l'offre 12 mois."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "La résiliation selon la formule choisie (sans engagement ou engagement 12 mois)."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "L'hébergement des données, les garanties et responsabilités, le droit applicable et la médiation."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "L'"
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/dpa"
+                          }
+                        }
+                      ],
+                      "text": "accord de traitement des données (DPA)"
+                    },
+                    {
+                      "type": "text",
+                      "text": " constitue l'annexe 1 des CGV. Pour toute question, écrivez-nous à "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "mailto:contact@medicarepro.fr"
+                          }
+                        }
+                      ],
+                      "text": "contact@medicarepro.fr"
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "/dpa": {
+      "title": "Accord de Traitement des Données (DPA)",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "type": "page_hero",
+            "kicker": "Informations légales",
+            "title": "Accord de Traitement des Données (DPA)",
+            "lead": "L'accord de sous-traitance des données prévu par l'article 28 du RGPD — version 2.1 (juillet 2026). Le document officiel PDF fait foi.",
+            "image": {
+              "mediaId": null,
+              "path": "/images/fonctionnalites/podologue-medicarepro-section-2.jpg",
+              "alt": ""
+            }
+          }
+        },
+        {
+          "key": "body",
+          "type": "rich_text",
+          "content": {
+            "type": "rich_text",
+            "body": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "L'accord de traitement des données (Data Processing Agreement, DPA) constitue l'annexe 1 des "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/cgv"
+                          }
+                        }
+                      ],
+                      "text": "conditions générales de vente"
+                    },
+                    {
+                      "type": "text",
+                      "text": ". Conclu en application de l'article 28 du RGPD, il encadre la relation entre le praticien, responsable du traitement des données de ses patients, et "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "text": "MEDICARE PRO"
+                    },
+                    {
+                      "type": "text",
+                      "text": ", qui agit en qualité de sous-traitant."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Version officielle en vigueur : "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "text": "Version 2.1 — Juillet 2026"
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "text": "Le document officiel ci-dessous fait foi"
+                    },
+                    {
+                      "type": "text",
+                      "text": " — cette page n'en est qu'une présentation, sans valeur contractuelle : "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/legal/DPA_MedicarePro_v2.1.pdf"
+                          }
+                        }
+                      ],
+                      "text": "télécharger le DPA (PDF, version 2.1)"
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Ce que couvre ce document"
+                    }
+                  ]
+                },
+                {
+                  "type": "bulletList",
+                  "content": [
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "L'objet et la description du traitement : catégories de données (dont données de santé) et de personnes concernées."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "Les obligations du sous-traitant : instructions, confidentialité, sécurité et sous-traitants ultérieurs."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "La notification des violations de données et l'assistance au responsable de traitement."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "Les transferts de données, le délégué à la protection des données (DPO) et le registre des traitements."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "Le sort des données en fin de contrat, l'audit, la responsabilité et le droit applicable."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Pour toute question sur ce document, écrivez-nous à "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "mailto:contact@medicarepro.fr"
+                          }
+                        }
+                      ],
+                      "text": "contact@medicarepro.fr"
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "/cookies": {
+      "title": "Politique de Cookies",
+      "sections": [
+        {
+          "key": "hero",
+          "type": "page_hero",
+          "content": {
+            "type": "page_hero",
+            "kicker": "Informations légales",
+            "title": "Politique de Cookies",
+            "lead": "Des cookies techniques uniquement, conformément à la directive ePrivacy et aux recommandations de la CNIL — version 2.1 (juillet 2026). Le document officiel PDF fait foi.",
+            "image": {
+              "mediaId": null,
+              "path": "/images/fonctionnalites/podologue-medicarepro-section-2.jpg",
+              "alt": ""
+            }
+          }
+        },
+        {
+          "key": "body",
+          "type": "rich_text",
+          "content": {
+            "type": "rich_text",
+            "body": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "La politique de cookies décrit les cookies et le stockage local utilisés par le site medicarepro.fr et le logiciel MediCare Pro, conformément à la directive ePrivacy, à l'article 82 de la loi Informatique et Libertés et aux recommandations de la CNIL. "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "text": "MediCare Pro utilise exclusivement des cookies techniques"
+                    },
+                    {
+                      "type": "text",
+                      "text": " : aucun cookie publicitaire, analytique ou de traçage n'est déposé."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Version officielle en vigueur : "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "text": "Version 2.1 — Juillet 2026"
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "text": "Le document officiel ci-dessous fait foi"
+                    },
+                    {
+                      "type": "text",
+                      "text": " — cette page n'en est qu'une présentation, sans valeur contractuelle : "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/legal/Politique_Cookies_MedicarePro_v2.1.pdf"
+                          }
+                        }
+                      ],
+                      "text": "télécharger la politique de cookies (PDF, version 2.1)"
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "attrs": {
+                    "level": 2
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Ce que couvre ce document"
+                    }
+                  ]
+                },
+                {
+                  "type": "bulletList",
+                  "content": [
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "La définition des cookies et du stockage local, et leur rôle dans le fonctionnement du service."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "La liste des cookies techniques utilisés (session, authentification, sécurité, préférences) et leurs finalités."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "La base légale : des cookies strictement nécessaires, exemptés de consentement préalable."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "La gestion des cookies depuis le navigateur et les mesures de sécurité appliquées."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Le traitement des données personnelles est détaillé dans la "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "/confidentialite"
+                          }
+                        }
+                      ],
+                      "text": "politique de confidentialité"
+                    },
+                    {
+                      "type": "text",
+                      "text": ". Pour toute question, écrivez-nous à "
+                    },
+                    {
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "mailto:contact@medicarepro.fr"
+                          }
+                        }
+                      ],
+                      "text": "contact@medicarepro.fr"
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "menus": {
+    "header": [
+      {
+        "href": "/fonctionnalites",
+        "label": "Le logiciel",
+        "children": [
+          {
+            "href": "/fonctionnalites",
+            "label": "Toutes les fonctionnalités"
+          },
+          {
+            "href": "/fonctionnalites#agenda",
+            "label": "Agenda et rappels"
+          },
+          {
+            "href": "/bilans",
+            "label": "Bilans podologiques"
+          },
+          {
+            "href": "/fonctionnalites#facturation",
+            "label": "Facturation et carte Vitale"
+          },
+          {
+            "href": "/fonctionnalites#comptabilite",
+            "label": "Comptabilité"
+          },
+          {
+            "href": "/avantages",
+            "label": "Avantages"
+          }
+        ]
+      },
+      {
+        "href": "/tarifs",
+        "label": "Nos services",
+        "children": [
+          {
+            "href": "/tarifs",
+            "label": "Tarifs"
+          },
+          {
+            "href": "/securite",
+            "label": "Sécurité et hébergement HDS"
+          },
+          {
+            "href": "/contact",
+            "label": "Démonstration personnalisée"
+          }
+        ]
+      },
+      {
+        "href": "/logiciel-podologue",
+        "label": "Partout en France"
+      },
+      {
+        "href": "/blog",
+        "label": "Ressources",
+        "children": [
+          {
+            "href": "/blog",
+            "label": "Blog"
+          },
+          {
+            "href": "/tarifs#faq",
+            "label": "Questions fréquentes"
+          },
+          {
+            "href": "/a-propos",
+            "label": "Qui sommes-nous ?"
+          }
+        ]
+      }
+    ]
+  },
+  "settings": {
+    "header": {
+      "drawer": {
+        "title": "Votre partenaire pour la\nsanté du cabinet",
+        "socials": [
+          {
+            "href": "https://www.facebook.com/people/MedicarePro/61594602694325/",
+            "icon": "Facebook",
+            "label": "Facebook"
+          },
+          {
+            "href": "https://www.instagram.com/medicarepro.fr/",
+            "icon": "Instagram",
+            "label": "Instagram"
+          },
+          {
+            "href": "https://www.youtube.com/@medicarepro-fr",
+            "icon": "YouTube",
+            "label": "YouTube"
+          }
+        ],
+        "followLabel": "Suivez-nous"
+      },
+      "logoLabel": "MediCare Pro",
+      "loginLabel": "Connexion"
+    },
+    "footer": {
+      "badges": [
+        {
+          "icon": null,
+          "label": "Hébergé en France · HDS"
+        },
+        {
+          "icon": "ShieldCheck",
+          "label": "RGPD · Données chiffrées"
+        }
+      ],
+      "tagline": "Le logiciel tout-en-un des podologues : dossiers patients, bilans, facturation, agenda et comptabilité réunis au même endroit.",
+      "copyright": "© 2026 MediCare Pro. Tous droits réservés.",
+      "newsletter": {
+        "text": "Conseils et nouveautés pour votre cabinet, une fois par mois.",
+        "heading": "Restez informé",
+        "inputLabel": "Votre adresse email",
+        "buttonLabel": "Envoyer",
+        "placeholder": "vous@email.com"
+      },
+      "followLabel": "Suivez-nous",
+      "productHeading": "Produit",
+      "resourcesHeading": "Ressources"
+    },
+    "sideTabs": {
+      "review": {
+        "href": "#",
+        "icon": "Star",
+        "label": "Laissez un avis"
+      },
+      "subscribe": {
+        "href": "app:register",
+        "icon": "ShieldPlus",
+        "label": "Je m'abonne"
+      }
+    },
+    "rating": {
+      "label": "note moyenne · podologues abonnés",
+      "value": "4,9/5"
+    },
+    "promoBanner": {
+      "href": "/tarifs",
+      "text": "**Offre 12 mois :** MediCare Pro à **24,84 €/mois** au lieu de ~~29,88 €/mois~~",
+      "enabled": true,
+      "linkLabel": "J'en profite"
+    }
+  },
+  "collections": {
+    "faq": [
+      {
+        "q": "Mes données patients sont-elles sécurisées ?",
+        "a": "Oui. Hébergement certifié HDS en France, chiffrement complet, authentification forte et sauvegardes quotidiennes."
+      },
+      {
+        "q": "Y a-t-il un engagement ?",
+        "a": "L'offre Sans Engagement est résiliable à tout moment (préavis 15 jours). L'offre 12 mois ferme vous fait économiser environ 17 % (soit 60,48 €/an)."
+      },
+      {
+        "q": "L'abonnement est-il reconduit automatiquement ?",
+        "a": "Cela dépend de la formule. L'offre Sans Engagement est reconduite automatiquement chaque mois sur la carte utilisée à la souscription (facture et reçu à chaque échéance) ; vous pouvez l'arrêter à tout moment en nous écrivant à contact@medicarepro.fr, votre accès restant ouvert jusqu'au terme du mois réglé. L'offre 12 mois, elle, est un paiement unique sans reconduction automatique : votre accès est garanti 12 mois, et nous vous prévenons par email avant l'échéance pour renouveler si vous le souhaitez."
+      },
+      {
+        "q": "Puis-je migrer depuis mon ancien logiciel ?",
+        "a": "Oui, nous vous accompagnons dans la reprise et l'import de vos données existantes."
+      },
+      {
+        "q": "Le logiciel fonctionne-t-il sur mobile ?",
+        "a": "Oui, via une application PWA installable sur mobile et tablette, accessible partout."
+      },
+      {
+        "q": "Y a-t-il des options payantes cachées ?",
+        "a": "Non, tout est inclus. Seul un collaborateur supplémentaire (praticien) est facturé +15,00 € TTC/mois. Le service secrétariat (planning + admin) est gratuit."
+      }
+    ],
+    "plans": [
+      {
+        "planKey": "monthly",
+        "name": "Sans engagement",
+        "sub": "Liberté totale",
+        "price": 29.88,
+        "unit": "TTC/mois",
+        "secondary": "soit 24,90 € HT/mois",
+        "features": [
+          {
+            "label": "Toutes les fonctionnalités incluses"
+          },
+          {
+            "label": "1 praticien titulaire inclus"
+          },
+          {
+            "label": "Résiliable à tout moment (préavis 15 jours)"
+          },
+          {
+            "label": "Service secrétariat inclus (gratuit)"
+          },
+          {
+            "label": "+15,00 € TTC/mois par collaborateur"
+          },
+          {
+            "label": "Mises à jour incluses"
+          }
+        ],
+        "cta": "Choisir cette offre"
+      },
+      {
+        "planKey": "annual",
+        "name": "Offre 12 mois",
+        "sub": "Engagement 12 mois ferme",
+        "price": 24.84,
+        "unit": "TTC/mois",
+        "secondary": "soit 20,70 € HT/mois — 298,08 € TTC/an",
+        "featured": true,
+        "badge": "−17 % recommandé",
+        "features": [
+          {
+            "label": "Toutes les fonctionnalités incluses"
+          },
+          {
+            "label": "1 praticien titulaire inclus"
+          },
+          {
+            "label": "Économisez 60,48 €/an",
+            "highlight": true
+          },
+          {
+            "label": "Service secrétariat inclus (gratuit)"
+          },
+          {
+            "label": "+15,00 € TTC/mois par collaborateur"
+          },
+          {
+            "label": "Mises à jour incluses"
+          }
+        ],
+        "cta": "Choisir cette offre"
+      }
+    ],
+    "examples": [
+      {
+        "config": "1 praticien",
+        "monthly": 29.88,
+        "yearly": 24.84
+      },
+      {
+        "config": "1 prat. + 1 collaborateur",
+        "monthly": 44.88,
+        "yearly": 39.84
+      },
+      {
+        "config": "1 prat. + 2 collaborateurs",
+        "monthly": 59.88,
+        "yearly": 54.84
+      }
+    ],
+    "features": [
+      {
+        "collection": "bilans",
+        "position": 0,
+        "icon": "ShieldPlus",
+        "kicker": "Le plus complet",
+        "title": "Le bilan du pied diabétique, complet",
+        "text": "Plus de 45 champs guidés : monofilament, IPS, gradation du risque (0-3), auto-examen et recommandations. Le grade de risque est calculé automatiquement pour sécuriser votre suivi et tracer chaque évaluation.",
+        "points": [
+          "Grade de risque (0-3) calculé automatiquement",
+          "Monofilament, IPS et pouls intégrés",
+          "Auto-examen et conseils patient générés",
+          "Comparaison du suivi dans le temps"
+        ],
+        "mockup": "bilan"
+      },
+      {
+        "collection": "features",
+        "position": 0,
+        "icon": "Invoice",
+        "kicker": "Facturation",
+        "title": "Facturation 100 % automatique",
+        "text": "Soins, bilans, orthèses plantaires : chaque acte génère sa facture automatiquement. Numérotation légale, TVA, mentions obligatoires et envoi au patient. Zéro ressaisie, zéro oubli.",
+        "points": [
+          "Génération auto à chaque soin",
+          "Numérotation séquentielle conforme",
+          "Relances et suivi des impayés",
+          "Export comptable en un clic"
+        ],
+        "mockup": "invoice"
+      },
+      {
+        "collection": "bilans",
+        "position": 1,
+        "icon": "Star",
+        "kicker": "Prévention",
+        "title": "Évaluez le risque de chute en quelques clics",
+        "text": "7+ critères de risque, TUG, test unipodal, chair stand test : l'application classe automatiquement le niveau de risque pour orienter votre prise en charge et repérer tôt les patients fragiles.",
+        "points": [
+          "7+ critères de risque pondérés",
+          "TUG, test unipodal & chair stand test",
+          "Classification automatique du risque",
+          "Repérage précoce des patients fragiles"
+        ],
+        "mockup": "bilanChute"
+      },
+      {
+        "collection": "features",
+        "position": 1,
+        "icon": "Signature",
+        "kicker": "Signature",
+        "title": "Signature électronique eIDAS",
+        "text": "Faites signer consentements et documents avec une signature électronique à valeur juridique (règlement eIDAS). Horodatée, archivée et opposable.",
+        "points": [
+          "Valeur juridique (eIDAS)",
+          "Horodatage certifié",
+          "Archivage à valeur probante",
+          "Signature à distance"
+        ],
+        "mockup": "signature"
+      },
+      {
+        "collection": "bilans",
+        "position": 2,
+        "icon": "FileText",
+        "kicker": "Grille validée",
+        "title": "Une grille posturale validée, prête à l'emploi",
+        "text": "Romberg, test unipodal, TUG, Fukuda, convergence oculaire, ATM, capteurs posturaux : tous les items normés réunis dans une interface claire, sans ressaisie, rattachés au dossier patient.",
+        "points": [
+          "Tous les items normés réunis",
+          "Capteurs posturaux & ATM",
+          "Convergence oculaire & oculomotricité",
+          "Saisie guidée, sans ressaisie"
+        ],
+        "mockup": "bilanPosturo"
+      },
+      {
+        "collection": "features",
+        "position": 2,
+        "icon": "Calculator",
+        "kicker": "Comptabilité",
+        "title": "Comptabilité : remplacez votre comptable",
+        "text": "Tenez votre comptabilité sans expert. Export FEC, CSV et PDF, plan comptable général (PCG) mappé automatiquement, journaux et grand livre prêts pour votre AGA.",
+        "points": [
+          "Export FEC, CSV et PDF",
+          "Mapping PCG automatique",
+          "Journaux & grand livre",
+          "Capitaux propres en temps réel"
+        ],
+        "mockup": "accounting"
+      },
+      {
+        "collection": "features",
+        "position": 3,
+        "icon": "Calendar",
+        "kicker": "Agenda",
+        "title": "Agenda intégré : fini Doctolib à 150 €/mois",
+        "text": "Un agenda pensé pour vos journées de soins et de bilans : prise de rendez-vous en ligne, rappels email et SMS automatiques (J-7, J-2), synchronisation et gestion multi-praticien.",
+        "points": [
+          "Prise de RDV en ligne",
+          "Rappels email / SMS (J-7, J-2)",
+          "Moins de rendez-vous manqués",
+          "Inclus, sans surcoût"
+        ],
+        "mockup": "agenda"
+      },
+      {
+        "collection": "features",
+        "position": 4,
+        "icon": "Foot",
+        "kicker": "Bilans",
+        "title": "13 bilans podologiques normés",
+        "text": "Des bilans cliniques complets avec scores calculés automatiquement, grilles validées et recommandations : diabétique, chutes, posturologie, pédiatrie, sport…",
+        "points": [
+          "Scores calculés automatiquement",
+          "Grilles cliniques validées",
+          "Recommandations intégrées",
+          "13 bilans spécialisés inclus"
+        ],
+        "mockup": "bilan",
+        "href": "/bilans",
+        "hrefLabel": "Découvrir les 13 bilans"
+      },
+      {
+        "collection": "features",
+        "position": 5,
+        "icon": "Smartphone",
+        "kicker": "Mobilité",
+        "title": "Sur mobile et tablette (PWA) + scan de documents",
+        "text": "Installez MediCare Pro sur mobile et tablette (PWA) et travaillez partout, au cabinet comme en soins à domicile. Auto-sauvegarde en temps réel, scan des ordonnances et documents à la caméra.",
+        "points": [
+          "Installable (PWA)",
+          "Auto-sauvegarde temps réel",
+          "Scan caméra / webcam",
+          "Idéal en soins à domicile"
+        ],
+        "mockup": "pwa"
+      },
+      {
+        "collection": "features",
+        "position": 6,
+        "icon": "ShieldPlus",
+        "kicker": "SESAM-Vitale",
+        "title": "Carte Vitale & télétransmission",
+        "text": "Lisez la carte Vitale et l'ApCV, sécurisez l'identité du patient et préparez la télétransmission de vos actes. Solution agréée CNDA, intégrée au flux de soins de votre cabinet.",
+        "points": [
+          "Lecture carte Vitale & ApCV",
+          "Agrément CNDA",
+          "Identité patient sécurisée",
+          "Prêt pour la télétransmission"
+        ],
+        "mockup": "vitale"
+      },
+      {
+        "collection": "features",
+        "position": 7,
+        "icon": "Star",
+        "kicker": "Intelligence artificielle",
+        "title": "Comptes-rendus cliniques assistés par IA",
+        "text": "Dictez ou saisissez vos observations (hyperkératose, appui pronateur) et l'IA rédige un compte-rendu clinique clair et structuré en quelques secondes. Vous gardez la main, vous gagnez du temps.",
+        "points": [
+          "Rédaction clinique structurée",
+          "Gain de temps à chaque consultation",
+          "Vous validez et ajustez",
+          "Données de santé protégées"
+        ],
+        "mockup": "ai"
+      },
+      {
+        "collection": "features",
+        "position": 8,
+        "icon": "Users",
+        "kicker": "Portail patient",
+        "title": "Un espace dédié à vos patients",
+        "text": "Vos patients prennent rendez-vous en ligne, retrouvent leurs documents et le suivi de leurs semelles orthopédiques, et échangent avec vous en toute sécurité, depuis leur propre espace.",
+        "points": [
+          "Prise de rendez-vous en ligne",
+          "Accès aux documents",
+          "Messagerie sécurisée",
+          "Moins d'appels au cabinet"
+        ],
+        "mockup": "portal"
+      },
+      {
+        "collection": "features",
+        "position": 9,
+        "icon": "Monitor",
+        "kicker": "Pilotage",
+        "title": "Statistiques, traçabilité & multi-cabinet",
+        "text": "Pilotez votre activité (consultations, semelles, chiffre d'affaires) avec des statistiques claires, assurez la traçabilité de vos appareillages (matériovigilance) et gérez plusieurs cabinets et collaborateurs depuis un seul compte.",
+        "points": [
+          "Tableau de bord statistiques",
+          "Traçabilité & matériovigilance",
+          "Multi-cabinet & collaborateurs",
+          "Vue d'ensemble en temps réel"
+        ],
+        "mockup": "stats"
+      }
+    ]
+  },
+  "seo": {
+    "/": {
+      "title": "MediCare Pro | Logiciel tout-en-un pour podologues",
+      "description": "Dossiers patients, facturation automatique, agenda, 13 bilans et comptabilité : tout votre cabinet de podologie dans une seule application, dès 24,84 €/mois."
+    },
+    "/fonctionnalites": {
+      "title": "Fonctionnalités du logiciel podologue",
+      "description": "Toutes les fonctionnalités de MediCare Pro : facturation automatique, signature électronique eIDAS, comptabilité, agenda intégré, 13 bilans podologiques et accès sur mobile (PWA)."
+    },
+    "/bilans": {
+      "title": "Logiciel de bilan podologique : 13 bilans spécialisés",
+      "description": "13 bilans podologiques normés, scores calculés automatiquement : diabétique, chutes, posturologie, pédiatrie et plus. Tout inclus dans l'abonnement."
+    },
+    "/avantages": {
+      "title": "Avantages pour votre cabinet de podologie",
+      "description": "Tout-en-un, simple, rapide : pourquoi les podologues choisissent MediCare Pro. Jusqu'à 260 €/mois économisés vs des outils séparés, dès 24,84 €/mois."
+    },
+    "/tarifs": {
+      "title": "Tarifs",
+      "description": "Une offre unique tout inclus : sans engagement à 29,88 € TTC/mois ou offre 12 mois à 24,84 € TTC/mois (−17 %). Service secrétariat gratuit, conforme HDS et RGPD."
+    },
+    "/securite": {
+      "title": "Sécurité et conformité des données de santé",
+      "description": "Hébergement HDS chez OVHcloud en France, conformité RGPD, chiffrement de bout en bout et sauvegardes quotidiennes : vos données patients sont protégées."
+    },
+    "/a-propos": {
+      "title": "À propos",
+      "description": "MediCare Pro, le logiciel de gestion de cabinet conçu par et pour les podologues. Notre mission : centraliser tout votre cabinet dans une seule application."
+    },
+    "/contact": {
+      "title": "Contact",
+      "description": "Contactez MediCare Pro pour vous abonner ou demander une démonstration. Hébergement HDS en France, données chiffrées et conformes RGPD."
+    },
+    "/mentions-legales": {
+      "title": "Mentions légales",
+      "description": "Mentions légales du site medicarepro.fr : éditeur, directeur de la publication, hébergement et propriété intellectuelle."
+    },
+    "/confidentialite": {
+      "title": "Politique de confidentialité",
+      "description": "Politique de confidentialité de medicarepro.fr : données collectées, finalités, durées de conservation, hébergement HDS et droits RGPD."
+    },
+    "/cgu": {
+      "title": "Conditions générales d'utilisation",
+      "description": "Conditions générales d'utilisation du site medicarepro.fr : accès au site, propriété intellectuelle, responsabilité et données personnelles."
+    },
+    "/cgv": {
+      "title": "Conditions générales de vente",
+      "description": "Conditions générales de vente de l'abonnement MediCare Pro : tarifs, souscription en ligne, paiement par carte (Monetico), reconduction automatique et résiliation."
+    },
+    "/dpa": {
+      "title": "Accord de Traitement des Données (DPA)",
+      "description": "Accord de traitement des données (DPA) de MediCare Pro, annexe 1 des CGV : sous-traitance des données de santé conformément à l'article 28 du RGPD."
+    },
+    "/cookies": {
+      "title": "Politique de Cookies",
+      "description": "Politique de cookies de MediCare Pro : cookies techniques uniquement, sans traceur publicitaire ni analytique, conformément à la directive ePrivacy et à la CNIL."
+    }
+  },
+  "footer": {
+    "cta": {
+      "title": "Prêt à simplifier votre cabinet ?",
+      "text": "Une démonstration de 30 minutes sur vos cas concrets, gratuite et sans engagement.",
+      "primary": {
+        "label": "Demander une démo",
+        "href": "/contact"
+      },
+      "secondary": {
+        "label": "Voir les tarifs",
+        "href": "/tarifs"
+      }
+    },
+    "seo": {
+      "title": "MediCare Pro, le logiciel des pédicures-podologues",
+      "paragraphs": [
+        "MediCare Pro est un logiciel de gestion de cabinet conçu pour les pédicures-podologues libéraux. Il réunit le dossier patient, 13 bilans podologiques normés (pied diabétique, risque de chute, posturologie, pédiatrie, sport…), le suivi des orthèses plantaires, l'agenda en ligne avec rappels SMS et e-mail, la facturation avec lecture de la carte Vitale et de l'ApCV, la comptabilité avec export FEC et la signature électronique eIDAS.",
+        "Accessible depuis un navigateur, sur ordinateur, tablette et smartphone (PWA), il accompagne le podologue au cabinet comme en soins à domicile, partout en France métropolitaine et en outre-mer. Les données de santé sont hébergées en France chez OVHcloud, hébergeur certifié HDS, dans le respect du RGPD."
+      ],
+      "searchesTitle": "Recherches fréquentes",
+      "searches": [
+        {
+          "label": "Logiciel podologue",
+          "href": "/fonctionnalites"
+        },
+        {
+          "label": "Logiciel de bilan podologique",
+          "href": "/bilans"
+        },
+        {
+          "label": "Bilan du pied diabétique",
+          "href": "/bilans"
+        },
+        {
+          "label": "Bilan de risque de chute",
+          "href": "/bilans"
+        },
+        {
+          "label": "Agenda en ligne pour podologue",
+          "href": "/fonctionnalites#agenda"
+        },
+        {
+          "label": "Facturation podologue et carte Vitale",
+          "href": "/fonctionnalites#facturation"
+        },
+        {
+          "label": "Comptabilité podologue, export FEC",
+          "href": "/fonctionnalites#comptabilite"
+        },
+        {
+          "label": "Logiciel podologue hébergé HDS",
+          "href": "/securite"
+        },
+        {
+          "label": "Prix d'un logiciel de podologie",
+          "href": "/tarifs"
+        },
+        {
+          "label": "Logiciel podologue près de chez vous",
+          "href": "/logiciel-podologue"
+        }
+      ]
+    },
+    "credit": {
+      "label": "Site créé par",
+      "name": "agencehds.fr",
+      "href": "https://agencehds.fr"
+    },
+    "cols": [
+      {
+        "title": "Le logiciel",
+        "links": [
+          {
+            "label": "Toutes les fonctionnalités",
+            "href": "/fonctionnalites"
+          },
+          {
+            "label": "Bilans podologiques",
+            "href": "/bilans"
+          },
+          {
+            "label": "Agenda et rappels",
+            "href": "/fonctionnalites#agenda"
+          },
+          {
+            "label": "Facturation et carte Vitale",
+            "href": "/fonctionnalites#facturation"
+          },
+          {
+            "label": "Comptabilité",
+            "href": "/fonctionnalites#comptabilite"
+          },
+          {
+            "label": "Sécurité et HDS",
+            "href": "/securite"
+          }
+        ]
+      },
+      {
+        "title": "Découvrir",
+        "links": [
+          {
+            "label": "Tarifs",
+            "href": "/tarifs"
+          },
+          {
+            "label": "Avantages",
+            "href": "/avantages"
+          },
+          {
+            "label": "Démonstration personnalisée",
+            "href": "/contact"
+          },
+          {
+            "label": "Reprise de vos données",
+            "href": "/contact"
+          },
+          {
+            "label": "Questions fréquentes",
+            "href": "/tarifs#faq"
+          },
+          {
+            "label": "Partout en France",
+            "href": "/logiciel-podologue"
+          }
+        ]
+      },
+      {
+        "title": "MediCare Pro",
+        "links": [
+          {
+            "label": "Qui sommes-nous ?",
+            "href": "/a-propos"
+          },
+          {
+            "label": "Blog",
+            "href": "/blog"
+          },
+          {
+            "label": "Nous contacter",
+            "href": "/contact"
+          },
+          {
+            "label": "Plan du site",
+            "href": "/plan-du-site"
+          },
+          {
+            "label": "Charte graphique",
+            "href": "/charte-graphique"
+          }
+        ]
+      }
+    ],
+    "legal": [
+      {
+        "label": "Mentions légales",
+        "href": "/mentions-legales"
+      },
+      {
+        "label": "Confidentialité",
+        "href": "/confidentialite"
+      },
+      {
+        "label": "CGU",
+        "href": "/cgu"
+      },
+      {
+        "label": "CGV",
+        "href": "/cgv"
+      },
+      {
+        "label": "DPA",
+        "href": "/dpa"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies"
+      }
+    ]
+  },
+  "nav": {
+    "meta": {
+      "/fonctionnalites": "Le tour complet du logiciel, module par module.",
+      "/fonctionnalites#agenda": "Rendez-vous, rappels aux patients et agenda partagé du cabinet.",
+      "/bilans": "13 bilans podologiques normés, prêts à remplir en consultation.",
+      "/fonctionnalites#facturation": "Factures, feuilles de soins et lecture de la carte Vitale.",
+      "/fonctionnalites#comptabilite": "Recettes, dépenses et suivi financier du cabinet.",
+      "/avantages": "Ce que le logiciel change au quotidien.",
+      "/tarifs": "Une formule tout inclus, au mois ou sur 12 mois.",
+      "/securite": "Données de santé hébergées en France, chez un hébergeur agréé HDS.",
+      "/contact": "Une présentation du logiciel avec un conseiller.",
+      "/logiciel-podologue": "MediCare Pro dans votre ville et votre région.",
+      "/blog": "Conseils, actualités de la profession et nouveautés.",
+      "/tarifs#faq": "Les réponses aux questions qu'on nous pose le plus.",
+      "/a-propos": "L'équipe et l'histoire de MediCare Pro."
+    },
+    "intro": {
+      "/fonctionnalites": "Tout le cabinet de podologie dans une seule application, du rendez-vous à la comptabilité.",
+      "/tarifs": "Une formule claire, un hébergement de santé agréé et un accompagnement humain.",
+      "/blog": "Guides, actualités de la profession et réponses à vos questions."
+    }
+  }
+}

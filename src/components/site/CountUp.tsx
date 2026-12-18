@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { LOCALE_INFO } from "@/i18n/config";
+import { useLocale } from "@/i18n/client";
 
 /**
  * Chiffre qui défile de 0 à sa valeur à son entrée à l'écran.
@@ -13,16 +15,20 @@ export default function CountUp({
   decimals,
   prefix = "",
   suffix = "",
+  money = false,
   children,
 }: {
   to: number;
   decimals: number;
   prefix?: string;
   suffix?: string;
+  /** Montant en euros, symbole placé selon la langue (hors français). */
+  money?: boolean;
   /** Valeur finale formatée par le serveur. */
   children: string;
 }) {
   const ref = useRef<HTMLElement>(null);
+  const intl = LOCALE_INFO[useLocale()].intl;
 
   useEffect(() => {
     const el = ref.current;
@@ -30,7 +36,8 @@ export default function CountUp({
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     if (el.getBoundingClientRect().top < window.innerHeight * 0.9) return;
 
-    const nf = new Intl.NumberFormat("fr-FR", {
+    const nf = new Intl.NumberFormat(intl, {
+      ...(money ? { style: "currency", currency: "EUR" } : {}),
       minimumFractionDigits: decimals,
       maximumFractionDigits: decimals,
     });
@@ -63,7 +70,15 @@ export default function CountUp({
       cancelAnimationFrame(raf);
       el.textContent = children;
     };
-  }, [to, decimals, prefix, suffix, children]);
+  }, [to, decimals, prefix, suffix, children, intl, money]);
 
-  return <b ref={ref}>{children}</b>;
+  /* Chiffre isolé en sens gauche-droite : en arabe, « -17 % » ne devient
+     pas « % 17- ». */
+  return (
+    <b>
+      <bdi dir="ltr" ref={ref}>
+        {children}
+      </bdi>
+    </b>
+  );
 }

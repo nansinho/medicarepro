@@ -992,3 +992,12 @@ h1.sec-title {
     transform: none;
   }
 }
+
+/* Polices latines du site, relevées à la racine : les pages en arabe
+   redéfinissent --font-body & co. et retombent sur celles-ci pour les
+   mots en alphabet latin (MediCare Pro, HDS…). */
+html {
+  --font-latin-body: var(--font-body);
+  --font-latin-head: var(--font-head);
+  --font-latin-app: var(--font-app);
+}

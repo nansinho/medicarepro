@@ -1,4 +1,6 @@
 import type { CSSProperties } from "react";
+import { getScreens } from "@/i18n/server";
+import type { Screens } from "@/i18n/screens";
 import { AppIcon } from "./core";
 
 /* ============================================================
@@ -8,43 +10,43 @@ import { AppIcon } from "./core";
    Cadré comme un zoom sur la page : la colonne de droite de l'app
    (antécédents, historique) resterait cachée par le téléphone.
    Données d'exemple, patiente anonymisée.
+   Textes : src/i18n/messages/<langue>/screens.json (consultation).
    ============================================================ */
 
-const NAV: [string, string][] = [
-  ["grid", "Tableau de bord"],
-  ["users", "Patients"],
-  ["cal", "Agenda"],
-  ["trend", "Statistiques"],
-  ["chart", "Comptabilité"],
-  ["shield", "Traçabilité"],
-  ["build", "Cabinet"],
+type Cs = Screens["consultation"];
+
+/* Icône et clé de libellé (consultation.nav) de chaque entrée du menu. */
+const NAV: [string, keyof Cs["nav"]][] = [
+  ["grid", "dashboard"],
+  ["users", "patients"],
+  ["cal", "agenda"],
+  ["trend", "stats"],
+  ["chart", "accounting"],
+  ["shield", "traceability"],
+  ["build", "practice"],
 ];
 
-const TYPES: [string, string][] = [
-  ["Soins", "#5A5BF1"],
-  ["Posturo", "#00B477"],
-  ["Bilan + OP", "#F59C00"],
-  ["Soins diabétique", "#FF3162"],
-  ["Podopédiatrie", "#8D65FF"],
-  ["Bilan personnalisé", "#00C6D1"],
+/* Couleur de chaque type, au même rang que consultation.types. */
+const TYPE_COLORS = ["#5A5BF1", "#00B477", "#F59C00", "#FF3162", "#8D65FF", "#00C6D1"];
+
+/* Icône et clé de libellé (consultation.bilans) de chaque bilan. */
+const BILANS: [string, keyof Cs["bilans"]][] = [
+  ["clip", "common"],
+  ["move", "static"],
+  ["person", "dynamic"],
+  ["drop", "trophic"],
+  ["heart", "vascular"],
+  ["foot", "morphological"],
+  ["wrench", "articular"],
+  ["bolt", "neurological"],
+  ["shoe", "footwear"],
 ];
 
-const BILANS: [string, string][] = [
-  ["clip", "Commun"],
-  ["move", "Statique"],
-  ["person", "Dynamique"],
-  ["drop", "Trophique"],
-  ["heart", "Vasculaire"],
-  ["foot", "Morphologique"],
-  ["wrench", "Articulaire"],
-  ["bolt", "Neurologique"],
-  ["shoe", "Chaussant"],
-];
-
-const SPECIFIQUES: [string, string][] = [
-  ["target", "Posturologie"],
-  ["trend", "Sport"],
-  ["smile", "Pédiatrie"],
+/* Icône et clé de libellé (consultation.specific) de chaque bilan spécifique. */
+const SPECIFIQUES: [string, keyof Cs["specific"]][] = [
+  ["target", "posturology"],
+  ["trend", "sport"],
+  ["smile", "pediatrics"],
 ];
 
 const dot = (c: string) => ({ "--d": c }) as CSSProperties;
@@ -62,6 +64,7 @@ function Field({ label, value, select }: { label: string; value: string; select?
 }
 
 export function ConsultationScreen() {
+  const t = getScreens().consultation;
   return (
     <div className="win">
       <div className="win-bar">
@@ -70,7 +73,7 @@ export function ConsultationScreen() {
         <i />
         <span className="win-url">
           <AppIcon name="lock" />
-          app.medicarepro.fr/patients/mme-d/consultation
+          {t.url}
         </span>
       </div>
       <div className="cs-app">
@@ -79,10 +82,10 @@ export function ConsultationScreen() {
             {/* eslint-disable-next-line @next/next/no-img-element -- SVG statique */}
             <img src="/logo-icon.svg" alt="" />
           </span>
-          {NAV.map(([icon, label]) => (
-            <a key={label} className={label === "Patients" ? "on" : undefined}>
+          {NAV.map(([icon, key]) => (
+            <a key={key} className={key === "patients" ? "on" : undefined}>
               <AppIcon name={icon} />
-              {label}
+              {t.nav[key]}
             </a>
           ))}
           <span className="cs-sp" />
@@ -96,7 +99,7 @@ export function ConsultationScreen() {
 
         <div className="cs-page">
           <div className="cs-top">
-            Patients
+            {t.pageTitle}
             <span className="cs-top-r">
               <i className="cs-ico cs-bell">
                 <AppIcon name="bell" />
@@ -105,7 +108,7 @@ export function ConsultationScreen() {
               <i className="cs-ico">
                 <AppIcon name="sun" />
               </i>
-              <i className="cs-av">DC</i>
+              <i className="cs-av">{t.userInitials}</i>
             </span>
           </div>
 
@@ -113,25 +116,25 @@ export function ConsultationScreen() {
             <div className="cs-head">
               <AppIcon name="back" />
               <div>
-                <h4>Nouvelle consultation</h4>
+                <h4>{t.title}</h4>
                 <p>
-                  <i className="cs-av cs-av-s">MD</i>
-                  <b>Mme D.</b> née le 12/03/1959
+                  <i className="cs-av cs-av-s">{t.patientInitials}</i>
+                  <b>{t.patientName}</b> {t.born}
                   <span className="cs-consent">
                     <AppIcon name="shield" />
-                    Consentement signé le 14/08/2026
+                    {t.consent}
                   </span>
                 </p>
               </div>
               <span className="cs-btn-w">
                 <AppIcon name="link" />
-                Modifier le patient
+                {t.editPatient}
               </span>
             </div>
 
             <div className="cs-types">
-              {TYPES.map(([label, c]) => (
-                <span key={label} style={dot(c)}>
+              {t.types.map((label, i) => (
+                <span key={label} style={dot(TYPE_COLORS[i])}>
                   {label}
                 </span>
               ))}
@@ -141,31 +144,31 @@ export function ConsultationScreen() {
               <div className="cs-col">
                 <div className="cs-card cs-list">
                   <h6>
-                    Bilans
+                    {t.bilansTitle}
                     <AppIcon name="chevUp" />
                   </h6>
-                  {BILANS.map(([icon, label]) => (
-                    <a key={label} className={label === "Commun" ? "on" : undefined}>
+                  {BILANS.map(([icon, key]) => (
+                    <a key={key} className={key === "common" ? "on" : undefined}>
                       <AppIcon name={icon} />
-                      {label}
+                      {t.bilans[key]}
                     </a>
                   ))}
                 </div>
                 <div className="cs-card cs-list">
                   <h6>
-                    Bilans spécifiques
+                    {t.specificTitle}
                     <AppIcon name="chevUp" />
                   </h6>
-                  {SPECIFIQUES.map(([icon, label]) => (
-                    <a key={label}>
+                  {SPECIFIQUES.map(([icon, key]) => (
+                    <a key={key}>
                       <AppIcon name={icon} />
-                      {label}
+                      {t.specific[key]}
                     </a>
                   ))}
                 </div>
                 <div className="cs-card cs-list cs-fold">
                   <h6>
-                    Tests cliniques
+                    {t.clinicalTests}
                     <AppIcon name="chev" />
                   </h6>
                 </div>
@@ -174,47 +177,47 @@ export function ConsultationScreen() {
               <div className="cs-card cs-form">
                 <h5>
                   <AppIcon name="cal" />
-                  Motif de la consultation
+                  {t.reasonTitle}
                 </h5>
                 <div className="cs-trace">
                   <b>
                     <AppIcon name="shield" />
-                    Traçabilité · lot stérilisé
+                    {t.trace.title}
                   </b>
-                  <p>Scannez le QR du lot, la consultation sera enregistrée automatiquement.</p>
+                  <p>{t.trace.help}</p>
                   <span className="cs-qr">
                     <AppIcon name="qr" />
-                    Scanner un QR code
+                    {t.trace.scan}
                   </span>
-                  <p className="cs-or">ou saisissez l&apos;étiquette du kit :</p>
+                  <p className="cs-or">{t.trace.or}</p>
                   <div className="cs-fields">
-                    <Field label="Autoclave" value="Choisir…" select />
-                    <Field label="N° de cycle" value="ex. 128" />
-                    <Field label="Type de kit" value="Choisir…" select />
-                    <Field label="N° de kit" value="" />
+                    <Field label={t.trace.autoclave} value={t.trace.choose} select />
+                    <Field label={t.trace.cycle} value={t.trace.cyclePlaceholder} />
+                    <Field label={t.trace.kitType} value={t.trace.choose} select />
+                    <Field label={t.trace.kitNumber} value="" />
                     <span className="cs-link">
                       <AppIcon name="shield" />
-                      Lier le kit
+                      {t.trace.link}
                     </span>
                   </div>
                 </div>
 
                 <div className="cs-row2">
                   <div className="cs-field">
-                    <small>Date de la consultation *</small>
+                    <small>{t.dateLabel}</small>
                     <span className="cs-input cs-strong">
-                      26/09/2026
+                      {t.date}
                       <AppIcon name="cal" />
                     </span>
                   </div>
                   <span className="cs-first">
                     <i />
-                    Première consultation
+                    {t.firstVisit}
                   </span>
                 </div>
 
                 <div className="cs-field">
-                  <small>Motif de consultation *</small>
+                  <small>{t.reasonLabel}</small>
                   <span className="cs-area">
                     <i className="cs-ico">
                       <AppIcon name="spark" />
@@ -225,16 +228,16 @@ export function ConsultationScreen() {
                   </span>
                 </div>
                 <div className="cs-quick">
-                  Motifs rapides :
-                  <span style={dot("#6663D6")}>Bilan/orthèses plantaires</span>
-                  <span style={dot("#00B477")}>Soins pédicurie</span>
-                  <span style={dot("#F59C00")}>Autres et appareillage</span>
+                  {t.quickLabel}
+                  <span style={dot("#6663D6")}>{t.quick[0]}</span>
+                  <span style={dot("#00B477")}>{t.quick[1]}</span>
+                  <span style={dot("#F59C00")}>{t.quick[2]}</span>
                 </div>
                 <div className="cs-pain">
-                  Évaluation de la douleur
+                  {t.pain}
                   <span className="cs-btn-w">
                     <AppIcon name="plus" />
-                    Ajouter une douleur
+                    {t.addPain}
                   </span>
                 </div>
               </div>

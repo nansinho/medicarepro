@@ -1,3 +1,4 @@
+import { getScreens } from "@/i18n/server";
 import p from "./phone.module.css";
 
 /**
@@ -6,6 +7,7 @@ import p from "./phone.module.css";
  * conteneur), comme les écrans de l'ordinateur.
  */
 export default function PhoneMock() {
+  const t = getScreens().phone;
   return (
     <div className={p.box}>
       <div className={p.phone}>
@@ -14,18 +16,18 @@ export default function PhoneMock() {
             <i />
           </div>
           <div className={p.body}>
-            <h6>Bonjour Mme D.</h6>
+            <h6>{t.greeting}</h6>
             <div className={p.card}>
-              <small>Rendez-vous</small>
-              <b>Mer. 30 sept · 09:00</b>
-              <span>Bilan de suivi</span>
+              <small>{t.appointmentLabel}</small>
+              <b>{t.appointmentDate}</b>
+              <span>{t.appointmentType}</span>
             </div>
             <div className={p.card}>
-              <small>Mes semelles</small>
-              <b>Délivrées le 14/09</b>
-              <span>Contrôle le 14/10</span>
+              <small>{t.insolesLabel}</small>
+              <b>{t.insolesDelivered}</b>
+              <span>{t.insolesCheck}</span>
             </div>
-            <div className={p.cta}>Prendre rendez-vous</div>
+            <div className={p.cta}>{t.cta}</div>
           </div>
         </div>
       </div>

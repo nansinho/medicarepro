@@ -379,6 +379,54 @@ export const FOOTER_SEO = {
   ],
 };
 
+/** Colonnes de liens du pied de page. */
+export type FooterCol = { title: string; links: { label: string; href: string }[] };
+
+export const FOOTER_COLS: FooterCol[] = [
+  {
+    title: "Le logiciel",
+    links: [
+      { label: "Toutes les fonctionnalités", href: "/fonctionnalites" },
+      { label: "Bilans podologiques", href: "/bilans" },
+      { label: "Agenda et rappels", href: "/fonctionnalites#agenda" },
+      { label: "Facturation et carte Vitale", href: "/fonctionnalites#facturation" },
+      { label: "Comptabilité", href: "/fonctionnalites#comptabilite" },
+      { label: "Sécurité et HDS", href: "/securite" },
+    ],
+  },
+  {
+    title: "Découvrir",
+    links: [
+      { label: "Tarifs", href: "/tarifs" },
+      { label: "Avantages", href: "/avantages" },
+      { label: "Démonstration personnalisée", href: "/contact" },
+      { label: "Reprise de vos données", href: "/contact" },
+      { label: "Questions fréquentes", href: "/tarifs#faq" },
+      { label: "Partout en France", href: "/logiciel-podologue" },
+    ],
+  },
+  {
+    title: "MediCare Pro",
+    links: [
+      { label: "Qui sommes-nous ?", href: "/a-propos" },
+      { label: "Blog", href: "/blog" },
+      { label: "Nous contacter", href: "/contact" },
+      { label: "Plan du site", href: "/plan-du-site" },
+      { label: "Charte graphique", href: "/charte-graphique" },
+    ],
+  },
+];
+
+/** Liens légaux de la barre du bas. */
+export const FOOTER_LEGAL = [
+  { label: "Mentions légales", href: "/mentions-legales" },
+  { label: "Confidentialité", href: "/confidentialite" },
+  { label: "CGU", href: "/cgu" },
+  { label: "CGV", href: "/cgv" },
+  { label: "DPA", href: "/dpa" },
+  { label: "Cookies", href: "/cookies" },
+];
+
 /** Crédit de réalisation du site. */
 export const FOOTER_CREDIT = {
   label: "Site créé par",

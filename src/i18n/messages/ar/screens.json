@@ -1,0 +1,480 @@
+{
+  "common": {
+    "monthInitials": ["ي", "ف", "م", "أ", "و", "ن", "ل", "غ", "س"],
+    "steps": {
+      "impression": "البصمة",
+      "manufacturing": "التصنيع",
+      "delivery": "التسليم",
+      "check": "المراجعة"
+    }
+  },
+  "side": {
+    "items": {
+      "dashboard": "لوحة التحكم",
+      "agenda": "المواعيد",
+      "patients": "المرضى",
+      "bilans": "التقييمات",
+      "orthoses": "الأجهزة التقويمية",
+      "billing": "الفوترة",
+      "accounting": "المحاسبة",
+      "messages": "الرسائل"
+    },
+    "footer": "العيادة · ممارسان",
+    "initials": "CP"
+  },
+  "phone": {
+    "greeting": "مرحبًا، السيدة D.",
+    "appointmentLabel": "الموعد",
+    "appointmentDate": "الأربعاء 30 سبتمبر · 09:00",
+    "appointmentType": "تقييم متابعة",
+    "insolesLabel": "نعالي الطبية",
+    "insolesDelivered": "سُلّمت في 14/09",
+    "insolesCheck": "المراجعة في 14/10",
+    "cta": "احجز موعدًا"
+  },
+  "agenda": {
+    "url": "app.medicarepro.fr/agenda",
+    "title": "جدول المواعيد",
+    "sub": "أسبوع 28 سبتمبر · ممارسان",
+    "weekView": "الأسبوع",
+    "newAppointment": "موعد",
+    "days": [
+      { "name": "اثنين", "num": "28" },
+      { "name": "ثلاثاء", "num": "29" },
+      { "name": "أربعاء", "num": "30" },
+      { "name": "خميس", "num": "1" },
+      { "name": "جمعة", "num": "2" }
+    ],
+    "week": [
+      [
+        { "title": "عناية بالقدم", "who": "المريض A." },
+        { "title": "تقييم القوام", "who": "السيد B." },
+        { "title": "عناية" },
+        { "title": "تجربة أجهزة تقويمية", "who": "السيد R." }
+      ],
+      [{ "title": "جولة زيارات منزلية", "who": "4 مرضى · جهاز لوحي" }],
+      [
+        { "title": "تقييم السكري", "who": "السيدة D." },
+        { "title": "عناية" },
+        { "title": "عناية" },
+        { "title": "قولبة أجهزة تقويمية", "who": "المريض C." }
+      ],
+      [
+        { "title": "عناية" },
+        { "title": "تقييم رياضي", "who": "السيد L." },
+        { "title": "تقييم أطفال", "who": "الطفل E." },
+        { "title": "عناية" }
+      ],
+      [
+        { "title": "عناية بالقدم", "who": "المريض F." },
+        { "title": "تسليم أجهزة تقويمية", "who": "السيد R." },
+        { "title": "علاج منزلي", "who": "مريضان" }
+      ]
+    ],
+    "legend": {
+      "care": "العناية",
+      "bilans": "التقييمات",
+      "orthoses": "الأجهزة التقويمية",
+      "home": "منزلي",
+      "reminders": "أُرسلت تذكيرات قبل الموعد بيومين"
+    }
+  },
+  "bilan": {
+    "url": "app.medicarepro.fr/patients/mme-d/bilans/diabetique",
+    "title": "تقييم القدم السكرية",
+    "sub": "السيدة D. · 67 عامًا · سكري من النوع 2 · تقييم متابعة",
+    "saved": "محفوظ",
+    "compare": "مقارنة",
+    "monofilament": "خيط أحادي 10 غ",
+    "sitesPerFoot": "3 مواضع لكل قدم",
+    "leftScore": "اليسرى 3/3",
+    "rightScore": "اليمنى 2/3",
+    "perceived": "محسوس",
+    "notPerceived": "غير محسوس",
+    "vascular": {
+      "title": "الأوعية",
+      "ipsLeft": { "label": "IPS يسار", "value": "1.02" },
+      "ipsRight": { "label": "IPS يمين", "value": "0.97" },
+      "pedalPulses": { "label": "نبض ظهر القدم", "value": "محسوس" }
+    },
+    "footExam": {
+      "title": "فحص القدم",
+      "deformity": { "label": "تشوّه", "value": "لا" },
+      "ulcerHistory": { "label": "سوابق تقرّح", "value": "لا" }
+    },
+    "grade": {
+      "title": "درجة الخطورة",
+      "auto": "تلقائي",
+      "value": "الدرجة 1",
+      "desc": "اعتلال عصبي حسي منفرد"
+    }
+  },
+  "ortho": {
+    "url": "app.medicarepro.fr/patients/m-r/ortheses/2",
+    "title": "الأجهزة التقويمية للقدم",
+    "sub": "السيد R. · الزوج رقم 2 · موصوف في 14/09",
+    "delivery": "التسليم في 02/10",
+    "elements": "العناصر المركّبة",
+    "leftFoot": "القدم اليسرى",
+    "brc": "BRC",
+    "brcSize": "3 مم",
+    "wedge": "إسفين علوي",
+    "wedgeSize": "4 مم",
+    "heelPad": "وسادة كعب",
+    "heelPadMaterial": "EVA 25 Sh",
+    "traceability": {
+      "title": "التتبّع",
+      "base": { "label": "القاعدة", "value": "EVA 45 Shore" },
+      "cover": { "label": "الكسوة", "value": "ألياف دقيقة" },
+      "lot": { "label": "الدفعة", "value": "L-2609-114" }
+    },
+    "followUpTitle": "متابعة الجهاز التقويمي",
+    "portal": {
+      "title": "بوابة المرضى",
+      "visible": { "label": "مرئي للسيد R.", "value": "نعم" }
+    }
+  },
+  "invoice": {
+    "url": "app.medicarepro.fr/facturation",
+    "title": "الفوترة",
+    "sub": "سبتمبر 2026",
+    "export": "تصدير محاسبي",
+    "toast": "أُنشئت الفاتورة {number} عند إغلاق التقييم وأُرسلت إلى السيدة D.",
+    "toastNumber": "F-2026-0412",
+    "kpis": {
+      "collected": { "label": "المحصَّل هذا الشهر", "value": "4,812 €" },
+      "pending": { "label": "قيد الانتظار", "value": "186 €" },
+      "issued": { "label": "الفواتير الصادرة", "value": "138" }
+    },
+    "columns": {
+      "number": "الرقم",
+      "patient": "المريض",
+      "act": "الإجراء",
+      "amount": "المبلغ",
+      "status": "الحالة"
+    },
+    "rows": [
+      { "number": "F-2026-0412", "patient": "السيدة D.", "act": "تقييم القدم السكرية", "amount": "45.00 €", "status": "مُرسلة" },
+      { "number": "F-2026-0411", "patient": "السيد R.", "act": "أجهزة تقويمية للقدم (زوج)", "amount": "180.00 €", "status": "مدفوعة" },
+      { "number": "F-2026-0410", "patient": "المريض A.", "act": "عناية بالقدم", "amount": "38.00 €", "status": "مدفوعة" },
+      { "number": "F-2026-0409", "patient": "المريض F.", "act": "علاج منزلي", "amount": "45.00 €", "status": "تذكير بعد 7 أيام" },
+      { "number": "F-2026-0408", "patient": "السيد B.", "act": "تقييم القوام", "amount": "60.00 €", "status": "مدفوعة" }
+    ]
+  },
+  "ai": {
+    "url": "app.medicarepro.fr/patients/patient-a/compte-rendu",
+    "title": "تقرير الاستشارة",
+    "sub": "المريض A. · استشارة 28/09",
+    "draft": "مسودة ذكاء اصطناعي بانتظار الاعتماد",
+    "dictatedTitle": "ملاحظات مُملاة",
+    "dictation": "ألم في الكعب الأيمن عند أول نهوض منذ ثلاثة أشهر. ألم عند جسّ موضع ارتكاز اللفافة الأخمصية. فرط تقرّن تحت M2 وM3 يمينًا. قدم كبّية أثناء المشي، FPI زائد 8. اقتراح أجهزة تقويمية على قالب، وتمارين إطالة، ومراجعة بعد ستة أسابيع.",
+    "reasonTitle": "سبب الاستشارة",
+    "reason": "ألم صباحي في الكعب الأيمن يتطور منذ ثلاثة أشهر.",
+    "examTitle": "الفحص السريري",
+    "exam": "ألم عند جسّ موضع ارتكاز اللفافة الأخمصية على العقب. فرط تقرّن مقابل رأسي المشطين 2 و3 في القدم اليمنى. قدم كبّية أثناء المشي (FPI-6: +8).",
+    "planTitle": "الخطة العلاجية",
+    "plan": "أجهزة تقويمية للقدم على قالب، وتمارين إطالة للعضلة ثلاثية الرؤوس الربلية، ونصائح بشأن الأحذية. مراجعة بعد ستة أسابيع.",
+    "edit": "تعديل",
+    "validate": "اعتماد وإرفاق بالملف"
+  },
+  "accounting": {
+    "url": "app.medicarepro.fr/comptabilite",
+    "title": "المحاسبة",
+    "sub": "السنة المالية 2026 · حتى 26 سبتمبر",
+    "ledger": "دفتر الأستاذ",
+    "fecExport": "تصدير FEC",
+    "kpis": {
+      "income": { "label": "الإيرادات", "value": "41,280 €" },
+      "expenses": { "label": "المصروفات", "value": "12,940 €" },
+      "result": { "label": "النتيجة", "value": "28,340 €" }
+    },
+    "chartTitle": "الإيرادات والمصروفات حسب الشهر",
+    "legendIncome": "الإيرادات",
+    "legendExpenses": "المصروفات",
+    "chartTick": "{n} ألف",
+    "entriesTitle": "أحدث القيود",
+    "autoMapping": "ربط PCG تلقائي",
+    "entries": {
+      "services": { "label": "706 · تقديم الخدمات", "value": "5,580.00 €" },
+      "supplies": { "label": "6061 · لوازم غير مخزّنة", "value": "312.40 €" }
+    }
+  },
+  "signature": {
+    "url": "app.medicarepro.fr/patients/mme-d/documents/consentement",
+    "title": "الموافقة المستنيرة",
+    "sub": "السيدة D. · العناية بالقدم وعلاجها",
+    "signed": "موقَّع",
+    "documentTitle": "المستند",
+    "documentInfo": "PDF · صفحتان",
+    "documentHeading": "الموافقة على العناية بالقدم وعلاجها",
+    "checks": {
+      "careInfo": "تم تلقّي معلومات عن العلاجات المقترحة",
+      "risksInfo": "تم تلقّي معلومات عن المخاطر والبدائل",
+      "recordKept": "حفظ الملف في العيادة"
+    },
+    "patientSignature": "توقيع المريض",
+    "signedBy": "السيدة D. · 28/09/2026",
+    "esign": {
+      "title": "التوقيع الإلكتروني",
+      "standard": "eIDAS",
+      "signer": { "label": "الموقِّع", "value": "السيدة D." },
+      "method": { "label": "الطريقة", "value": "عن بُعد، برمز SMS" },
+      "timestamp": { "label": "الختم الزمني", "value": "28/09 · 10:42:17" }
+    },
+    "archive": {
+      "title": "الأرشفة",
+      "hash": { "label": "البصمة الرقمية", "value": "SHA-256 · 9f3c…e21" },
+      "storedIn": { "label": "محفوظ في", "value": "ملف السيدة D." }
+    },
+    "status": {
+      "title": "الحالة",
+      "enforceable": "قابل للاحتجاج",
+      "value": "موقَّع",
+      "desc": "مختوم زمنيًا ومؤرشف"
+    }
+  },
+  "vitale": {
+    "url": "app.medicarepro.fr/facturation/carte-vitale",
+    "title": "Carte Vitale",
+    "sub": "قارئ متصل · قراءة 28/09 الساعة 09:02",
+    "success": "تمت القراءة بنجاح",
+    "cardRead": "البطاقة المقروءة",
+    "cardChip": "Carte Vitale",
+    "cardBrand": "carte Vitale",
+    "cardName": "السيدة D.",
+    "cardNumber": "2 58 •• •• ••• ••• 42",
+    "apcv": {
+      "title": "تطبيق Carte Vitale",
+      "chip": "ApCV",
+      "smartphone": { "label": "القراءة عبر الهاتف الذكي", "value": "مقبولة" }
+    },
+    "identity": {
+      "title": "هوية المريض",
+      "name": { "label": "الاسم", "value": "السيدة D." },
+      "birth": { "label": "الميلاد", "value": "••/••/1958" },
+      "scheme": { "label": "النظام", "value": "العام" },
+      "fund": { "label": "الصندوق", "value": "CPAM 13" }
+    },
+    "rights": {
+      "title": "الحقوق",
+      "healthInsurance": { "label": "التأمين الصحي", "value": "سارية" },
+      "supplementary": { "label": "التأمين التكميلي", "value": "مُسجَّل" }
+    },
+    "record": {
+      "title": "الملف",
+      "secured": "مؤمَّن",
+      "verified": "تم التحقق من الهوية",
+      "ready": "جاهز للإرسال الإلكتروني للإجراءات."
+    }
+  },
+  "portal": {
+    "url": "app.medicarepro.fr/espace-patient",
+    "side": {
+      "items": {
+        "home": "الرئيسية",
+        "appointments": "المواعيد",
+        "documents": "المستندات",
+        "insoles": "نعالي الطبية",
+        "messages": "الرسائل"
+      },
+      "footer": "مساحة السيدة D.",
+      "initials": "MD"
+    },
+    "title": "مرحبًا، السيدة D.",
+    "sub": "مساحتكم الخاصة · عيادة علاج القدم",
+    "book": "احجز موعدًا",
+    "next": {
+      "title": "الموعد القادم",
+      "date": "الأربعاء 30 سبتمبر · 09:00",
+      "detail": "تقييم متابعة · المدة 45 دقيقة",
+      "move": "تغيير الموعد",
+      "addToCalendar": "إضافة إلى التقويم"
+    },
+    "insoles": {
+      "title": "نعالي الطبية",
+      "pair": "الزوج رقم 2",
+      "checkPlanned": "المراجعة مقررة في 14/10 بالعيادة."
+    },
+    "documents": {
+      "title": "مستنداتي",
+      "report": { "label": "تقرير 28/09", "value": "PDF" },
+      "invoice": "الفاتورة F-2026-0412",
+      "paid": "مدفوعة",
+      "consent": { "label": "موافقة موقَّعة", "value": "PDF" }
+    },
+    "messages": {
+      "title": "الرسائل",
+      "newCount": "1 جديدة",
+      "from": "العيادة",
+      "body": "يُرجى إحضار أحذيتكم المعتادة لمراجعة النعال الطبية."
+    }
+  },
+  "stats": {
+    "url": "app.medicarepro.fr/statistiques",
+    "title": "الإحصاءات",
+    "sub": "سبتمبر 2026 · عيادتان",
+    "allPractices": "جميع العيادات",
+    "kpis": {
+      "consultations": { "label": "الاستشارات", "value": "312" },
+      "orthosisPairs": { "label": "أزواج الأجهزة التقويمية", "value": "24" },
+      "revenue": { "label": "رقم الأعمال", "value": "14,280 €" },
+      "newPatients": { "label": "مرضى جدد", "value": "38" }
+    },
+    "chartTitle": "الاستشارات حسب الشهر",
+    "traceTitle": "تتبّع الأجهزة التقويمية",
+    "vigilance": "يقظة الأجهزة الطبية",
+    "lots": [
+      { "label": "L-2609-114 · السيد R.", "status": "مُسلَّم" },
+      { "label": "L-2609-108 · المريض C.", "status": "قيد التصنيع" },
+      { "label": "L-2608-097 · السيدة T.", "status": "تمت المراجعة" },
+      { "label": "L-2608-091 · السيد B.", "status": "تمت المراجعة" }
+    ]
+  },
+  "chute": {
+    "url": "app.medicarepro.fr/patients/m-l/bilans/chutes",
+    "title": "تقييم خطر السقوط",
+    "sub": "السيد L. · 81 عامًا · متابعة منزلية",
+    "highRisk": "خطر مرتفع",
+    "tests": {
+      "title": "الاختبارات الوظيفية",
+      "tug": { "label": "Timed Up and Go", "value": "16.2 ث" },
+      "oneLeg": { "label": "الوقوف على قدم واحدة", "value": "3 ث" },
+      "chairStand": { "label": "Chair stand test (5 مرات نهوض)", "value": "17.8 ث" },
+      "gaitSpeed": { "label": "سرعة المشي", "value": "0.7 م/ث" }
+    },
+    "risks": {
+      "title": "عوامل الخطر",
+      "count": "5 من 8",
+      "items": [
+        "سقوط خلال العام",
+        "الخوف من السقوط",
+        "اضطرابات المشي",
+        "أكثر من أربعة أدوية",
+        "أحذية غير ملائمة",
+        "اضطرابات بصرية",
+        "هبوط الضغط الانتصابي",
+        "يعيش بمفرده"
+      ]
+    },
+    "classification": {
+      "title": "تصنيف الخطر",
+      "auto": "تلقائي",
+      "value": "مرتفع",
+      "desc": "متابعة مكثّفة",
+      "scale": ["منخفض", "متوسط", "مرتفع", "مرتفع جدًا"]
+    },
+    "recommendations": {
+      "title": "التوصيات",
+      "footwear": { "label": "الأحذية والأجهزة التقويمية", "value": "تحتاج تعديلًا" },
+      "balance": { "label": "تمارين التوازن", "value": "سُلّمت" },
+      "review": { "label": "إعادة التقييم", "value": "بعد 3 أشهر" }
+    }
+  },
+  "posturo": {
+    "url": "app.medicarepro.fr/patients/m-b/bilans/posturologie",
+    "title": "تقييم القوام",
+    "sub": "السيد B. · 34 عامًا · آلام قطنية متكررة",
+    "saved": "محفوظ",
+    "frontView": "منظر أمامي",
+    "plumbLine": "خيط الشاقول",
+    "sensors": [
+      { "label": "القدم", "status": "يحتاج تصحيحًا" },
+      { "label": "العين", "status": "يحتاج فحصًا" },
+      { "label": "الفك (ATM)", "status": "طبيعي" },
+      { "label": "الجلد، الندوب", "status": "طبيعي" }
+    ],
+    "tests": {
+      "title": "اختبارات القوام",
+      "romberg": { "label": "Romberg", "value": "تأرجح بعينين مغمضتين" },
+      "fukuda": { "label": "Fukuda", "value": "دوران 40° نحو اليمين" },
+      "convergence": { "label": "التقارب البصري", "value": "قصور يسار" },
+      "oneLeg": { "label": "الوقوف على قدم واحدة", "value": "12 ث · 7 ث" }
+    }
+  },
+  "pwa": {
+    "url": "app.medicarepro.fr/tournee",
+    "title": "جولة الزيارات المنزلية",
+    "sub": "الخميس 1 أكتوبر · 4 مرضى",
+    "synced": "تمت المزامنة قبل ثانيتين",
+    "visitsTitle": "زيارات اليوم",
+    "visits": [
+      { "who": "السيدة G.", "act": "عناية بالقدم", "status": "تمّت" },
+      { "who": "السيد P.", "act": "عناية وتقييم للقدم", "status": "تمّت" },
+      { "who": "السيدة V.", "act": "عناية بالقدم", "status": "جارية" },
+      { "who": "السيد H.", "act": "مراجعة النعال الطبية", "status": "قادمة" }
+    ],
+    "scans": {
+      "title": "المستندات الممسوحة",
+      "camera": "الكاميرا",
+      "prescription1": { "label": "وصفة طبية · السيدة G.", "value": "09:12" },
+      "prescription2": { "label": "وصفة طبية · السيد P.", "value": "09:51" }
+    },
+    "webApp": {
+      "title": "تطبيق ويب (PWA)",
+      "installedOn": { "label": "مثبّت على", "value": "جهاز لوحي" },
+      "backup": { "label": "النسخ الاحتياطي", "value": "في الوقت الفعلي" }
+    }
+  },
+  "consultation": {
+    "url": "app.medicarepro.fr/patients/mme-d/consultation",
+    "nav": {
+      "dashboard": "لوحة التحكم",
+      "patients": "المرضى",
+      "agenda": "المواعيد",
+      "stats": "الإحصاءات",
+      "accounting": "المحاسبة",
+      "traceability": "التتبّع",
+      "practice": "العيادة"
+    },
+    "pageTitle": "المرضى",
+    "userInitials": "DC",
+    "title": "استشارة جديدة",
+    "patientInitials": "MD",
+    "patientName": "السيدة D.",
+    "born": "مواليد 12/03/1959",
+    "consent": "موافقة موقَّعة في 14/08/2026",
+    "editPatient": "تعديل بيانات المريض",
+    "types": ["عناية", "القوام", "تقييم + أجهزة", "عناية بالسكري", "طب قدم الأطفال", "تقييم مخصص"],
+    "bilansTitle": "التقييمات",
+    "bilans": {
+      "common": "مشترك",
+      "static": "ساكن",
+      "dynamic": "ديناميكي",
+      "trophic": "الجلد والأنسجة",
+      "vascular": "وعائي",
+      "morphological": "شكلي",
+      "articular": "مفصلي",
+      "neurological": "عصبي",
+      "footwear": "الأحذية"
+    },
+    "specificTitle": "تقييمات متخصصة",
+    "specific": {
+      "posturology": "علم القوام",
+      "sport": "الرياضة",
+      "pediatrics": "الأطفال"
+    },
+    "clinicalTests": "الاختبارات السريرية",
+    "reasonTitle": "سبب الاستشارة",
+    "trace": {
+      "title": "التتبّع · دفعة معقّمة",
+      "help": "امسحوا رمز QR للدفعة، وستُسجَّل الاستشارة تلقائيًا.",
+      "scan": "مسح رمز QR",
+      "or": "أو أدخلوا ملصق الطقم:",
+      "autoclave": "جهاز التعقيم",
+      "choose": "اختيار…",
+      "cycle": "رقم الدورة",
+      "cyclePlaceholder": "مثال: 128",
+      "kitType": "نوع الطقم",
+      "kitNumber": "رقم الطقم",
+      "link": "ربط الطقم"
+    },
+    "dateLabel": "تاريخ الاستشارة *",
+    "date": "26/09/2026",
+    "firstVisit": "الاستشارة الأولى",
+    "reasonLabel": "سبب الاستشارة *",
+    "quickLabel": "أسباب سريعة:",
+    "quick": ["تقييم/أجهزة تقويمية للقدم", "عناية بالقدم", "أخرى وأجهزة"],
+    "pain": "تقييم الألم",
+    "addPain": "إضافة ألم"
+  }
+}

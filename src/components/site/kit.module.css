@@ -350,7 +350,7 @@
 }
 .center .trust {
   justify-content: center;
-  text-align: left;
+  text-align: start;
 }
 .trust li {
   display: flex;
@@ -455,7 +455,7 @@
     transform: translateY(-2px);
   }
   .btn:not(:disabled, [aria-disabled="true"]):hover svg:last-child {
-    transform: translateX(3px);
+    transform: translateX(calc(3px * var(--dir, 1)));
   }
   .primary:hover {
     box-shadow: 0 14px 26px -14px rgba(43, 111, 214, 0.75);

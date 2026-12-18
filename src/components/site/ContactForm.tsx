@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { AlertTriangle, CircleCheck, ShieldCheck } from "@/components/icons";
 import type { SectionContentOf } from "@/lib/cms/sections.schema";
+import { useLocale, useUi } from "@/i18n/client";
 import k from "./kit.module.css";
 import f from "./form.module.css";
 
@@ -17,6 +18,8 @@ export default function ContactForm({ texts }: { texts: FormTexts }) {
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const locale = useLocale();
+  const ui = useUi();
 
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -25,7 +28,7 @@ export default function ContactForm({ texts }: { texts: FormTexts }) {
     if (!form.reportValidity()) return;
     setError(null);
     setSending(true);
-    const data = Object.fromEntries(new FormData(form).entries());
+    const data = { ...Object.fromEntries(new FormData(form).entries()), langue: locale };
     try {
       const res = await fetch("/api/contact", {
         method: "POST",
@@ -34,13 +37,12 @@ export default function ContactForm({ texts }: { texts: FormTexts }) {
       });
       if (!res.ok) {
         const body = (await res.json().catch(() => null)) as { error?: string } | null;
-        throw new Error(body?.error ?? "L'envoi a échoué.");
+        /* Les messages de l'API sont en français : ailleurs, le message traduit. */
+        throw new Error((locale === "fr" && body?.error) || ui.form.error);
       }
       setSent(true);
     } catch (err) {
-      setError(
-        err instanceof Error ? err.message : "L'envoi a échoué. Réessayez ou écrivez-nous directement.",
-      );
+      setError(locale === "fr" && err instanceof Error ? err.message : ui.form.error);
     } finally {
       setSending(false);
     }
@@ -65,42 +67,49 @@ export default function ContactForm({ texts }: { texts: FormTexts }) {
       <form className={f.form} onSubmit={onSubmit} noValidate>
         <div className={f.two}>
           <div className={f.field}>
-            <label htmlFor="c-name">Nom et prénom</label>
+            <label htmlFor="c-name">{ui.form.name}</label>
             <input id="c-name" name="name" type="text" autoComplete="name" required />
           </div>
           <div className={f.field}>
-            <label htmlFor="c-email">Email professionnel</label>
+            <label htmlFor="c-email">{ui.form.email}</label>
             <input
               id="c-email"
               name="email"
               type="email"
               autoComplete="email"
-              placeholder="vous@cabinet.fr"
+              placeholder={ui.form.emailPlaceholder}
               required
             />
           </div>
         </div>
         <div className={f.two}>
           <div className={f.field}>
-            <label htmlFor="c-tel">Téléphone</label>
-            <input id="c-tel" name="tel" type="tel" autoComplete="tel" placeholder="06 00 00 00 00" />
+            <label htmlFor="c-tel">{ui.form.phone}</label>
+            <input
+              id="c-tel"
+              name="tel"
+              type="tel"
+              autoComplete="tel"
+              dir="ltr"
+              placeholder={ui.form.phonePlaceholder}
+            />
           </div>
           <div className={f.field}>
-            <label htmlFor="c-prat">Nombre de praticiens</label>
+            <label htmlFor="c-prat">{ui.form.practitioners}</label>
             <select id="c-prat" name="praticiens" defaultValue="1">
-              <option value="1">1 praticien</option>
-              <option value="2-3">2 à 3 praticiens</option>
-              <option value="4+">4 praticiens ou plus</option>
+              <option value="1">{ui.form.practitioners1}</option>
+              <option value="2-3">{ui.form.practitioners2}</option>
+              <option value="4+">{ui.form.practitioners4}</option>
             </select>
           </div>
         </div>
         <div className={f.field}>
-          <label htmlFor="c-msg">Votre message</label>
-          <textarea id="c-msg" name="message" rows={4} placeholder="Parlez-nous de votre cabinet…" />
+          <label htmlFor="c-msg">{ui.form.message}</label>
+          <textarea id="c-msg" name="message" rows={4} placeholder={ui.form.messagePlaceholder} />
         </div>
         {/* Piège à robots : masqué, ignoré par l'API s'il est rempli. */}
         <div className={f.hp} aria-hidden="true">
-          <label htmlFor="c-company">Ne pas remplir</label>
+          <label htmlFor="c-company">{ui.form.honeypot}</label>
           <input id="c-company" name="company" type="text" tabIndex={-1} autoComplete="off" />
         </div>
         <label className={f.consent}>
@@ -115,7 +124,7 @@ export default function ContactForm({ texts }: { texts: FormTexts }) {
         )}
         <div>
           <button className={`${k.btn} ${k.primary} ${k.lg}`} type="submit" disabled={sending}>
-            {sending ? "Envoi en cours…" : texts.submitLabel}
+            {sending ? ui.form.sending : texts.submitLabel}
           </button>
         </div>
         <p className={f.foot}>

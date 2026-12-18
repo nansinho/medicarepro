@@ -12,6 +12,7 @@ import {
 import { getPageSections, pick } from "@/lib/cms/pages";
 import { getFeatureItems } from "@/lib/cms/collections";
 import { pageMetadata } from "@/lib/cms/seo";
+import { getUi, lp } from "@/i18n/server";
 
 export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/bilans");
@@ -36,6 +37,7 @@ export default async function BilansPage() {
   const crossLinks = pick(sections, "cross_links", "cross_links");
 
   const items = showcase.limit ? bilans.slice(0, showcase.limit) : bilans;
+  const ui = getUi();
   const tints = items.reduce<Tint[]>((acc, _, i) => {
     const tone = showcase.tones?.[i];
     const n = acc.filter((t) => t !== "white").length;
@@ -48,8 +50,8 @@ export default async function BilansPage() {
       <PageHead
         content={hero}
         crumbs={[
-          { label: "Accueil", href: "/" },
-          { label: "Bilans podologiques", href: "/bilans" },
+          { label: ui.common.home, href: lp("/") },
+          { label: ui.crumbs["/bilans"], href: lp("/bilans") },
         ]}
         variant={3}
       />
@@ -94,7 +96,7 @@ export default async function BilansPage() {
       </Section>
 
       <Section center>
-        <Head eyebrow={steps.kicker} title={steps.title ?? "Comment ça marche"} centered />
+        <Head eyebrow={steps.kicker} title={steps.title ?? ui.common.howItWorks} centered />
         <StepsBlock steps={steps.steps} onWhite />
       </Section>
 

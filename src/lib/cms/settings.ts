@@ -2,6 +2,9 @@ import { unstable_cache } from "next/cache";
 import { SETTINGS } from "./fallback";
 import { TAGS, CACHE_SAFETY_REVALIDATE } from "./tags";
 import { publicClient } from "@/lib/supabase/public";
+import { DEFAULT_LOCALE, type ForeignLocale, type Locale } from "@/i18n/config";
+import { getRequestLocale } from "@/i18n/server";
+import { localeContent, localizeHrefs } from "@/i18n/content";
 
 /* ============================================================
    Réglages du site (table site_settings, key/value jsonb).
@@ -31,8 +34,27 @@ async function fetchAllSettings(): Promise<Record<string, unknown> | null> {
   return Object.fromEntries(data.map((row) => [row.key, row.value]));
 }
 
+/** Réglages d'une autre langue : les textes traduits, le reste (contacts,
+ *  réseaux, activation du bandeau promo) suit le back office français. */
+function localeSettings(french: Settings, locale: ForeignLocale): Settings {
+  const t = localizeHrefs(localeContent(locale).settings, locale);
+  return {
+    ...french,
+    header: { ...t.header, drawer: { ...t.header.drawer, socials: french.header.drawer.socials } },
+    footer: t.footer,
+    sideTabs: t.sideTabs,
+    rating: t.rating,
+    promoBanner: { ...t.promoBanner, enabled: french.promoBanner.enabled },
+  };
+}
+
 /** Tous les réglages publics, DB par-dessus fallback, clé par clé. */
-export async function getSettings(): Promise<Settings> {
+export async function getSettings(locale: Locale = getRequestLocale()): Promise<Settings> {
+  const french = await getFrenchSettings();
+  return locale === DEFAULT_LOCALE ? french : localeSettings(french, locale);
+}
+
+async function getFrenchSettings(): Promise<Settings> {
   try {
     const db = await unstable_cache(fetchAllSettings, ["cms-site-settings"], {
       tags: [TAGS.settings],

@@ -1,6 +1,8 @@
 import { getPageSections } from "@/lib/cms/pages";
 import { getFaqItems, getFeatureItems } from "@/lib/cms/collections";
 import { getPosts } from "@/lib/cms/posts";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "@/i18n/config";
+import { getUi } from "@/i18n/server";
 
 /* ============================================================
    Index de recherche du site : agrège tout le contenu public
@@ -80,19 +82,26 @@ function collectText(value: unknown, out: string[]): void {
   }
 }
 
-/** Construit l'index complet (contenu publié, fallbacks compris). */
-export async function buildSearchIndex(): Promise<SearchEntry[]> {
+/** Construit l'index complet (contenu publié, fallbacks compris), dans une
+ *  langue : hors français, les pages traduites seulement (pas d'articles). */
+export async function buildSearchIndex(locale: Locale = DEFAULT_LOCALE): Promise<SearchEntry[]> {
+  const french = locale === DEFAULT_LOCALE;
+  const ui = getUi(locale);
+  const titleOf = (page: (typeof PAGES)[number]) =>
+    french ? page.title : page.slug === "/" ? ui.common.home : ui.crumbs[page.slug as keyof typeof ui.crumbs];
+  const url = (path: string) => localizePath(path, locale);
   const [pages, posts, faqItems, features, bilans] = await Promise.all([
     Promise.all(
       PAGES.map(async (page) => ({
         ...page,
-        sections: await getPageSections(page.slug),
+        title: titleOf(page),
+        sections: await getPageSections(page.slug, locale),
       })),
     ),
-    getPosts(),
-    getFaqItems(),
-    getFeatureItems("features"),
-    getFeatureItems("bilans"),
+    french ? getPosts() : Promise.resolve([]),
+    getFaqItems(locale),
+    getFeatureItems("features", locale),
+    getFeatureItems("bilans", locale),
   ]);
 
   const entries: SearchEntry[] = [];
@@ -105,7 +114,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
     entries.push({
       kind: "page",
       title: page.title,
-      url: page.slug,
+      url: url(page.slug),
       text: parts.join(" · "),
     });
   }
@@ -116,7 +125,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
     entries.push({
       kind: "page",
       title: clean(item.title),
-      url: item.collection === "bilans" ? "/bilans" : "/fonctionnalites",
+      url: url(item.collection === "bilans" ? "/bilans" : "/fonctionnalites"),
       text: clean([item.kicker, item.text, ...item.points].join(" · ")),
     });
   }
@@ -140,7 +149,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
     entries.push({
       kind: "faq",
       title: clean(item.q),
-      url: "/tarifs",
+      url: url("/tarifs"),
       text: clean(item.a),
     });
   }

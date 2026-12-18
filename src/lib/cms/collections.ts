@@ -23,6 +23,15 @@ import {
 import { TAGS, CACHE_SAFETY_REVALIDATE } from "./tags";
 import { publicClient } from "@/lib/supabase/public";
 import type { MenuItem } from "@/data/content/site";
+import { DEFAULT_LOCALE, type ForeignLocale, type Locale } from "@/i18n/config";
+import { getRequestLocale } from "@/i18n/server";
+import {
+  localeCollection,
+  localeContent,
+  localeMenu,
+  localizeHrefs,
+  type LocaleContent,
+} from "@/i18n/content";
 
 /* ============================================================
    Collections réutilisables (témoignages, tarifs, features, FAQ,
@@ -81,7 +90,18 @@ export const getTestimonials = collection<Testimonial[]>({
   schema: TestimonialSchema,
 });
 
-export const getPricingPlans = collection<PricingPlan[]>({
+/** Hors français : la version traduite (validée), sinon le français. */
+function localized<T>(
+  key: keyof LocaleContent["collections"],
+  french: () => Promise<T>,
+): (locale?: Locale) => Promise<T> {
+  return async (locale = getRequestLocale()) => {
+    if (locale === DEFAULT_LOCALE) return french();
+    return (localeCollection(locale, key) as T | null) ?? french();
+  };
+}
+
+const fetchPricingPlans = collection<PricingPlan[]>({
   cacheKey: "cms-pricing-plans",
   tag: TAGS.pricing,
   fallback: PRICING_PLANS,
@@ -110,7 +130,9 @@ export const getPricingPlans = collection<PricingPlan[]>({
   schema: PricingPlanSchema,
 });
 
-export const getPricingExamples = collection<PricingExample[]>({
+export const getPricingPlans = localized("plans", fetchPricingPlans);
+
+const fetchPricingExamples = collection<PricingExample[]>({
   cacheKey: "cms-pricing-examples",
   tag: TAGS.pricing,
   fallback: PRICING_EXAMPLES,
@@ -128,6 +150,8 @@ export const getPricingExamples = collection<PricingExample[]>({
   }),
   schema: PricingExampleSchema,
 });
+
+export const getPricingExamples = localized("examples", fetchPricingExamples);
 
 async function fetchFeatureItems(): Promise<FeatureItem[]> {
   const getAll = collection<FeatureItem[]>({
@@ -164,12 +188,13 @@ async function fetchFeatureItems(): Promise<FeatureItem[]> {
 /** Les 10 features ou les 3 bilans phares, dans l'ordre. */
 export async function getFeatureItems(
   which: "features" | "bilans",
+  locale: Locale = getRequestLocale(),
 ): Promise<FeatureItem[]> {
-  const all = await fetchFeatureItems();
+  const all = await localized("features", fetchFeatureItems)(locale);
   return all.filter((item) => item.collection === which);
 }
 
-export const getFaqItems = collection<FaqItem[]>({
+const fetchFaqItems = collection<FaqItem[]>({
   cacheKey: "cms-faq-items",
   tag: TAGS.faq,
   fallback: FAQ_ITEMS,
@@ -195,7 +220,23 @@ const MenuItemSchema: z.ZodType<MenuItem> = z.lazy(() =>
   }),
 );
 
-export async function getMenu(key: keyof typeof MENUS): Promise<MenuItem[]> {
+export const getFaqItems = localized("faq", fetchFaqItems);
+
+/** Menu d'en-tête traduit : liens localisés, pages absentes retirées. */
+function localeHeaderMenu(locale: ForeignLocale): MenuItem[] | null {
+  const parsed = z.array(MenuItemSchema).safeParse(localeContent(locale).menus.header);
+  if (!parsed.success) return null;
+  return localeMenu(localizeHrefs(parsed.data, locale), locale);
+}
+
+export async function getMenu(
+  key: keyof typeof MENUS,
+  locale: Locale = getRequestLocale(),
+): Promise<MenuItem[]> {
+  if (locale !== DEFAULT_LOCALE && key === "header") {
+    const menu = localeHeaderMenu(locale);
+    if (menu) return menu;
+  }
   const fallback = MENUS[key];
   const sb = publicClient();
   if (!sb) return fallback;

@@ -14,6 +14,9 @@ import type {
   Step,
   TrustChip,
 } from "@/lib/cms/sections.schema";
+import { formatMoney, formatNumber } from "@/i18n/format";
+import { DEFAULT_LOCALE } from "@/i18n/config";
+import { getRequestLocale, getUi, lp } from "@/i18n/server";
 import { Btn, Head, Paras, Split, fr, rich } from "./Kit";
 import { Icon } from "./icon";
 import { ACCENTS, ACCENT_BY_MOCKUP, CYCLE } from "./palette";
@@ -108,10 +111,11 @@ export async function FaqBlock({
   id?: string;
 }) {
   const contact = await getSetting("contact");
+  const ui = getUi();
   return (
     <div className={b.faqGrid}>
       <div className={b.faqHead}>
-        <Head eyebrow={kicker} title={title || "Questions fréquentes"} id={id} />
+        <Head eyebrow={kicker} title={title || ui.faq.title} id={id} />
       </div>
       <div className={b.faq} data-rv-kit="">
         {items.map((item, i) => (
@@ -128,20 +132,22 @@ export async function FaqBlock({
         <span className={b.faqHelpIco}>
           <Icon name="Headset" />
         </span>
-        <h3>Vous ne trouvez pas votre réponse ?</h3>
-        <p>Notre équipe vous répond, par téléphone ou par e-mail.</p>
+        <h3>{ui.faq.helpTitle}</h3>
+        <p>{ui.faq.helpText}</p>
         <ul>
           <li>
             <Phone aria-hidden="true" />
-            <a href={contact.phoneHref}>{contact.phone}</a>
+            <a href={contact.phoneHref}>
+              <bdi dir="ltr">{contact.phone}</bdi>
+            </a>
           </li>
           <li>
             <Mail aria-hidden="true" />
             <a href={`mailto:${contact.email}`}>{contact.email}</a>
           </li>
         </ul>
-        <Btn href="/contact" className={b.faqHelpBtn}>
-          Nous contacter
+        <Btn href={lp("/contact")} className={b.faqHelpBtn}>
+          {ui.common.contactUs}
         </Btn>
       </aside>
     </div>
@@ -203,7 +209,7 @@ export function BlogTeaserBlock({
       <PostCards posts={list} />
       <div className={b.postsMore}>
         <Btn href="/blog" variant="outline" size="lg">
-          Tous les articles
+          {getUi().blog.allPosts}
         </Btn>
       </div>
     </>
@@ -212,14 +218,19 @@ export function BlogTeaserBlock({
 
 /* ---------- Chiffres ---------- */
 
-const NUM = (decimals = 0) =>
-  new Intl.NumberFormat("fr-FR", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
 
 const statDecimals = (s: Pick<CountStat, "to" | "decimals">) =>
   s.decimals ?? (Number.isInteger(s.to) ? 0 : String(s.to).split(".")[1]?.length ?? 0);
 
+/** Compteur en euros (suffixe « € ») hors français : le symbole se place
+ *  selon la langue (« €3,120 » en anglais, « 3.120 € » en allemand). */
+const isMoney = (s: Pick<CountStat, "suffix">) =>
+  getRequestLocale() !== DEFAULT_LOCALE && s.suffix?.trim() === "€";
+
 export function formatStat(s: Pick<CountStat, "to" | "prefix" | "suffix" | "decimals">) {
-  return `${s.prefix ?? ""}${NUM(statDecimals(s)).format(s.to)}${s.suffix ?? ""}`;
+  const locale = getRequestLocale();
+  if (isMoney(s)) return `${s.prefix ?? ""}${formatMoney(s.to, locale)}`;
+  return `${s.prefix ?? ""}${formatNumber(s.to, locale, statDecimals(s))}${s.suffix ?? ""}`;
 }
 
 export function StatsBlock({ stats, onWhite }: { stats: CountStat[]; onWhite?: boolean }) {
@@ -232,7 +243,13 @@ export function StatsBlock({ stats, onWhite }: { stats: CountStat[]; onWhite?: b
           data-rv-kit=""
           style={{ "--c": ACCENTS[CYCLE[i % CYCLE.length]].c } as CSSProperties}
         >
-          <CountUp to={s.to} decimals={statDecimals(s)} prefix={s.prefix} suffix={s.suffix}>
+          <CountUp
+            to={s.to}
+            decimals={statDecimals(s)}
+            prefix={s.prefix}
+            suffix={isMoney(s) ? undefined : s.suffix}
+            money={isMoney(s)}
+          >
             {formatStat(s)}
           </CountUp>
           <span>{fr(s.label)}</span>
@@ -264,6 +281,7 @@ export function IconCards({
   onWhite?: boolean;
 }) {
   const grid = cols === 4 ? b.cards4 : cols === 2 ? b.cards2 : b.cards3;
+  const ui = getUi();
   return (
     <div className={cx(grid, onWhite && b.onWhite)}>
       {items.map((item, i) => {
@@ -279,7 +297,7 @@ export function IconCards({
             <p>{rich(item.text)}</p>
             {item.href && (
               <span className={b.cardLink}>
-                {item.linkLabel ?? "En savoir plus"}
+                {item.linkLabel ?? ui.common.learnMore}
                 <ArrowRight aria-hidden="true" />
               </span>
             )}
@@ -327,7 +345,7 @@ export function StepsBlock({ steps, onWhite }: { steps: Step[]; onWhite?: boolea
 export function LinksRow({ links }: { links: LinkRef[] }) {
   if (links.length === 0) return null;
   return (
-    <nav className={b.links} aria-label="Pour aller plus loin">
+    <nav className={b.links} aria-label={getUi().common.seeFurther}>
       {links.map((l) => (
         <Link key={l.href + l.label} href={l.href}>
           {l.label}
@@ -461,16 +479,14 @@ export function ShowcaseSplit({
  */
 export function ReviewsBlock({ people }: { people: Testimonial[] }) {
   if (people.length === 0) {
+    const ui = getUi();
     return (
       <div className={b.soon} data-rv-kit="">
         <span className={b.soonIco} aria-hidden="true">
           <Quote />
         </span>
-        <h3>Bientôt, les premiers avis</h3>
-        <p>
-          MediCare Pro accueille ses premiers cabinets. Les avis de nos podologues utilisateurs
-          seront publiés ici très prochainement.
-        </p>
+        <h3>{ui.reviews.soonTitle}</h3>
+        <p>{ui.reviews.soonText}</p>
       </div>
     );
   }

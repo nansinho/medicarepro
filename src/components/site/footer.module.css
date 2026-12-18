@@ -283,6 +283,30 @@
   font-weight: 600;
   color: #fff;
 }
+/* Langues du site, entre les liens légaux et le crédit. */
+.langs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+.langs > svg {
+  width: 15px;
+  height: 15px;
+}
+.langs a {
+  color: #b9c7d9;
+}
+.langs a[aria-current] {
+  font-weight: 600;
+  color: #fff;
+}
+.langs a:hover,
+.langs a:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 
 /* ---------- Adaptation ---------- */
 @media (max-width: 1180px) {

@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { LOCALES, type Locale } from "@/i18n/config";
 import { type NextRequest } from "next/server";
 import { z } from "zod";
 import { env } from "@/lib/env";
@@ -34,7 +35,20 @@ const ContactSchema = z.object({
   // On l'accepte à la validation, puis on court-circuite l'envoi (ci-dessous)
   // sans rien signaler — inutile d'apprendre au bot que c'est un piège.
   company: z.string().max(200).optional().default(""),
+  // Langue de la page d'où vient la demande (site traduit).
+  langue: z.enum(LOCALES).optional().default("fr"),
 });
+
+/** Langue du visiteur, dans l'objet de l'email : l'équipe sait dans quelle
+ *  langue répondre. */
+const LANGUE_LABEL: Record<Locale, string> = {
+  fr: "",
+  en: " (site en anglais)",
+  es: " (site en espagnol)",
+  it: " (site en italien)",
+  de: " (site en allemand)",
+  ar: " (site en arabe)",
+};
 
 const PRATICIENS_LABEL: Record<(typeof PRATICIENS)[number], string> = {
   "1": "1 (libéral)",
@@ -63,7 +77,7 @@ export async function POST(request: NextRequest) {
     return Response.json({ ok: true });
   }
 
-  const { name, email, tel, praticiens, message } = parsed.data;
+  const { name, email, tel, praticiens, message, langue } = parsed.data;
   const praticiensLabel = PRATICIENS_LABEL[praticiens];
 
   // Rate-limit par IP : 5 demandes / heure. Si la limite est dépassée, on
@@ -97,7 +111,7 @@ export async function POST(request: NextRequest) {
   try {
     await sendMail({
       to: env().CONTACT_TO,
-      subject: `Nouvelle demande de contact — ${name}`,
+      subject: `Nouvelle demande de contact — ${name}${LANGUE_LABEL[langue]}`,
       text: contactEmailText(emailData),
       html: contactEmailHtml(emailData),
       replyTo: email,

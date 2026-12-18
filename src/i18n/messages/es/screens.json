@@ -1,0 +1,786 @@
+{
+  "common": {
+    "monthInitials": [
+      "E",
+      "F",
+      "M",
+      "A",
+      "M",
+      "J",
+      "J",
+      "A",
+      "S"
+    ],
+    "steps": {
+      "impression": "Huella",
+      "manufacturing": "Fabricación",
+      "delivery": "Entrega",
+      "check": "Revisión"
+    }
+  },
+  "side": {
+    "items": {
+      "dashboard": "Panel",
+      "agenda": "Agenda",
+      "patients": "Pacientes",
+      "bilans": "Valoraciones",
+      "orthoses": "Ortesis",
+      "billing": "Facturación",
+      "accounting": "Contabilidad",
+      "messages": "Mensajes"
+    },
+    "footer": "Consulta · 2 profesionales",
+    "initials": "CP"
+  },
+  "phone": {
+    "greeting": "Hola, Sra. D.",
+    "appointmentLabel": "Cita",
+    "appointmentDate": "Mié. 30 sept. · 09:00",
+    "appointmentType": "Valoración de seguimiento",
+    "insolesLabel": "Mis plantillas",
+    "insolesDelivered": "Entregadas el 14/09",
+    "insolesCheck": "Revisión el 14/10",
+    "cta": "Pedir cita"
+  },
+  "agenda": {
+    "url": "app.medicarepro.fr/agenda",
+    "title": "Agenda",
+    "sub": "Semana del 28 de septiembre · 2 profesionales",
+    "weekView": "Semana",
+    "newAppointment": "Cita",
+    "days": [
+      {
+        "name": "Lun",
+        "num": "28"
+      },
+      {
+        "name": "Mar",
+        "num": "29"
+      },
+      {
+        "name": "Mié",
+        "num": "30"
+      },
+      {
+        "name": "Jue",
+        "num": "1"
+      },
+      {
+        "name": "Vie",
+        "num": "2"
+      }
+    ],
+    "week": [
+      [
+        {
+          "title": "Quiropodia",
+          "who": "Paciente A."
+        },
+        {
+          "title": "Valoración postural",
+          "who": "Sr. B."
+        },
+        {
+          "title": "Tratamiento"
+        },
+        {
+          "title": "Prueba de ortesis",
+          "who": "Sr. R."
+        }
+      ],
+      [
+        {
+          "title": "Ruta a domicilio",
+          "who": "4 pacientes · tableta"
+        }
+      ],
+      [
+        {
+          "title": "Valoración diabética",
+          "who": "Sra. D."
+        },
+        {
+          "title": "Tratamiento"
+        },
+        {
+          "title": "Tratamiento"
+        },
+        {
+          "title": "Molde de ortesis",
+          "who": "Paciente C."
+        }
+      ],
+      [
+        {
+          "title": "Tratamiento"
+        },
+        {
+          "title": "Valoración deportiva",
+          "who": "Sr. L."
+        },
+        {
+          "title": "Valoración pediátrica",
+          "who": "Niño E."
+        },
+        {
+          "title": "Tratamiento"
+        }
+      ],
+      [
+        {
+          "title": "Quiropodia",
+          "who": "Paciente F."
+        },
+        {
+          "title": "Entrega de ortesis",
+          "who": "Sr. R."
+        },
+        {
+          "title": "Tratamientos a domicilio",
+          "who": "2 pacientes"
+        }
+      ]
+    ],
+    "legend": {
+      "care": "Tratamientos",
+      "bilans": "Valoraciones",
+      "orthoses": "Ortesis",
+      "home": "Domicilio",
+      "reminders": "Recordatorios enviados 2 días antes"
+    }
+  },
+  "bilan": {
+    "url": "app.medicarepro.fr/patients/mme-d/bilans/diabetique",
+    "title": "Valoración del pie diabético",
+    "sub": "Sra. D. · 67 años · diabetes tipo 2 · valoración de seguimiento",
+    "saved": "Guardado",
+    "compare": "Comparar",
+    "monofilament": "Monofilamento 10 g",
+    "sitesPerFoot": "3 puntos por pie",
+    "leftScore": "IZQUIERDO 3/3",
+    "rightScore": "DERECHO 2/3",
+    "perceived": "Percibido",
+    "notPerceived": "No percibido",
+    "vascular": {
+      "title": "Vascular",
+      "ipsLeft": {
+        "label": "ITB izquierdo",
+        "value": "1,02"
+      },
+      "ipsRight": {
+        "label": "ITB derecho",
+        "value": "0,97"
+      },
+      "pedalPulses": {
+        "label": "Pulsos pedios",
+        "value": "percibidos"
+      }
+    },
+    "footExam": {
+      "title": "Exploración del pie",
+      "deformity": {
+        "label": "Deformidad",
+        "value": "no"
+      },
+      "ulcerHistory": {
+        "label": "Antecedente de úlcera",
+        "value": "no"
+      }
+    },
+    "grade": {
+      "title": "Grado de riesgo",
+      "auto": "Auto",
+      "value": "Grado 1",
+      "desc": "Neuropatía sensitiva aislada"
+    }
+  },
+  "ortho": {
+    "url": "app.medicarepro.fr/patients/m-r/ortheses/2",
+    "title": "Ortesis plantares",
+    "sub": "Sr. R. · par n.º 2 · prescrito el 14/09",
+    "delivery": "Entrega el 02/10",
+    "elements": "Elementos colocados",
+    "leftFoot": "Pie izquierdo",
+    "brc": "BRC",
+    "brcSize": "3 mm",
+    "wedge": "Cuña sup.",
+    "wedgeSize": "4 mm",
+    "heelPad": "Talonera",
+    "heelPadMaterial": "EVA 25 Sh",
+    "traceability": {
+      "title": "Trazabilidad",
+      "base": {
+        "label": "Base",
+        "value": "EVA 45 Shore"
+      },
+      "cover": {
+        "label": "Forro",
+        "value": "microfibra"
+      },
+      "lot": {
+        "label": "Lote",
+        "value": "L-2609-114"
+      }
+    },
+    "followUpTitle": "Seguimiento de la ortesis",
+    "portal": {
+      "title": "Portal del paciente",
+      "visible": {
+        "label": "Visible para el Sr. R.",
+        "value": "sí"
+      }
+    }
+  },
+  "invoice": {
+    "url": "app.medicarepro.fr/facturation",
+    "title": "Facturación",
+    "sub": "Septiembre 2026",
+    "export": "Exportación contable",
+    "toast": "Factura {number} generada al cerrar la valoración y enviada a la Sra. D.",
+    "toastNumber": "F-2026-0412",
+    "kpis": {
+      "collected": {
+        "label": "Cobrado este mes",
+        "value": "4.812 €"
+      },
+      "pending": {
+        "label": "Pendiente",
+        "value": "186 €"
+      },
+      "issued": {
+        "label": "Facturas emitidas",
+        "value": "138"
+      }
+    },
+    "columns": {
+      "number": "N.º",
+      "patient": "Paciente",
+      "act": "Acto",
+      "amount": "Importe",
+      "status": "Estado"
+    },
+    "rows": [
+      {
+        "number": "F-2026-0412",
+        "patient": "Sra. D.",
+        "act": "Valoración del pie diabético",
+        "amount": "45,00 €",
+        "status": "Enviada"
+      },
+      {
+        "number": "F-2026-0411",
+        "patient": "Sr. R.",
+        "act": "Ortesis plantares (par)",
+        "amount": "180,00 €",
+        "status": "Pagada"
+      },
+      {
+        "number": "F-2026-0410",
+        "patient": "Paciente A.",
+        "act": "Quiropodia",
+        "amount": "38,00 €",
+        "status": "Pagada"
+      },
+      {
+        "number": "F-2026-0409",
+        "patient": "Paciente F.",
+        "act": "Tratamiento a domicilio",
+        "amount": "45,00 €",
+        "status": "Aviso a 7 días"
+      },
+      {
+        "number": "F-2026-0408",
+        "patient": "Sr. B.",
+        "act": "Valoración postural",
+        "amount": "60,00 €",
+        "status": "Pagada"
+      }
+    ]
+  },
+  "ai": {
+    "url": "app.medicarepro.fr/patients/patient-a/compte-rendu",
+    "title": "Informe de consulta",
+    "sub": "Paciente A. · consulta del 28/09",
+    "draft": "Borrador IA por validar",
+    "dictatedTitle": "Observaciones dictadas",
+    "dictation": "Dolor en el talón derecho en los primeros pasos al levantarse desde hace tres meses. Palpación dolorosa en la inserción de la aponeurosis. Hiperqueratosis bajo M2 M3 derecho. Pie pronador en la marcha, FPI más 8. Proponer ortesis sobre molde, estiramientos, revisar en seis semanas.",
+    "reasonTitle": "Motivo",
+    "reason": "Talalgia derecha matutina de tres meses de evolución.",
+    "examTitle": "Exploración clínica",
+    "exam": "Dolor a la palpación de la inserción calcánea de la aponeurosis plantar. Hiperqueratosis a nivel de las cabezas metatarsales 2 y 3 derechas. Pie pronador en la marcha (FPI-6: +8).",
+    "planTitle": "Plan de actuación",
+    "plan": "Ortesis plantares sobre molde, estiramientos del tríceps sural, consejos de calzado. Revisión a las seis semanas.",
+    "edit": "Editar",
+    "validate": "Validar y adjuntar a la historia"
+  },
+  "accounting": {
+    "url": "app.medicarepro.fr/comptabilite",
+    "title": "Contabilidad",
+    "sub": "Ejercicio 2026 · a 26 de septiembre",
+    "ledger": "Libro mayor",
+    "fecExport": "Exportación FEC",
+    "kpis": {
+      "income": {
+        "label": "Ingresos",
+        "value": "41.280 €"
+      },
+      "expenses": {
+        "label": "Gastos",
+        "value": "12.940 €"
+      },
+      "result": {
+        "label": "Resultado",
+        "value": "28.340 €"
+      }
+    },
+    "chartTitle": "Ingresos y gastos por mes",
+    "legendIncome": "Ingresos",
+    "legendExpenses": "Gastos",
+    "chartTick": "{n} k",
+    "entriesTitle": "Últimos asientos",
+    "autoMapping": "Asignación PCG auto",
+    "entries": {
+      "services": {
+        "label": "706 · Prestaciones de servicios",
+        "value": "5.580,00 €"
+      },
+      "supplies": {
+        "label": "6061 · Suministros no almacenables",
+        "value": "312,40 €"
+      }
+    }
+  },
+  "signature": {
+    "url": "app.medicarepro.fr/patients/mme-d/documents/consentement",
+    "title": "Consentimiento informado",
+    "sub": "Sra. D. · tratamientos de podología",
+    "signed": "Firmado",
+    "documentTitle": "Documento",
+    "documentInfo": "PDF · 2 páginas",
+    "documentHeading": "Consentimiento para tratamientos de podología",
+    "checks": {
+      "careInfo": "Información recibida sobre los tratamientos propuestos",
+      "risksInfo": "Información recibida sobre riesgos y alternativas",
+      "recordKept": "Conservación de la historia en la consulta"
+    },
+    "patientSignature": "Firma del paciente",
+    "signedBy": "Sra. D. · 28/09/2026",
+    "esign": {
+      "title": "Firma electrónica",
+      "standard": "eIDAS",
+      "signer": {
+        "label": "Firmante",
+        "value": "Sra. D."
+      },
+      "method": {
+        "label": "Método",
+        "value": "a distancia, código SMS"
+      },
+      "timestamp": {
+        "label": "Sellado de tiempo",
+        "value": "28/09 · 10:42:17"
+      }
+    },
+    "archive": {
+      "title": "Archivo",
+      "hash": {
+        "label": "Huella",
+        "value": "SHA-256 · 9f3c…e21"
+      },
+      "storedIn": {
+        "label": "Guardado en",
+        "value": "historia de la Sra. D."
+      }
+    },
+    "status": {
+      "title": "Estado",
+      "enforceable": "Validez legal",
+      "value": "Firmado",
+      "desc": "con sello de tiempo y archivado"
+    }
+  },
+  "vitale": {
+    "url": "app.medicarepro.fr/facturation/carte-vitale",
+    "title": "Carte Vitale",
+    "sub": "Lector conectado · lectura del 28/09 a las 09:02",
+    "success": "Lectura correcta",
+    "cardRead": "Tarjeta leída",
+    "cardChip": "Carte Vitale",
+    "cardBrand": "carte Vitale",
+    "cardName": "Sra. D.",
+    "cardNumber": "2 58 •• •• ••• ••• 42",
+    "apcv": {
+      "title": "App carte Vitale",
+      "chip": "ApCV",
+      "smartphone": {
+        "label": "Lectura por smartphone",
+        "value": "aceptada"
+      }
+    },
+    "identity": {
+      "title": "Identidad del paciente",
+      "name": {
+        "label": "Nombre",
+        "value": "Sra. D."
+      },
+      "birth": {
+        "label": "Nacimiento",
+        "value": "••/••/1958"
+      },
+      "scheme": {
+        "label": "Régimen",
+        "value": "General"
+      },
+      "fund": {
+        "label": "Caja",
+        "value": "CPAM 13"
+      }
+    },
+    "rights": {
+      "title": "Derechos",
+      "healthInsurance": {
+        "label": "Seguro de enfermedad",
+        "value": "activos"
+      },
+      "supplementary": {
+        "label": "Complementario",
+        "value": "informado"
+      }
+    },
+    "record": {
+      "title": "Expediente",
+      "secured": "Protegido",
+      "verified": "Identidad verificada",
+      "ready": "Lista para la teletransmisión de los actos."
+    }
+  },
+  "portal": {
+    "url": "app.medicarepro.fr/espace-patient",
+    "side": {
+      "items": {
+        "home": "Inicio",
+        "appointments": "Cita",
+        "documents": "Documentos",
+        "insoles": "Mis plantillas",
+        "messages": "Mensajes"
+      },
+      "footer": "Espacio de la Sra. D.",
+      "initials": "MD"
+    },
+    "title": "Hola, Sra. D.",
+    "sub": "Su espacio de paciente · consulta de podología",
+    "book": "Pedir cita",
+    "next": {
+      "title": "Próxima cita",
+      "date": "Mié. 30 sept. · 09:00",
+      "detail": "Valoración de seguimiento · duración 45 min",
+      "move": "Cambiar",
+      "addToCalendar": "Añadir al calendario"
+    },
+    "insoles": {
+      "title": "Mis plantillas",
+      "pair": "Par n.º 2",
+      "checkPlanned": "Revisión prevista el 14/10 en la consulta."
+    },
+    "documents": {
+      "title": "Mis documentos",
+      "report": {
+        "label": "Informe del 28/09",
+        "value": "PDF"
+      },
+      "invoice": "Factura F-2026-0412",
+      "paid": "Pagada",
+      "consent": {
+        "label": "Consentimiento firmado",
+        "value": "PDF"
+      }
+    },
+    "messages": {
+      "title": "Mensajes",
+      "newCount": "1 nuevo",
+      "from": "Consulta",
+      "body": "Recuerde traer su calzado habitual para la revisión de las plantillas."
+    }
+  },
+  "stats": {
+    "url": "app.medicarepro.fr/statistiques",
+    "title": "Estadísticas",
+    "sub": "Septiembre 2026 · 2 consultas",
+    "allPractices": "Todas las consultas",
+    "kpis": {
+      "consultations": {
+        "label": "Consultas",
+        "value": "312"
+      },
+      "orthosisPairs": {
+        "label": "Pares de ortesis",
+        "value": "24"
+      },
+      "revenue": {
+        "label": "Facturación",
+        "value": "14.280 €"
+      },
+      "newPatients": {
+        "label": "Nuevos pacientes",
+        "value": "38"
+      }
+    },
+    "chartTitle": "Consultas por mes",
+    "traceTitle": "Trazabilidad de las ortesis",
+    "vigilance": "Vigilancia sanitaria",
+    "lots": [
+      {
+        "label": "L-2609-114 · Sr. R.",
+        "status": "Entregada"
+      },
+      {
+        "label": "L-2609-108 · Paciente C.",
+        "status": "Fabricación"
+      },
+      {
+        "label": "L-2608-097 · Sra. T.",
+        "status": "Revisada"
+      },
+      {
+        "label": "L-2608-091 · Sr. B.",
+        "status": "Revisada"
+      }
+    ]
+  },
+  "chute": {
+    "url": "app.medicarepro.fr/patients/m-l/bilans/chutes",
+    "title": "Valoración del riesgo de caídas",
+    "sub": "Sr. L. · 81 años · seguimiento a domicilio",
+    "highRisk": "Riesgo elevado",
+    "tests": {
+      "title": "Pruebas funcionales",
+      "tug": {
+        "label": "Timed Up and Go",
+        "value": "16,2 s"
+      },
+      "oneLeg": {
+        "label": "Apoyo monopodal",
+        "value": "3 s"
+      },
+      "chairStand": {
+        "label": "Chair stand test (5 repeticiones)",
+        "value": "17,8 s"
+      },
+      "gaitSpeed": {
+        "label": "Velocidad de la marcha",
+        "value": "0,7 m/s"
+      }
+    },
+    "risks": {
+      "title": "Factores de riesgo",
+      "count": "5 de 8",
+      "items": [
+        "Caída en el último año",
+        "Miedo a caerse",
+        "Trastornos de la marcha",
+        "Más de cuatro medicamentos",
+        "Calzado inadecuado",
+        "Trastornos visuales",
+        "Hipotensión ortostática",
+        "Vive solo"
+      ]
+    },
+    "classification": {
+      "title": "Clasificación del riesgo",
+      "auto": "Auto",
+      "value": "Elevado",
+      "desc": "seguimiento estrecho",
+      "scale": [
+        "Bajo",
+        "Moderado",
+        "Elevado",
+        "Muy elevado"
+      ]
+    },
+    "recommendations": {
+      "title": "Recomendaciones",
+      "footwear": {
+        "label": "Calzado y ortesis",
+        "value": "por adaptar"
+      },
+      "balance": {
+        "label": "Ejercicios de equilibrio",
+        "value": "entregados"
+      },
+      "review": {
+        "label": "Reevaluación",
+        "value": "en 3 meses"
+      }
+    }
+  },
+  "posturo": {
+    "url": "app.medicarepro.fr/patients/m-b/bilans/posturologie",
+    "title": "Valoración postural",
+    "sub": "Sr. B. · 34 años · lumbalgias recurrentes",
+    "saved": "Guardado",
+    "frontView": "Vista frontal",
+    "plumbLine": "Plomada",
+    "sensors": [
+      {
+        "label": "Pie",
+        "status": "A corregir"
+      },
+      {
+        "label": "Ojo",
+        "status": "A explorar"
+      },
+      {
+        "label": "Mandíbula (ATM)",
+        "status": "Normal"
+      },
+      {
+        "label": "Piel, cicatrices",
+        "status": "Normal"
+      }
+    ],
+    "tests": {
+      "title": "Pruebas posturales",
+      "romberg": {
+        "label": "Romberg",
+        "value": "oscilaciones con ojos cerrados"
+      },
+      "fukuda": {
+        "label": "Fukuda",
+        "value": "rotación de 40° a la derecha"
+      },
+      "convergence": {
+        "label": "Convergencia ocular",
+        "value": "insuficiencia izquierda"
+      },
+      "oneLeg": {
+        "label": "Apoyo monopodal",
+        "value": "12 s · 7 s"
+      }
+    }
+  },
+  "pwa": {
+    "url": "app.medicarepro.fr/tournee",
+    "title": "Ruta a domicilio",
+    "sub": "Jueves 1 de octubre · 4 pacientes",
+    "synced": "Sincronizado hace 2 s",
+    "visitsTitle": "Visitas del día",
+    "visits": [
+      {
+        "who": "Sra. G.",
+        "act": "Quiropodia",
+        "status": "Hecho"
+      },
+      {
+        "who": "Sr. P.",
+        "act": "Tratamiento y valoración del pie",
+        "status": "Hecho"
+      },
+      {
+        "who": "Sra. V.",
+        "act": "Quiropodia",
+        "status": "En curso"
+      },
+      {
+        "who": "Sr. H.",
+        "act": "Revisión de plantillas",
+        "status": "Próxima"
+      }
+    ],
+    "scans": {
+      "title": "Documentos escaneados",
+      "camera": "Cámara",
+      "prescription1": {
+        "label": "Receta · Sra. G.",
+        "value": "09:12"
+      },
+      "prescription2": {
+        "label": "Receta · Sr. P.",
+        "value": "09:51"
+      }
+    },
+    "webApp": {
+      "title": "Aplicación web (PWA)",
+      "installedOn": {
+        "label": "Instalada en",
+        "value": "tableta"
+      },
+      "backup": {
+        "label": "Copia de seguridad",
+        "value": "en tiempo real"
+      }
+    }
+  },
+  "consultation": {
+    "url": "app.medicarepro.fr/patients/mme-d/consultation",
+    "nav": {
+      "dashboard": "Panel",
+      "patients": "Pacientes",
+      "agenda": "Agenda",
+      "stats": "Estadísticas",
+      "accounting": "Contabilidad",
+      "traceability": "Trazabilidad",
+      "practice": "Consulta"
+    },
+    "pageTitle": "Pacientes",
+    "userInitials": "DC",
+    "title": "Nueva consulta",
+    "patientInitials": "MD",
+    "patientName": "Sra. D.",
+    "born": "nacida el 12/03/1959",
+    "consent": "Consentimiento firmado el 14/08/2026",
+    "editPatient": "Editar paciente",
+    "types": [
+      "Tratamientos",
+      "Posturo",
+      "Valoración + OP",
+      "Tratamiento diabético",
+      "Podopediatría",
+      "Valoración personalizada"
+    ],
+    "bilansTitle": "Valoraciones",
+    "bilans": {
+      "common": "Común",
+      "static": "Estática",
+      "dynamic": "Dinámica",
+      "trophic": "Trófica",
+      "vascular": "Vascular",
+      "morphological": "Morfológica",
+      "articular": "Articular",
+      "neurological": "Neurológica",
+      "footwear": "Calzado"
+    },
+    "specificTitle": "Valoraciones específicas",
+    "specific": {
+      "posturology": "Posturología",
+      "sport": "Deporte",
+      "pediatrics": "Pediatría"
+    },
+    "clinicalTests": "Pruebas clínicas",
+    "reasonTitle": "Motivo de la consulta",
+    "trace": {
+      "title": "Trazabilidad · lote esterilizado",
+      "help": "Escanee el QR del lote y la consulta se registrará automáticamente.",
+      "scan": "Escanear un código QR",
+      "or": "o introduzca la etiqueta del kit:",
+      "autoclave": "Autoclave",
+      "choose": "Elegir…",
+      "cycle": "N.º de ciclo",
+      "cyclePlaceholder": "p. ej. 128",
+      "kitType": "Tipo de kit",
+      "kitNumber": "N.º de kit",
+      "link": "Vincular el kit"
+    },
+    "dateLabel": "Fecha de la consulta *",
+    "date": "26/09/2026",
+    "firstVisit": "Primera consulta",
+    "reasonLabel": "Motivo de consulta *",
+    "quickLabel": "Motivos rápidos:",
+    "quick": [
+      "Valoración/ortesis plantares",
+      "Quiropodia",
+      "Otros y ortesis"
+    ],
+    "pain": "Evaluación del dolor",
+    "addPain": "Añadir un dolor"
+  }
+}

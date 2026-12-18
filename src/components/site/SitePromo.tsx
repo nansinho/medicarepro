@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { resolveHref } from "@/lib/appLinks";
 import { ArrowRight } from "@/components/icons";
+import { getUi } from "@/i18n/server";
 import { fr } from "./Kit";
 import c from "./chrome.module.css";
 
@@ -29,13 +30,14 @@ function promoText(text: string): ReactNode {
 export default function SitePromo({ promo }: { promo: Promo }) {
   if (!promo.enabled || !promo.text.trim()) return null;
   const href = promo.href.trim();
+  const ui = getUi();
   return (
-    <div className={c.promo} role="region" aria-label="Offre du moment">
+    <div className={c.promo} role="region" aria-label={ui.promo.regionAria}>
       <div className={c.w}>
         <span>{promoText(promo.text)}</span>
         {href !== "" && (
           <Link href={resolveHref(href)} className={c.promoBtn}>
-            {promo.linkLabel.trim() || "En savoir plus"}
+            {promo.linkLabel.trim() || ui.promo.more}
             <ArrowRight aria-hidden="true" />
           </Link>
         )}

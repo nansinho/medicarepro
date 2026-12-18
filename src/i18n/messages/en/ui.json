@@ -1,0 +1,142 @@
+{
+  "common": {
+    "home": "Home",
+    "breadcrumbAria": "Breadcrumb",
+    "learnMore": "Learn more",
+    "requestDemo": "Book a demo",
+    "contactUs": "Contact us",
+    "seeFurther": "Go further",
+    "seePricing": "See pricing",
+    "allAdvantages": "All benefits",
+    "askQuestion": "Ask a question",
+    "howItWorks": "How it works",
+    "total": "Total"
+  },
+  "header": {
+    "homeAria": "{name}, home",
+    "navAria": "Main navigation",
+    "seeAll": "See all",
+    "demoKicker": "Demo",
+    "demoTitle": "See MediCare Pro in action",
+    "demoText": "An adviser presents the software and answers your questions.",
+    "orCall": "or call {phone}",
+    "searchAria": "Search the site",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mobileNavAria": "Mobile menu",
+    "languageLabel": "Language",
+    "languageAria": "Choose the site language, current language: {name}"
+  },
+  "promo": {
+    "regionAria": "Current offer",
+    "more": "Learn more"
+  },
+  "crumbs": {
+    "/fonctionnalites": "Features",
+    "/bilans": "Podiatric assessments",
+    "/avantages": "Benefits",
+    "/tarifs": "Pricing",
+    "/securite": "Security and HDS",
+    "/a-propos": "Who are we?",
+    "/contact": "Contact",
+    "/mentions-legales": "Legal notice",
+    "/confidentialite": "Privacy policy",
+    "/cgu": "Terms of use",
+    "/cgv": "Terms and conditions of sale",
+    "/dpa": "Data processing agreement",
+    "/cookies": "Cookie policy"
+  },
+  "legal": {
+    "notice": "This translation is provided for information purposes only. Only the French version of the document is legally binding.",
+    "noticeLink": "Read the French version"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "helpTitle": "Can't find your answer?",
+    "helpText": "Our team will answer you, by phone or by email."
+  },
+  "blog": {
+    "allPosts": "All articles"
+  },
+  "reviews": {
+    "soonTitle": "First reviews coming soon",
+    "soonText": "MediCare Pro is welcoming its first practices. Reviews from the podiatrists using it will be published here very soon."
+  },
+  "form": {
+    "name": "Full name",
+    "email": "Professional email",
+    "emailPlaceholder": "you@yourpractice.com",
+    "phone": "Phone",
+    "phonePlaceholder": "06 00 00 00 00",
+    "practitioners": "Number of practitioners",
+    "practitioners1": "1 practitioner",
+    "practitioners2": "2 to 3 practitioners",
+    "practitioners4": "4 or more practitioners",
+    "message": "Your message",
+    "messagePlaceholder": "Tell us about your practice…",
+    "honeypot": "Do not fill in",
+    "sending": "Sending…",
+    "error": "Sending failed. Please try again or write to us directly."
+  },
+  "footer": {
+    "homeAria": "MediCare Pro, home",
+    "socialAria": "MediCare Pro on {network}",
+    "contactHeading": "Contact",
+    "citiesHeading": "The software in your town",
+    "cityLink": "Podiatry software {city}",
+    "legalAria": "Legal information",
+    "languagesAria": "Site languages"
+  },
+  "social": {
+    "railAria": "MediCare Pro on social media",
+    "newTab": "{network} (new tab)"
+  },
+  "search": {
+    "dialogAria": "Search the site",
+    "placeholder": "Search for a page, an article, a question…",
+    "inputAria": "Search",
+    "recent": "Recent searches",
+    "quick": "Quick access",
+    "unavailable": "Search is temporarily unavailable.",
+    "loading": "Loading…",
+    "noResults": "No results for “{query}”",
+    "navigate": "navigate",
+    "enterKey": "Enter",
+    "open": "open",
+    "escKey": "Esc",
+    "close": "close",
+    "typePage": "Page",
+    "typeArticle": "Article",
+    "quickLinks": {
+      "/fonctionnalites": "Features",
+      "/bilans": "Assessments",
+      "/tarifs": "Pricing",
+      "/securite": "Security",
+      "/contact": "Contact"
+    },
+    "shortcut": "to open search",
+    "clear": "Clear"
+  },
+  "notFound": {
+    "title": "This page cannot be found",
+    "sub": "It may have moved to a new address.",
+    "text": "Go back to the home page or choose a section below.",
+    "home": "Back to home",
+    "contact": "Contact us",
+    "links": {
+      "/fonctionnalites": "Features",
+      "/bilans": "Podiatric assessments",
+      "/tarifs": "Pricing",
+      "/blog": "Blog"
+    }
+  },
+  "home": {
+    "compliance": {
+      "hds": "HDS",
+      "rgpd": "GDPR",
+      "eidas": "eIDAS",
+      "vitale": "Carte Vitale · ApCV",
+      "fec": "FEC export"
+    }
+  }
+}

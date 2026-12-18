@@ -10,6 +10,9 @@ import { FALLBACK_PAGES } from "./fallback";
 import { TAGS, CACHE_SAFETY_REVALIDATE } from "./tags";
 import { publicClient } from "@/lib/supabase/public";
 import { serverClient } from "@/lib/supabase/server";
+import { DEFAULT_LOCALE, type ForeignLocale, type Locale } from "@/i18n/config";
+import { getRequestLocale } from "@/i18n/server";
+import { localeContent, localizeHrefs } from "@/i18n/content";
 
 /* ============================================================
    Lecture des sections d'une page gérée.
@@ -68,8 +71,26 @@ async function fetchPublishedRows(slug: string): Promise<SectionRow[] | null> {
   return (data.page_sections as SectionRow[]) ?? null;
 }
 
-/** Sections publiées d'une page gérée (cachées, fallback garanti). */
-export async function getPageSections(slug: string): Promise<PageSections> {
+/** Sections traduites d'une page : même garantie de forme que le
+ *  français (une section traduite invalide laisse la française). */
+function localeSections(slug: string, locale: ForeignLocale): PageSections {
+  const page = localeContent(locale).pages[slug];
+  if (!page) throw new Error(`Page « ${slug} » non traduite en « ${locale} »`);
+  const rows: SectionRow[] = page.sections.map((s) => ({
+    section_key: s.key,
+    type: s.type,
+    content: localizeHrefs(s.content, locale),
+  }));
+  return mergeRows(fallbackSections(slug), rows);
+}
+
+/** Sections publiées d'une page gérée (cachées, fallback garanti).
+ *  Hors français : le contenu traduit, sans lecture de la base. */
+export async function getPageSections(
+  slug: string,
+  locale: Locale = getRequestLocale(),
+): Promise<PageSections> {
+  if (locale !== DEFAULT_LOCALE) return localeSections(slug, locale);
   const base = fallbackSections(slug);
 
   /* Preview admin : brouillon prioritaire, jamais caché. */

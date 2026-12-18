@@ -3,6 +3,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { ChevronRight } from "@/components/icons";
 import { emphasize, lines } from "@/components/cms/inline";
 import { resolveHref } from "@/lib/appLinks";
+import { getUi } from "@/i18n/server";
 import { Icon } from "./icon";
 import { ACCENTS, CYCLE } from "./palette";
 import { StarMark } from "./Symbols";
@@ -382,7 +383,7 @@ export function Crumb({
   items: { label: string; href?: string }[];
 }) {
   return (
-    <nav className={k.crumb} aria-label="Fil d'Ariane">
+    <nav className={k.crumb} aria-label={getUi().common.breadcrumbAria}>
       {items.map((it, i) => (
         <span key={it.label} style={{ display: "contents" }}>
           {i > 0 && <ChevronRight aria-hidden="true" />}

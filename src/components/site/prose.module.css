@@ -47,12 +47,12 @@
 }
 .prose ul li {
   position: relative;
-  padding-left: 28px;
+  padding-inline-start: 28px;
 }
 .prose ul li::before {
   content: "";
   position: absolute;
-  left: 4px;
+  inset-inline-start: 4px;
   top: 0.7em;
   width: 9px;
   height: 9px;
@@ -63,7 +63,7 @@
   display: grid;
   gap: 10px;
   margin: 6px 0 22px;
-  padding-left: 26px;
+  padding-inline-start: 26px;
 }
 .prose ol li::marker {
   font-weight: 700;
@@ -72,7 +72,7 @@
 .prose blockquote {
   margin: 22px 0;
   padding: 16px 22px;
-  border-left: 4px solid var(--brand-violet);
+  border-inline-start: 4px solid var(--brand-violet);
   border-radius: 0 14px 14px 0;
   background: var(--tint-violet);
 }
@@ -196,4 +196,22 @@
   height: 16px;
   flex: none;
   color: var(--brand-blue);
+}
+
+/* Page légale traduite : rappel que seule la version française fait foi. */
+.prose > .notice {
+  margin: 0 0 32px;
+  padding: 14px 18px;
+  border-inline-start: 4px solid var(--brand-amber);
+  border-radius: 10px;
+  background: var(--tint-amber);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--site-ink);
+}
+.notice a {
+  font-weight: 600;
+  color: var(--brand-blue-d);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

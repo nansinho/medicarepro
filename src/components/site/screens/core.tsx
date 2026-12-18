@@ -1,4 +1,6 @@
 import type { CSSProperties, ReactNode } from "react";
+import { getScreens } from "@/i18n/server";
+import type { Screens } from "@/i18n/screens";
 
 /* ============================================================
    Pièces communes des écrans du logiciel : icônes au trait de
@@ -227,33 +229,37 @@ export function AppBrand() {
   );
 }
 
-const SIDE: [string, string][] = [
-  ["grid", "Tableau de bord"],
-  ["cal", "Agenda"],
-  ["users", "Patients"],
-  ["foot", "Bilans"],
-  ["insole", "Orthèses"],
-  ["receipt", "Facturation"],
-  ["chart", "Comptabilité"],
-  ["msg", "Messagerie"],
+/* Icône et clé de libellé (screens.json, side.items) de chaque entrée. */
+const SIDE: [string, keyof Screens["side"]["items"]][] = [
+  ["grid", "dashboard"],
+  ["cal", "agenda"],
+  ["users", "patients"],
+  ["foot", "bilans"],
+  ["insole", "orthoses"],
+  ["receipt", "billing"],
+  ["chart", "accounting"],
+  ["msg", "messages"],
 ];
 
-/** Menu latéral de l'app praticien, entrée active mise en avant. */
+/** Menu latéral de l'app praticien, entrée active mise en avant
+ *  (`on` : libellé traduit de l'entrée active). */
 export function AppSide({
   on,
-  items = SIDE,
-  footer = "Cabinet · 2 praticiens",
-  initials = "CP",
+  items,
+  footer,
+  initials,
 }: {
   on: string;
   items?: [string, string][];
   footer?: string;
   initials?: string;
 }) {
+  const t = getScreens().side;
+  const entries = items ?? SIDE.map(([icon, key]): [string, string] => [icon, t.items[key]]);
   return (
     <aside className="app-side">
       <AppBrand />
-      {items.map(([icon, label]) => (
+      {entries.map(([icon, label]) => (
         <a key={label} className={label === on ? "on" : undefined}>
           <AppIcon name={icon} />
           {label}
@@ -261,8 +267,8 @@ export function AppSide({
       ))}
       <span className="sp" />
       <div className="app-user">
-        <i>{initials}</i>
-        {footer}
+        <i>{initials ?? t.initials}</i>
+        {footer ?? t.footer}
       </div>
     </aside>
   );

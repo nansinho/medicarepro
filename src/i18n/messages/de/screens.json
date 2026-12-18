@@ -1,0 +1,786 @@
+{
+  "common": {
+    "monthInitials": [
+      "J",
+      "F",
+      "M",
+      "A",
+      "M",
+      "J",
+      "J",
+      "A",
+      "S"
+    ],
+    "steps": {
+      "impression": "Abdruck",
+      "manufacturing": "Fertigung",
+      "delivery": "Abgabe",
+      "check": "Kontrolle"
+    }
+  },
+  "side": {
+    "items": {
+      "dashboard": "Dashboard",
+      "agenda": "Kalender",
+      "patients": "Patienten",
+      "bilans": "Befunde",
+      "orthoses": "Einlagen",
+      "billing": "Abrechnung",
+      "accounting": "Buchhaltung",
+      "messages": "Nachrichten"
+    },
+    "footer": "Praxis · 2 Behandler",
+    "initials": "CP"
+  },
+  "phone": {
+    "greeting": "Hallo Fr. D.",
+    "appointmentLabel": "Termin",
+    "appointmentDate": "Mi. 30. Sept. · 09:00",
+    "appointmentType": "Verlaufsbefund",
+    "insolesLabel": "Meine Einlagen",
+    "insolesDelivered": "Abgegeben am 14.09.",
+    "insolesCheck": "Kontrolle am 14.10.",
+    "cta": "Termin buchen"
+  },
+  "agenda": {
+    "url": "app.medicarepro.fr/agenda",
+    "title": "Kalender",
+    "sub": "Woche vom 28. September · 2 Behandler",
+    "weekView": "Woche",
+    "newAppointment": "Termin",
+    "days": [
+      {
+        "name": "Mo",
+        "num": "28"
+      },
+      {
+        "name": "Di",
+        "num": "29"
+      },
+      {
+        "name": "Mi",
+        "num": "30"
+      },
+      {
+        "name": "Do",
+        "num": "1"
+      },
+      {
+        "name": "Fr",
+        "num": "2"
+      }
+    ],
+    "week": [
+      [
+        {
+          "title": "Fußbehandlung",
+          "who": "Patient A."
+        },
+        {
+          "title": "Haltungsbefund",
+          "who": "Hr. B."
+        },
+        {
+          "title": "Behandlung"
+        },
+        {
+          "title": "Einlagen-Anprobe",
+          "who": "Hr. R."
+        }
+      ],
+      [
+        {
+          "title": "Hausbesuchstour",
+          "who": "4 Patienten · Tablet"
+        }
+      ],
+      [
+        {
+          "title": "Diabetes-Befund",
+          "who": "Fr. D."
+        },
+        {
+          "title": "Behandlung"
+        },
+        {
+          "title": "Behandlung"
+        },
+        {
+          "title": "Einlagen-Abdruck",
+          "who": "Patient C."
+        }
+      ],
+      [
+        {
+          "title": "Behandlung"
+        },
+        {
+          "title": "Sportbefund",
+          "who": "Hr. L."
+        },
+        {
+          "title": "Kinderbefund",
+          "who": "Kind E."
+        },
+        {
+          "title": "Behandlung"
+        }
+      ],
+      [
+        {
+          "title": "Fußbehandlung",
+          "who": "Patient F."
+        },
+        {
+          "title": "Einlagen-Abgabe",
+          "who": "Hr. R."
+        },
+        {
+          "title": "Hausbesuche",
+          "who": "2 Patienten"
+        }
+      ]
+    ],
+    "legend": {
+      "care": "Behandlungen",
+      "bilans": "Befunde",
+      "orthoses": "Einlagen",
+      "home": "Hausbesuch",
+      "reminders": "Erinnerungen T-2 gesendet"
+    }
+  },
+  "bilan": {
+    "url": "app.medicarepro.fr/patients/mme-d/bilans/diabetique",
+    "title": "Befund diabetischer Fuß",
+    "sub": "Fr. D. · 67 J. · Typ-2-Diabetes · Verlaufsbefund",
+    "saved": "Gespeichert",
+    "compare": "Vergleichen",
+    "monofilament": "Monofilament 10 g",
+    "sitesPerFoot": "3 Stellen pro Fuß",
+    "leftScore": "LINKS 3/3",
+    "rightScore": "RECHTS 2/3",
+    "perceived": "Gespürt",
+    "notPerceived": "Nicht gespürt",
+    "vascular": {
+      "title": "Vaskulär",
+      "ipsLeft": {
+        "label": "ABI links",
+        "value": "1,02"
+      },
+      "ipsRight": {
+        "label": "ABI rechts",
+        "value": "0,97"
+      },
+      "pedalPulses": {
+        "label": "Fußpulse",
+        "value": "tastbar"
+      }
+    },
+    "footExam": {
+      "title": "Fußuntersuchung",
+      "deformity": {
+        "label": "Deformität",
+        "value": "nein"
+      },
+      "ulcerHistory": {
+        "label": "Frühere Ulzeration",
+        "value": "nein"
+      }
+    },
+    "grade": {
+      "title": "Risikogradierung",
+      "auto": "Auto",
+      "value": "Grad 1",
+      "desc": "Isolierte sensible Neuropathie"
+    }
+  },
+  "ortho": {
+    "url": "app.medicarepro.fr/patients/m-r/ortheses/2",
+    "title": "Orthopädische Einlagen",
+    "sub": "Hr. R. · Paar Nr. 2 · verordnet am 14.09.",
+    "delivery": "Abgabe am 02.10.",
+    "elements": "Aufgebrachte Elemente",
+    "leftFoot": "Linker Fuß",
+    "brc": "BRC",
+    "brcSize": "3 mm",
+    "wedge": "Sup.-Keil",
+    "wedgeSize": "4 mm",
+    "heelPad": "Fersenpolster",
+    "heelPadMaterial": "EVA 25 Sh",
+    "traceability": {
+      "title": "Rückverfolgung",
+      "base": {
+        "label": "Basis",
+        "value": "EVA 45 Shore"
+      },
+      "cover": {
+        "label": "Bezug",
+        "value": "Mikrofaser"
+      },
+      "lot": {
+        "label": "Charge",
+        "value": "L-2609-114"
+      }
+    },
+    "followUpTitle": "Nachsorge der Versorgung",
+    "portal": {
+      "title": "Patientenportal",
+      "visible": {
+        "label": "Sichtbar für Hr. R.",
+        "value": "ja"
+      }
+    }
+  },
+  "invoice": {
+    "url": "app.medicarepro.fr/facturation",
+    "title": "Abrechnung",
+    "sub": "September 2026",
+    "export": "Buchhaltungsexport",
+    "toast": "Rechnung {number} beim Abschluss des Befunds erstellt und an Fr. D. gesendet.",
+    "toastNumber": "F-2026-0412",
+    "kpis": {
+      "collected": {
+        "label": "Eingang diesen Monat",
+        "value": "4.812 €"
+      },
+      "pending": {
+        "label": "Ausstehend",
+        "value": "186 €"
+      },
+      "issued": {
+        "label": "Ausgestellte Rechnungen",
+        "value": "138"
+      }
+    },
+    "columns": {
+      "number": "Nr.",
+      "patient": "Patient",
+      "act": "Leistung",
+      "amount": "Betrag",
+      "status": "Status"
+    },
+    "rows": [
+      {
+        "number": "F-2026-0412",
+        "patient": "Fr. D.",
+        "act": "Befund diabetischer Fuß",
+        "amount": "45,00 €",
+        "status": "Gesendet"
+      },
+      {
+        "number": "F-2026-0411",
+        "patient": "Hr. R.",
+        "act": "Orthop. Einlagen (Paar)",
+        "amount": "180,00 €",
+        "status": "Bezahlt"
+      },
+      {
+        "number": "F-2026-0410",
+        "patient": "Patient A.",
+        "act": "Fußbehandlung",
+        "amount": "38,00 €",
+        "status": "Bezahlt"
+      },
+      {
+        "number": "F-2026-0409",
+        "patient": "Patient F.",
+        "act": "Hausbehandlung",
+        "amount": "45,00 €",
+        "status": "Mahnung T+7"
+      },
+      {
+        "number": "F-2026-0408",
+        "patient": "Hr. B.",
+        "act": "Haltungsbefund",
+        "amount": "60,00 €",
+        "status": "Bezahlt"
+      }
+    ]
+  },
+  "ai": {
+    "url": "app.medicarepro.fr/patients/patient-a/compte-rendu",
+    "title": "Konsultationsbericht",
+    "sub": "Patient A. · Konsultation vom 28.09.",
+    "draft": "KI-Entwurf zur Freigabe",
+    "dictatedTitle": "Diktierte Beobachtungen",
+    "dictation": "Schmerz an der rechten Ferse beim ersten Aufstehen seit drei Monaten. Palpation am Ansatz der Plantarfaszie schmerzhaft. Hyperkeratose unter M2 M3 rechts. Pronierter Fuß beim Gehen, FPI plus 8. Einlagen nach Abdruck und Dehnübungen vorschlagen, Kontrolle in sechs Wochen.",
+    "reasonTitle": "Anlass",
+    "reason": "Morgendlicher Fersenschmerz rechts seit drei Monaten.",
+    "examTitle": "Klinische Untersuchung",
+    "exam": "Druckschmerz am kalkanearen Ansatz der Plantarfaszie. Hyperkeratose unter den Metatarsalköpfchen 2 und 3 rechts. Pronierter Fuß beim Gehen (FPI-6: +8).",
+    "planTitle": "Vorgehen",
+    "plan": "Orthopädische Einlagen nach Abdruck, Dehnung des Triceps surae, Schuhberatung. Kontrolle nach sechs Wochen.",
+    "edit": "Bearbeiten",
+    "validate": "Freigeben und zur Akte"
+  },
+  "accounting": {
+    "url": "app.medicarepro.fr/comptabilite",
+    "title": "Buchhaltung",
+    "sub": "Geschäftsjahr 2026 · Stand 26. September",
+    "ledger": "Hauptbuch",
+    "fecExport": "FEC-Export",
+    "kpis": {
+      "income": {
+        "label": "Einnahmen",
+        "value": "41.280 €"
+      },
+      "expenses": {
+        "label": "Ausgaben",
+        "value": "12.940 €"
+      },
+      "result": {
+        "label": "Ergebnis",
+        "value": "28.340 €"
+      }
+    },
+    "chartTitle": "Einnahmen und Ausgaben pro Monat",
+    "legendIncome": "Einnahmen",
+    "legendExpenses": "Ausgaben",
+    "chartTick": "{n}k",
+    "entriesTitle": "Letzte Buchungen",
+    "autoMapping": "PCG-Zuordnung auto",
+    "entries": {
+      "services": {
+        "label": "706 · Dienstleistungen",
+        "value": "5.580,00 €"
+      },
+      "supplies": {
+        "label": "6061 · Verbrauchsmaterial",
+        "value": "312,40 €"
+      }
+    }
+  },
+  "signature": {
+    "url": "app.medicarepro.fr/patients/mme-d/documents/consentement",
+    "title": "Einwilligungserklärung",
+    "sub": "Fr. D. · podologische Behandlung",
+    "signed": "Signiert",
+    "documentTitle": "Dokument",
+    "documentInfo": "PDF · 2 Seiten",
+    "documentHeading": "Einwilligung in die podologische Behandlung",
+    "checks": {
+      "careInfo": "Aufklärung über die vorgeschlagene Behandlung erhalten",
+      "risksInfo": "Aufklärung über Risiken und Alternativen erhalten",
+      "recordKept": "Aufbewahrung der Akte in der Praxis"
+    },
+    "patientSignature": "Unterschrift des Patienten",
+    "signedBy": "Fr. D. · 28.09.2026",
+    "esign": {
+      "title": "Elektronische Signatur",
+      "standard": "eIDAS",
+      "signer": {
+        "label": "Unterzeichner",
+        "value": "Fr. D."
+      },
+      "method": {
+        "label": "Methode",
+        "value": "aus der Ferne, SMS-Code"
+      },
+      "timestamp": {
+        "label": "Zeitstempel",
+        "value": "28.09. · 10:42:17"
+      }
+    },
+    "archive": {
+      "title": "Archivierung",
+      "hash": {
+        "label": "Abdruck",
+        "value": "SHA-256 · 9f3c…e21"
+      },
+      "storedIn": {
+        "label": "Abgelegt in",
+        "value": "Akte von Fr. D."
+      }
+    },
+    "status": {
+      "title": "Status",
+      "enforceable": "Rechtsverbindlich",
+      "value": "Signiert",
+      "desc": "zeitgestempelt und archiviert"
+    }
+  },
+  "vitale": {
+    "url": "app.medicarepro.fr/facturation/carte-vitale",
+    "title": "Carte Vitale",
+    "sub": "Lesegerät verbunden · gelesen am 28.09. um 09:02",
+    "success": "Erfolgreich gelesen",
+    "cardRead": "Karte gelesen",
+    "cardChip": "Carte Vitale",
+    "cardBrand": "carte Vitale",
+    "cardName": "Fr. D.",
+    "cardNumber": "2 58 •• •• ••• ••• 42",
+    "apcv": {
+      "title": "Carte-Vitale-App",
+      "chip": "ApCV",
+      "smartphone": {
+        "label": "Lesen per Smartphone",
+        "value": "akzeptiert"
+      }
+    },
+    "identity": {
+      "title": "Patientenidentität",
+      "name": {
+        "label": "Name",
+        "value": "Fr. D."
+      },
+      "birth": {
+        "label": "Geburtsdatum",
+        "value": "••.••.1958"
+      },
+      "scheme": {
+        "label": "System",
+        "value": "Allgemein"
+      },
+      "fund": {
+        "label": "Kasse",
+        "value": "CPAM 13"
+      }
+    },
+    "rights": {
+      "title": "Ansprüche",
+      "healthInsurance": {
+        "label": "Krankenversicherung",
+        "value": "aktiv"
+      },
+      "supplementary": {
+        "label": "Zusatzversicherung",
+        "value": "hinterlegt"
+      }
+    },
+    "record": {
+      "title": "Akte",
+      "secured": "Gesichert",
+      "verified": "Identität geprüft",
+      "ready": "Bereit für die elektronische Übermittlung der Leistungen."
+    }
+  },
+  "portal": {
+    "url": "app.medicarepro.fr/espace-patient",
+    "side": {
+      "items": {
+        "home": "Start",
+        "appointments": "Termin",
+        "documents": "Dokumente",
+        "insoles": "Meine Einlagen",
+        "messages": "Nachrichten"
+      },
+      "footer": "Bereich von Fr. D.",
+      "initials": "FD"
+    },
+    "title": "Hallo Fr. D.",
+    "sub": "Ihr Patientenbereich · Podologiepraxis",
+    "book": "Termin buchen",
+    "next": {
+      "title": "Nächster Termin",
+      "date": "Mi. 30. Sept. · 09:00",
+      "detail": "Verlaufsbefund · Dauer 45 Min.",
+      "move": "Verschieben",
+      "addToCalendar": "Zum Kalender hinzufügen"
+    },
+    "insoles": {
+      "title": "Meine Einlagen",
+      "pair": "Paar Nr. 2",
+      "checkPlanned": "Kontrolle am 14.10. in der Praxis geplant."
+    },
+    "documents": {
+      "title": "Meine Dokumente",
+      "report": {
+        "label": "Bericht vom 28.09.",
+        "value": "PDF"
+      },
+      "invoice": "Rechnung F-2026-0412",
+      "paid": "Bezahlt",
+      "consent": {
+        "label": "Unterschriebene Einwilligung",
+        "value": "PDF"
+      }
+    },
+    "messages": {
+      "title": "Nachrichten",
+      "newCount": "1 neue",
+      "from": "Praxis",
+      "body": "Bitte bringen Sie zur Kontrolle der Einlagen Ihre üblichen Schuhe mit."
+    }
+  },
+  "stats": {
+    "url": "app.medicarepro.fr/statistiques",
+    "title": "Statistiken",
+    "sub": "September 2026 · 2 Praxen",
+    "allPractices": "Alle Praxen",
+    "kpis": {
+      "consultations": {
+        "label": "Konsultationen",
+        "value": "312"
+      },
+      "orthosisPairs": {
+        "label": "Einlagenpaare",
+        "value": "24"
+      },
+      "revenue": {
+        "label": "Umsatz",
+        "value": "14.280 €"
+      },
+      "newPatients": {
+        "label": "Neue Patienten",
+        "value": "38"
+      }
+    },
+    "chartTitle": "Konsultationen pro Monat",
+    "traceTitle": "Rückverfolgung der Einlagen",
+    "vigilance": "Vigilanz",
+    "lots": [
+      {
+        "label": "L-2609-114 · Hr. R.",
+        "status": "Abgegeben"
+      },
+      {
+        "label": "L-2609-108 · Patient C.",
+        "status": "Fertigung"
+      },
+      {
+        "label": "L-2608-097 · Fr. T.",
+        "status": "Kontrolliert"
+      },
+      {
+        "label": "L-2608-091 · Hr. B.",
+        "status": "Kontrolliert"
+      }
+    ]
+  },
+  "chute": {
+    "url": "app.medicarepro.fr/patients/m-l/bilans/chutes",
+    "title": "Sturzrisiko-Befund",
+    "sub": "Hr. L. · 81 J. · Betreuung zu Hause",
+    "highRisk": "Hohes Risiko",
+    "tests": {
+      "title": "Funktionstests",
+      "tug": {
+        "label": "Timed Up and Go",
+        "value": "16,2 s"
+      },
+      "oneLeg": {
+        "label": "Einbeinstand",
+        "value": "3 s"
+      },
+      "chairStand": {
+        "label": "Chair Stand Test (5 Wdh.)",
+        "value": "17,8 s"
+      },
+      "gaitSpeed": {
+        "label": "Ganggeschwindigkeit",
+        "value": "0,7 m/s"
+      }
+    },
+    "risks": {
+      "title": "Risikofaktoren",
+      "count": "5 von 8",
+      "items": [
+        "Sturz im letzten Jahr",
+        "Sturzangst",
+        "Gangstörungen",
+        "Mehr als vier Medikamente",
+        "Ungeeignetes Schuhwerk",
+        "Sehstörungen",
+        "Orthostatische Hypotonie",
+        "Lebt allein"
+      ]
+    },
+    "classification": {
+      "title": "Risikoklassifikation",
+      "auto": "Auto",
+      "value": "Hoch",
+      "desc": "engmaschige Kontrolle",
+      "scale": [
+        "Gering",
+        "Mäßig",
+        "Hoch",
+        "Sehr hoch"
+      ]
+    },
+    "recommendations": {
+      "title": "Empfehlungen",
+      "footwear": {
+        "label": "Schuhe und Einlagen",
+        "value": "anpassen"
+      },
+      "balance": {
+        "label": "Gleichgewichtsübungen",
+        "value": "ausgehändigt"
+      },
+      "review": {
+        "label": "Neubewertung",
+        "value": "in 3 Monaten"
+      }
+    }
+  },
+  "posturo": {
+    "url": "app.medicarepro.fr/patients/m-b/bilans/posturologie",
+    "title": "Haltungsbefund",
+    "sub": "Hr. B. · 34 J. · wiederkehrende Kreuzschmerzen",
+    "saved": "Gespeichert",
+    "frontView": "Frontalansicht",
+    "plumbLine": "Lotlinie",
+    "sensors": [
+      {
+        "label": "Fuß",
+        "status": "Korrigieren"
+      },
+      {
+        "label": "Auge",
+        "status": "Abklären"
+      },
+      {
+        "label": "Kiefergelenk (CMD)",
+        "status": "Normal"
+      },
+      {
+        "label": "Haut, Narben",
+        "status": "Normal"
+      }
+    ],
+    "tests": {
+      "title": "Haltungstests",
+      "romberg": {
+        "label": "Romberg",
+        "value": "Schwanken bei geschlossenen Augen"
+      },
+      "fukuda": {
+        "label": "Fukuda",
+        "value": "Rotation 40° nach rechts"
+      },
+      "convergence": {
+        "label": "Augenkonvergenz",
+        "value": "Insuffizienz links"
+      },
+      "oneLeg": {
+        "label": "Einbeinstand",
+        "value": "12 s · 7 s"
+      }
+    }
+  },
+  "pwa": {
+    "url": "app.medicarepro.fr/tournee",
+    "title": "Hausbesuchstour",
+    "sub": "Donnerstag, 1. Oktober · 4 Patienten",
+    "synced": "Vor 2 s synchronisiert",
+    "visitsTitle": "Heutige Besuche",
+    "visits": [
+      {
+        "who": "Fr. G.",
+        "act": "Fußbehandlung",
+        "status": "Erledigt"
+      },
+      {
+        "who": "Hr. P.",
+        "act": "Behandlung und Fußbefund",
+        "status": "Erledigt"
+      },
+      {
+        "who": "Fr. V.",
+        "act": "Fußbehandlung",
+        "status": "Läuft"
+      },
+      {
+        "who": "Hr. H.",
+        "act": "Einlagenkontrolle",
+        "status": "Geplant"
+      }
+    ],
+    "scans": {
+      "title": "Gescannte Dokumente",
+      "camera": "Kamera",
+      "prescription1": {
+        "label": "Verordnung · Fr. G.",
+        "value": "09:12"
+      },
+      "prescription2": {
+        "label": "Verordnung · Hr. P.",
+        "value": "09:51"
+      }
+    },
+    "webApp": {
+      "title": "Web-App (PWA)",
+      "installedOn": {
+        "label": "Installiert auf",
+        "value": "Tablet"
+      },
+      "backup": {
+        "label": "Backup",
+        "value": "in Echtzeit"
+      }
+    }
+  },
+  "consultation": {
+    "url": "app.medicarepro.fr/patients/mme-d/consultation",
+    "nav": {
+      "dashboard": "Dashboard",
+      "patients": "Patienten",
+      "agenda": "Kalender",
+      "stats": "Statistiken",
+      "accounting": "Buchhaltung",
+      "traceability": "Rückverfolgung",
+      "practice": "Praxis"
+    },
+    "pageTitle": "Patienten",
+    "userInitials": "DC",
+    "title": "Neue Konsultation",
+    "patientInitials": "FD",
+    "patientName": "Fr. D.",
+    "born": "geb. am 12.03.1959",
+    "consent": "Einwilligung unterschrieben am 14.08.2026",
+    "editPatient": "Patient bearbeiten",
+    "types": [
+      "Behandlungen",
+      "Posturo",
+      "Befund + Einl.",
+      "Diabetischer Fuß",
+      "Kinderpodologie",
+      "Eigener Befund"
+    ],
+    "bilansTitle": "Befunde",
+    "bilans": {
+      "common": "Allgemein",
+      "static": "Statisch",
+      "dynamic": "Dynamisch",
+      "trophic": "Trophisch",
+      "vascular": "Vaskulär",
+      "morphological": "Morphologisch",
+      "articular": "Gelenke",
+      "neurological": "Neurologisch",
+      "footwear": "Schuhwerk"
+    },
+    "specificTitle": "Spezifische Befunde",
+    "specific": {
+      "posturology": "Posturologie",
+      "sport": "Sport",
+      "pediatrics": "Pädiatrie"
+    },
+    "clinicalTests": "Klinische Tests",
+    "reasonTitle": "Konsultationsanlass",
+    "trace": {
+      "title": "Rückverfolgung · sterilisierte Charge",
+      "help": "Scannen Sie den QR-Code der Charge, die Konsultation wird automatisch gespeichert.",
+      "scan": "QR-Code scannen",
+      "or": "oder geben Sie das Set-Etikett ein:",
+      "autoclave": "Autoklav",
+      "choose": "Auswählen…",
+      "cycle": "Zyklus-Nr.",
+      "cyclePlaceholder": "z. B. 128",
+      "kitType": "Set-Typ",
+      "kitNumber": "Set-Nr.",
+      "link": "Set verknüpfen"
+    },
+    "dateLabel": "Datum der Konsultation *",
+    "date": "26.09.2026",
+    "firstVisit": "Erstkonsultation",
+    "reasonLabel": "Anlass der Konsultation *",
+    "quickLabel": "Schnellauswahl:",
+    "quick": [
+      "Befund/Einlagen",
+      "Fußbehandlung",
+      "Sonstiges & Versorgung"
+    ],
+    "pain": "Schmerzbewertung",
+    "addPain": "Schmerz hinzufügen"
+  }
+}

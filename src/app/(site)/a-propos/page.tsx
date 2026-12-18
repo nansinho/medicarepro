@@ -13,6 +13,7 @@ import {
 import { getPageSections, pick } from "@/lib/cms/pages";
 import { getTestimonials } from "@/lib/cms/collections";
 import { pageMetadata } from "@/lib/cms/seo";
+import { getUi, lp } from "@/i18n/server";
 import k from "@/components/site/kit.module.css";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -32,14 +33,15 @@ export default async function AProposPage() {
   const reviews = pick(sections, "reviews", "reviews");
   const crossLinks = pick(sections, "cross_links", "cross_links");
   const ctaBand = pick(sections, "cta_band", "cta_band");
+  const ui = getUi();
 
   return (
     <>
       <PageHead
         content={hero}
         crumbs={[
-          { label: "Accueil", href: "/" },
-          { label: "Qui sommes-nous ?", href: "/a-propos" },
+          { label: ui.common.home, href: lp("/") },
+          { label: ui.crumbs["/a-propos"], href: lp("/a-propos") },
         ]}
         variant={5}
         imagePosition={hero.imagePos ?? "center 45%"}
@@ -71,7 +73,7 @@ export default async function AProposPage() {
         {values.teaserHref && (
           <div className={k.row} style={{ justifyContent: "center" }}>
             <Btn href={values.teaserHref} variant="outline" size="lg">
-              Tous les avantages
+              {ui.common.allAdvantages}
             </Btn>
           </div>
         )}
@@ -87,7 +89,7 @@ export default async function AProposPage() {
           title={ctaBand.title}
           lead={ctaBand.text}
           primary={ctaBand.cta}
-          secondary={{ label: "Demander une démo", href: "/contact" }}
+          secondary={{ label: ui.common.requestDemo, href: lp("/contact") }}
         />
         <div style={{ marginTop: 40 }}>
           <LinksRow links={crossLinks.links} />

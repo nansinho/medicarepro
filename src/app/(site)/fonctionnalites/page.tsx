@@ -7,6 +7,7 @@ import type { Accent, ToneWithDark } from "@/lib/cms/sections.schema";
 import { getPageSections, pick } from "@/lib/cms/pages";
 import { getFeatureItems } from "@/lib/cms/collections";
 import { pageMetadata } from "@/lib/cms/seo";
+import { getUi, lp } from "@/i18n/server";
 
 export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/fonctionnalites");
@@ -42,14 +43,15 @@ export default async function FonctionnalitesPage() {
   const cta = pick(sections, "cta", "cta_panel");
 
   const items = showcase.limit ? features.slice(0, showcase.limit) : features;
+  const ui = getUi();
 
   return (
     <>
       <PageHead
         content={hero}
         crumbs={[
-          { label: "Accueil", href: "/" },
-          { label: "Fonctionnalités", href: "/fonctionnalites" },
+          { label: ui.common.home, href: lp("/") },
+          { label: ui.crumbs["/fonctionnalites"], href: lp("/fonctionnalites") },
         ]}
         variant={2}
       />
@@ -71,7 +73,7 @@ export default async function FonctionnalitesPage() {
                 points: feature.points,
                 mockup: feature.mockup,
                 cta: feature.href
-                  ? { label: feature.hrefLabel ?? "En savoir plus", href: feature.href }
+                  ? { label: feature.hrefLabel ?? ui.common.learnMore, href: feature.href }
                   : undefined,
               }}
               reverse={i % 2 === 1}

@@ -12,6 +12,10 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight, Clock, FileText, Grid, Info, Search } from "./icons";
 import type { SearchEntry } from "@/lib/search/buildIndex";
+import type { Locale } from "@/i18n/config";
+import { useLocale, useLp, useUi } from "@/i18n/client";
+import { fmt } from "@/i18n/format";
+import type { Ui } from "@/i18n/ui";
 import styles from "./SearchOverlay.module.css";
 
 /* ============================================================
@@ -24,11 +28,9 @@ import styles from "./SearchOverlay.module.css";
    en localStorage.
    ============================================================ */
 
-const KIND_LABEL: Record<SearchEntry["kind"], string> = {
-  page: "Page",
-  article: "Article",
-  faq: "FAQ",
-};
+/** Étiquette du type de résultat, dans la langue de la page. */
+const kindLabel = (kind: SearchEntry["kind"], ui: Ui) =>
+  kind === "page" ? ui.search.typePage : kind === "article" ? ui.search.typeArticle : "FAQ";
 
 const KIND_ICON: Record<
   SearchEntry["kind"],
@@ -39,14 +41,8 @@ const KIND_ICON: Record<
   faq: Info,
 };
 
-/** Accès rapides affichés tant que le champ est vide. */
-const QUICK_LINKS = [
-  { label: "Fonctionnalités", href: "/fonctionnalites" },
-  { label: "Bilans", href: "/bilans" },
-  { label: "Tarifs", href: "/tarifs" },
-  { label: "Sécurité", href: "/securite" },
-  { label: "Contact", href: "/contact" },
-];
+/** Accès rapides affichés tant que le champ est vide (libellés traduits,
+ *  rangés par adresse française dans ui.search.quickLinks). */
 
 const MAX_RESULTS = 8;
 
@@ -210,10 +206,13 @@ function snippet(entry: IndexedEntry, tokens: string[]): ReactNode {
    Index partagé (préchargeable avant l'ouverture)
    ------------------------------------------------------------ */
 
-let indexPromise: Promise<IndexedEntry[]> | null = null;
+/* Un index par langue : depuis /en, la recherche porte sur les pages anglaises. */
+const indexPromises = new Map<Locale, Promise<IndexedEntry[]>>();
 
-function loadIndex(): Promise<IndexedEntry[]> {
-  indexPromise ??= fetch("/api/search-index")
+function loadIndex(locale: Locale): Promise<IndexedEntry[]> {
+  const cached = indexPromises.get(locale);
+  if (cached) return cached;
+  const promise = fetch(locale === "fr" ? "/api/search-index" : `/api/search-index?lang=${locale}`)
     .then((res) =>
       res.ok ? res.json() : Promise.reject(new Error(String(res.status))),
     )
@@ -230,15 +229,16 @@ function loadIndex(): Promise<IndexedEntry[]> {
       }),
     )
     .catch((err) => {
-      indexPromise = null; // permet de retenter à la prochaine ouverture
+      indexPromises.delete(locale); // permet de retenter à la prochaine ouverture
       throw err;
     });
-  return indexPromise;
+  indexPromises.set(locale, promise);
+  return promise;
 }
 
 /** À appeler au survol/focus de la loupe : zéro latence à l'ouverture. */
-export function prefetchSearchIndex(): void {
-  loadIndex().catch(() => {});
+export function prefetchSearchIndex(locale: Locale): void {
+  loadIndex(locale).catch(() => {});
 }
 
 /* ------------------------------------------------------------
@@ -314,6 +314,9 @@ export default function SearchOverlay({
   onClose: () => void;
 }) {
   const router = useRouter();
+  const locale = useLocale();
+  const ui = useUi();
+  const lp = useLp();
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState<IndexedEntry[] | null>(null);
@@ -344,7 +347,7 @@ export default function SearchOverlay({
   useEffect(() => {
     if (!open || index) return;
     let cancelled = false;
-    loadIndex()
+    loadIndex(locale)
       .then((entries) => {
         if (cancelled) return;
         setIndex(entries);
@@ -354,7 +357,7 @@ export default function SearchOverlay({
     return () => {
       cancelled = true;
     };
-  }, [open, index]);
+  }, [open, index, locale]);
 
   /* Focus, verrou du scroll et fermeture à Échap. */
   useEffect(() => {
@@ -433,7 +436,7 @@ export default function SearchOverlay({
         className={`${styles.sheet} ${open ? styles.open : ""}`}
         role="dialog"
         aria-modal="true"
-        aria-label="Rechercher sur le site"
+        aria-label={ui.search.dialogAria}
       >
         <span className={styles.halo} aria-hidden />
         <div className={`wrap ${styles.inner}`}>
@@ -445,14 +448,14 @@ export default function SearchOverlay({
               ref={inputRef}
               className={styles.input}
               type="text"
-              placeholder="Rechercher une page, un article, une question…"
+              placeholder={ui.search.placeholder}
               value={query}
               onChange={(e) => {
                 setQuery(e.target.value);
                 setActive(0);
               }}
               onKeyDown={onInputKey}
-              aria-label="Rechercher"
+              aria-label={ui.search.inputAria}
             />
             <button className={styles.escBtn} onClick={onClose}>
               Esc
@@ -464,12 +467,12 @@ export default function SearchOverlay({
               {recents.length > 0 && (
                 <div className={styles.recentBlock}>
                   <p className={styles.quickLabel}>
-                    Recherches récentes
+                    {ui.search.recent}
                     <button
                       className={styles.recentClear}
                       onClick={clearRecents}
                     >
-                      Effacer
+                      {ui.search.clear}
                     </button>
                   </p>
                   <div className={styles.quickChips}>
@@ -486,9 +489,9 @@ export default function SearchOverlay({
                   </div>
                 </div>
               )}
-              <p className={styles.quickLabel}>Accès rapide</p>
+              <p className={styles.quickLabel}>{ui.search.quick}</p>
               <div className={styles.quickChips}>
-                {QUICK_LINKS.map((link) => (
+                {Object.entries(ui.search.quickLinks).map(([href, label]) => ({ href: lp(href), label })).map((link) => (
                   <Link
                     key={link.href}
                     href={link.href}
@@ -507,15 +510,15 @@ export default function SearchOverlay({
             <div className={styles.results} ref={listRef}>
               {failed && index === null && (
                 <p className={styles.hint}>
-                  La recherche est momentanément indisponible.
+                  {ui.search.unavailable}
                 </p>
               )}
               {!failed && index === null && (
-                <p className={styles.hint}>Chargement…</p>
+                <p className={styles.hint}>{ui.search.loading}</p>
               )}
               {showEmpty && (
                 <p className={styles.hint}>
-                  Aucun résultat pour «&nbsp;{query.trim()}&nbsp;»
+                  {fmt(ui.search.noResults, { query: query.trim() })}
                 </p>
               )}
               {results.map(({ entry, titleTokens, textTokens }, i) => {
@@ -550,7 +553,7 @@ export default function SearchOverlay({
                     </span>
                     <span className={styles.resultMeta}>
                       <span className={styles.resultKind}>
-                        {KIND_LABEL[entry.kind]}
+                        {kindLabel(entry.kind, ui)}
                       </span>
                       <ArrowRight
                         className={styles.resultArrow}
@@ -567,17 +570,17 @@ export default function SearchOverlay({
           <div className={styles.footer}>
             <span>
               <kbd>↑</kbd>
-              <kbd>↓</kbd> naviguer
+              <kbd>↓</kbd> {ui.search.navigate}
             </span>
             <span>
-              <kbd>Entrée</kbd> ouvrir
+              <kbd>{ui.search.enterKey}</kbd> {ui.search.open}
             </span>
             <span>
-              <kbd>Échap</kbd> fermer
+              <kbd>{ui.search.escKey}</kbd> {ui.search.close}
             </span>
             <span className={styles.footerBrand}>
               <kbd>Ctrl</kbd>
-              <kbd>K</kbd> pour ouvrir la recherche
+              <kbd>K</kbd> {ui.search.shortcut}
             </span>
           </div>
         </div>
