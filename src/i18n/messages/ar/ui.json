@@ -85,7 +85,8 @@
     "citiesHeading": "البرنامج في مدينتكم",
     "cityLink": "برنامج علاج القدم في {city}",
     "legalAria": "معلومات قانونية",
-    "languagesAria": "لغات الموقع"
+    "languagesAria": "لغات الموقع",
+    "cookieSettings": "إدارة ملفات تعريف الارتباط"
   },
   "social": {
     "railAria": "MediCare Pro على شبكات التواصل الاجتماعي",

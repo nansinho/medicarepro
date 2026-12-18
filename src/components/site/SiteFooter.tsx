@@ -13,6 +13,8 @@ import { getUi, lp } from "@/i18n/server";
 import { Icon } from "./icon";
 import { fr } from "./Kit";
 import { LanguageLinks } from "./LanguageSwitcher";
+import CookieSettingsButton from "@/components/analytics/CookieSettingsButton";
+import { measurementId } from "@/components/analytics/config";
 import f from "./footer.module.css";
 
 type FooterSettings = {
@@ -198,6 +200,9 @@ export default function SiteFooter({
                 {l.label}
               </Link>
             ))}
+            {measurementId() && (
+              <CookieSettingsButton label={ui.footer.cookieSettings} className={f.cookieBtn} />
+            )}
           </nav>
           <LanguageLinks className={f.langs} label={ui.footer.languagesAria} />
           <p className={f.credit} style={{ margin: 0 }}>

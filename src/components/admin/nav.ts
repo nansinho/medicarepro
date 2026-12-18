@@ -1,4 +1,6 @@
 import {
+  ChartColumn,
+  SearchCheck,
   Images,
   Layers,
   Mail,
@@ -90,6 +92,18 @@ export const NAV_GROUPS: NavGroup[] = [
     title: "Référencement",
     icon: TrendingUp,
     links: [
+      {
+        href: "/admin/audience",
+        label: "Audience du site",
+        icon: ChartColumn,
+        keywords: "google analytics visiteurs statistiques trafic pays sources",
+      },
+      {
+        href: "/admin/recherche-google",
+        label: "Recherche Google",
+        icon: SearchCheck,
+        keywords: "search console mots-clés positions requêtes sitemap concurrence",
+      },
       {
         href: "/admin/seo",
         label: "Métas et redirections",

@@ -26,8 +26,19 @@ const EnvSchema = z.object({
   ANTHROPIC_API_KEY: z.string().min(1).optional(),
   ANTHROPIC_MODEL: z.string().min(1).optional(),
 
-  /* Google Search Console */
+  /* Google : mesure d'audience et référencement (voir src/lib/google).
+     NEXT_PUBLIC_GA_MEASUREMENT_ID : ID de mesure « G-XXXX » du traceur,
+     figé à la construction. GA_PROPERTY_ID : identifiant numérique de la
+     propriété, pour la page Audience du back office. Le compte de service
+     lit Search Console ET Analytics ; GSC_SERVICE_ACCOUNT_KEY_B64 est
+     l'ancien nom de GOOGLE_SERVICE_ACCOUNT_KEY_B64, toujours accepté.
+     Volontairement SANS format imposé ici : une coquille ferait échouer
+     toute la validation, donc tout le site (cf. PAYMENT_PROVIDER plus bas).
+     Les formats sont contrôlés et signalés par les pages du back office. */
+  NEXT_PUBLIC_GA_MEASUREMENT_ID: z.string().optional(),
+  GA_PROPERTY_ID: z.string().optional(),
   GSC_SITE_URL: z.string().min(1).optional(),
+  GOOGLE_SERVICE_ACCOUNT_KEY_B64: z.string().min(1).optional(),
   GSC_SERVICE_ACCOUNT_KEY_B64: z.string().min(1).optional(),
 
   /* Email transactionnel (formulaire de contact, notifications) */

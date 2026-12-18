@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree, Inter, JetBrains_Mono, Poppins } from "next/font/google";
 import { JSONLD_ORG, JSONLD_SOFTWARE } from "@/data/content/site";
+import Analytics from "@/components/analytics/Analytics";
+import { measurementId } from "@/components/analytics/config";
 import "./globals.css";
 
 const figtree = Figtree({
@@ -103,6 +105,9 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
         />
         {children}
+        {/* Mesure d'audience + bandeau de consentement CNIL. Inactif tant que
+            l'ID de mesure GA4 n'est pas renseigné (figé à la construction). */}
+        <Analytics gaId={measurementId()} />
       </body>
     </html>
   );

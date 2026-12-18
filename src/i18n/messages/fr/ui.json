@@ -85,7 +85,8 @@
     "citiesHeading": "Le logiciel dans votre ville",
     "cityLink": "Logiciel podologue {city}",
     "legalAria": "Informations légales",
-    "languagesAria": "Langues du site"
+    "languagesAria": "Langues du site",
+    "cookieSettings": "Gérer les cookies"
   },
   "social": {
     "railAria": "MediCare Pro sur les réseaux sociaux",

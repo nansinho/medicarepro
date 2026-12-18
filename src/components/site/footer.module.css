@@ -271,6 +271,18 @@
 .legal a {
   color: #b9c7d9;
 }
+/* « Gérer les cookies » : un bouton (il ouvre un panneau, il ne mène
+   nulle part), habillé exactement comme les liens voisins. */
+.cookieBtn {
+  font: inherit;
+  color: #b9c7d9;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.cookieBtn:hover,
+.cookieBtn:focus-visible,
 .legal a:hover,
 .legal a:focus-visible,
 .credit a:hover,
