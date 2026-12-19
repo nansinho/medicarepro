@@ -95,6 +95,7 @@ export const MockupKindSchema = z.enum([
   "portal",
   "stats",
   "consultation",
+  "documents",
 ]);
 export type MockupKindKey = z.infer<typeof MockupKindSchema>;
 

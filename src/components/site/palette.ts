@@ -32,6 +32,7 @@ export const ACCENT_BY_MOCKUP: Record<MockupKindKey, Accent> = {
   portal: "sky",
   pwa: "sky",
   consultation: "blue",
+  documents: "indigo",
 };
 
 /** Ancre de section (menus « Le logiciel ») par écran. */
@@ -44,6 +45,7 @@ export const ANCHOR_BY_MOCKUP: Partial<Record<MockupKindKey, string>> = {
   pwa: "mobile",
   vitale: "carte-vitale",
   ai: "ia",
+  documents: "documents",
   portal: "portail-patient",
   stats: "statistiques",
 };

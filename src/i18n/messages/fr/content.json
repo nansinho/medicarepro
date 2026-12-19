@@ -299,7 +299,8 @@
               "white",
               "soft",
               "white",
-              "soft"
+              "soft",
+              "white"
             ],
             "collection": "features",
             "backgrounds": [
@@ -329,7 +330,7 @@
             "type": "stats_band",
             "stats": [
               {
-                "to": 10,
+                "to": 11,
                 "icon": "Grid",
                 "label": "fonctionnalités majeures incluses",
                 "suffix": ""
@@ -738,7 +739,7 @@
               "Patients, factures, compta et agenda centralisés",
               "Aucune double saisie d'un outil à l'autre",
               "Une seule facture mensuelle, un seul interlocuteur",
-              "10 fonctionnalités majeures incluses"
+              "11 fonctionnalités majeures incluses"
             ],
             "reverse": false
           }
@@ -956,7 +957,7 @@
               {
                 "href": "/fonctionnalites",
                 "icon": "Layers",
-                "stat": "10 fonctionnalités",
+                "stat": "11 fonctionnalités",
                 "text": "Facturation, signature, comptabilité, agenda, bilans et accès sur mobile (PWA) : le détail de tout ce qui est inclus.",
                 "title": "Toutes les fonctionnalités"
               },
@@ -3504,11 +3505,11 @@
         "icon": "Calendar",
         "kicker": "Agenda",
         "title": "Agenda intégré : fini Doctolib à 150 €/mois",
-        "text": "Un agenda pensé pour vos journées de soins et de bilans : prise de rendez-vous en ligne, rappels email et SMS automatiques (J-7, J-2), synchronisation et gestion multi-praticien.",
+        "text": "Un agenda pensé pour vos journées de soins et de bilans : prise de rendez-vous en ligne, rappels email et SMS automatiques (J-7, J-2), synchronisation et gestion multi-praticien. Vous venez de Doctolib, de Maiia ou de Médi+4000 ? Vos patients et vos rendez-vous à venir sont repris à l'arrivée.",
         "points": [
           "Prise de RDV en ligne",
           "Rappels email / SMS (J-7, J-2)",
-          "Moins de rendez-vous manqués",
+          "Reprise depuis Doctolib ou Maiia",
           "Inclus, sans surcoût"
         ],
         "mockup": "agenda"
@@ -3566,10 +3567,10 @@
         "icon": "Star",
         "kicker": "Intelligence artificielle",
         "title": "Comptes-rendus cliniques assistés par IA",
-        "text": "Dictez ou saisissez vos observations (hyperkératose, appui pronateur) et l'IA rédige un compte-rendu clinique clair et structuré en quelques secondes. Vous gardez la main, vous gagnez du temps.",
+        "text": "Dictez ou saisissez vos observations (hyperkératose, appui pronateur) et l'IA rédige un compte-rendu clinique clair et structuré en quelques secondes. Elle lit aussi les captures de vos appareils de mesure (baropodométrie, stabilométrie : Zebris, Kinvent, Win-Pod…) et les range au dossier. Vous gardez la main, vous gagnez du temps.",
         "points": [
           "Rédaction clinique structurée",
-          "Gain de temps à chaque consultation",
+          "Lecture des captures d'appareils de mesure",
           "Vous validez et ajustez",
           "Données de santé protégées"
         ],
@@ -3578,6 +3579,21 @@
       {
         "collection": "features",
         "position": 8,
+        "icon": "FileText",
+        "kicker": "Documents",
+        "title": "Ordonnances, courriers et devis, prêts en un clic",
+        "text": "Rédigez vos ordonnances à partir de vos modèles, laissez l'IA préparer le courrier au médecin à partir de la consultation, faites signer vos devis de semelles orthopédiques au cabinet ou à distance, et remettez à votre patient ses exercices illustrés. Tout est rangé au dossier, et le patient retrouve ordonnances et devis dans son espace.",
+        "points": [
+          "Ordonnances à partir de vos modèles",
+          "Courrier au médecin rédigé par l'IA",
+          "Devis signé au cabinet ou à distance",
+          "Fiches d'exercices illustrées"
+        ],
+        "mockup": "documents"
+      },
+      {
+        "collection": "features",
+        "position": 9,
         "icon": "Users",
         "kicker": "Portail patient",
         "title": "Un espace dédié à vos patients",
@@ -3592,7 +3608,7 @@
       },
       {
         "collection": "features",
-        "position": 9,
+        "position": 10,
         "icon": "Monitor",
         "kicker": "Pilotage",
         "title": "Statistiques, traçabilité & multi-cabinet",

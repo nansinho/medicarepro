@@ -299,7 +299,8 @@
               "white",
               "soft",
               "white",
-              "soft"
+              "soft",
+              "white"
             ],
             "collection": "features",
             "backgrounds": [
@@ -329,7 +330,7 @@
             "type": "stats_band",
             "stats": [
               {
-                "to": 10,
+                "to": 11,
                 "icon": "Grid",
                 "label": "major features included",
                 "suffix": ""
@@ -738,7 +739,7 @@
               "Patients, invoices, accounts and appointments centralised",
               "No double entry from one tool to another",
               "A single monthly invoice, a single point of contact",
-              "10 major features included"
+              "11 major features included"
             ],
             "reverse": false
           }
@@ -956,7 +957,7 @@
               {
                 "href": "/fonctionnalites",
                 "icon": "Layers",
-                "stat": "10 features",
+                "stat": "11 features",
                 "text": "Invoicing, signature, accounting, appointments, assessments and mobile access (PWA): the details of everything included.",
                 "title": "All features"
               },
@@ -3504,11 +3505,11 @@
         "icon": "Calendar",
         "kicker": "Appointments",
         "title": "Built-in appointment book: no more Doctolib at €150/month",
-        "text": "An appointment book designed for your days of treatments and assessments: online booking, automatic email and SMS reminders (7 days and 2 days before), synchronisation and multi-practitioner management.",
+        "text": "An appointment book designed for your days of treatments and assessments: online booking, automatic email and SMS reminders (7 days and 2 days before), synchronisation and multi-practitioner management. Coming from Doctolib, Maiia or Médi+4000? Your patients and upcoming appointments are carried over when you join.",
         "points": [
           "Online booking",
           "Email / SMS reminders (D-7, D-2)",
-          "Fewer missed appointments",
+          "Migration from Doctolib or Maiia",
           "Included, at no extra cost"
         ],
         "mockup": "agenda"
@@ -3566,10 +3567,10 @@
         "icon": "Star",
         "kicker": "Artificial intelligence",
         "title": "AI-assisted clinical reports",
-        "text": "Dictate or type your observations (hyperkeratosis, pronated loading) and the AI writes a clear, structured clinical report in a few seconds. You stay in control, you save time.",
+        "text": "Dictate or type your observations (hyperkeratosis, pronated loading) and the AI writes a clear, structured clinical report in a few seconds. It also reads screenshots from your measuring devices (baropodometry, stabilometry: Zebris, Kinvent, Win-Pod…) and files them in the patient record. You stay in control, you save time.",
         "points": [
           "Structured clinical writing",
-          "Time saved at every consultation",
+          "Reads measuring device screenshots",
           "You approve and adjust",
           "Protected health data"
         ],
@@ -3578,6 +3579,21 @@
       {
         "collection": "features",
         "position": 8,
+        "icon": "FileText",
+        "kicker": "Documents",
+        "title": "Prescriptions, letters and quotes, ready in one click",
+        "text": "Write your prescriptions from your own templates, let the AI draft the letter to the doctor from the consultation, have your custom insole quotes signed in the practice or remotely, and give your patient illustrated exercises. Everything is filed in the patient record, and the patient finds prescriptions and quotes in their own space.",
+        "points": [
+          "Prescriptions from your templates",
+          "Letter to the doctor written by AI",
+          "Quote signed in the practice or remotely",
+          "Illustrated exercise sheets"
+        ],
+        "mockup": "documents"
+      },
+      {
+        "collection": "features",
+        "position": 9,
         "icon": "Users",
         "kicker": "Patient portal",
         "title": "A dedicated space for your patients",
@@ -3592,7 +3608,7 @@
       },
       {
         "collection": "features",
-        "position": 9,
+        "position": 10,
         "icon": "Monitor",
         "kicker": "Management",
         "title": "Statistics, traceability & multi-practice",

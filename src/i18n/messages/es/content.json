@@ -299,7 +299,8 @@
               "white",
               "soft",
               "white",
-              "soft"
+              "soft",
+              "white"
             ],
             "collection": "features",
             "backgrounds": [
@@ -329,7 +330,7 @@
             "type": "stats_band",
             "stats": [
               {
-                "to": 10,
+                "to": 11,
                 "icon": "Grid",
                 "label": "funcionalidades principales incluidas",
                 "suffix": ""
@@ -738,7 +739,7 @@
               "Pacientes, facturas, contabilidad y agenda centralizados",
               "Sin introducir dos veces los datos de una herramienta a otra",
               "Una sola factura mensual, un solo interlocutor",
-              "10 funcionalidades principales incluidas"
+              "11 funcionalidades principales incluidas"
             ],
             "reverse": false
           }
@@ -956,7 +957,7 @@
               {
                 "href": "/fonctionnalites",
                 "icon": "Layers",
-                "stat": "10 funcionalidades",
+                "stat": "11 funcionalidades",
                 "text": "Facturación, firma, contabilidad, agenda, valoraciones y acceso desde el móvil (PWA): todo lo que está incluido, en detalle.",
                 "title": "Todas las funcionalidades"
               },
@@ -3504,11 +3505,11 @@
         "icon": "Calendar",
         "kicker": "Agenda",
         "title": "Agenda integrada: adiós a Doctolib a 150 €/mes",
-        "text": "Una agenda pensada para sus jornadas de tratamientos y valoraciones: citas en línea, recordatorios automáticos por correo electrónico y SMS (7 y 2 días antes), sincronización y gestión de varios profesionales.",
+        "text": "Una agenda pensada para sus jornadas de tratamientos y valoraciones: citas en línea, recordatorios automáticos por correo electrónico y SMS (7 y 2 días antes), sincronización y gestión de varios profesionales. ¿Viene de Doctolib, Maiia o Médi+4000? Sus pacientes y sus próximas citas se recuperan al llegar.",
         "points": [
           "Citas en línea",
           "Recordatorios por correo / SMS (7 y 2 días antes)",
-          "Menos citas perdidas",
+          "Migración desde Doctolib o Maiia",
           "Incluida, sin coste adicional"
         ],
         "mockup": "agenda"
@@ -3566,10 +3567,10 @@
         "icon": "Star",
         "kicker": "Inteligencia artificial",
         "title": "Informes clínicos asistidos por IA",
-        "text": "Dicte o escriba sus observaciones (hiperqueratosis, apoyo pronador) y la IA redacta en pocos segundos un informe clínico claro y estructurado. Usted mantiene el control y gana tiempo.",
+        "text": "Dicte o escriba sus observaciones (hiperqueratosis, apoyo pronador) y la IA redacta en pocos segundos un informe clínico claro y estructurado. También lee las capturas de sus aparatos de medición (baropodometría, estabilometría: Zebris, Kinvent, Win-Pod…) y las guarda en la historia clínica. Usted mantiene el control y gana tiempo.",
         "points": [
           "Redacción clínica estructurada",
-          "Ahorro de tiempo en cada consulta",
+          "Lectura de capturas de aparatos de medición",
           "Usted valida y ajusta",
           "Datos de salud protegidos"
         ],
@@ -3578,6 +3579,21 @@
       {
         "collection": "features",
         "position": 8,
+        "icon": "FileText",
+        "kicker": "Documentos",
+        "title": "Recetas, cartas y presupuestos, listos en un clic",
+        "text": "Redacte sus recetas a partir de sus plantillas, deje que la IA prepare la carta al médico a partir de la consulta, haga firmar sus presupuestos de plantillas ortopédicas en la consulta o a distancia, y entregue a su paciente sus ejercicios ilustrados. Todo queda guardado en la historia clínica, y el paciente encuentra recetas y presupuestos en su propio espacio.",
+        "points": [
+          "Recetas a partir de sus plantillas",
+          "Carta al médico redactada por la IA",
+          "Presupuesto firmado en la consulta o a distancia",
+          "Fichas de ejercicios ilustradas"
+        ],
+        "mockup": "documents"
+      },
+      {
+        "collection": "features",
+        "position": 9,
         "icon": "Users",
         "kicker": "Portal del paciente",
         "title": "Un espacio dedicado a sus pacientes",
@@ -3592,7 +3608,7 @@
       },
       {
         "collection": "features",
-        "position": 9,
+        "position": 10,
         "icon": "Monitor",
         "kicker": "Gestión",
         "title": "Estadísticas, trazabilidad y multiconsulta",
