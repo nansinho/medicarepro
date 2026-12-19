@@ -11,6 +11,7 @@ import {
 import { ConsultationScreen } from "./ScreenConsultation";
 import {
   ChuteScreen,
+  DocumentsScreen,
   PortalScreen,
   PosturoScreen,
   PwaScreen,
@@ -38,6 +39,7 @@ const SCREENS: Record<ScreenKind, () => JSX.Element> = {
   stats: StatsScreen,
   pwa: PwaScreen,
   consultation: ConsultationScreen,
+  documents: DocumentsScreen,
 };
 
 /**

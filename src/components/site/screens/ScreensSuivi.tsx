@@ -151,6 +151,80 @@ export function VitaleScreen() {
   );
 }
 
+/* Documents préparés pendant la consultation : icône et ton de la puce de
+   statut, dans l'ordre de screens.json (documents.rows). */
+const DOCUMENT_ROWS: [string, string][] = [
+  ["file", "ok"],
+  ["msg", ""],
+  ["receipt", "ok"],
+  ["person", "grey"],
+];
+
+export function DocumentsScreen() {
+  const s = getScreens();
+  const t = s.documents;
+  return (
+    <AppWin url={t.url} side={<AppSide on={s.side.items.patients} />}>
+      <AppHead title={t.title} sub={t.sub}>
+        <span className="chip ok">
+          <AppIcon name="check" />
+          {t.ready}
+        </span>
+      </AppHead>
+      <div className="card" style={{ marginBottom: u(8) }}>
+        <table className="tbl">
+          <thead>
+            <tr>
+              <th>{t.columns.document}</th>
+              <th>{t.columns.recipient}</th>
+              <th>{t.columns.status}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {t.rows.map(({ document, recipient, status }, i) => {
+              const [icon, tone] = DOCUMENT_ROWS[i] ?? ["file", ""];
+              return (
+                <tr key={document} className={i === 1 ? "new" : undefined}>
+                  <td>
+                    <span style={{ display: "inline-flex", alignItems: "center", gap: u(7), color: "var(--ink)" }}>
+                      <AppIcon name={icon} style={{ width: u(14), height: u(14), color: "var(--blue-strong)" }} />
+                      {document}
+                    </span>
+                  </td>
+                  <td>{recipient}</td>
+                  <td>
+                    <span className={`chip${tone ? ` ${tone}` : ""}`}>{status}</span>
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <div className="g2">
+        <div className="card">
+          <h5>
+            {t.letter.title} <span className="chip">{t.letter.chip}</span>
+          </h5>
+          <div className="doc-t">{t.letter.greeting}</div>
+          {[94, 86, 62].map((w, i) => (
+            <div key={i} className="doc-l" style={{ width: `${w}%` }} />
+          ))}
+          <p className="muted-l">{t.letter.note}</p>
+        </div>
+        <div className="card">
+          <h5>
+            {t.quote.title} <span className="chip ok">{t.quote.signed}</span>
+          </h5>
+          <Row {...t.quote.item} />
+          <Row {...t.quote.signature} />
+          <Row {...t.quote.storedIn} />
+        </div>
+      </div>
+    </AppWin>
+  );
+}
+
 /* Icône et clé de libellé (screens.json, portal.side.items) de chaque entrée. */
 const PORTAL_SIDE: [string, keyof Screens["portal"]["side"]["items"]][] = [
   ["home", "home"],

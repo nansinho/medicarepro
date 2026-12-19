@@ -785,9 +785,9 @@ if (counts.get("city_nearby") !== cities.length * 5) {
 if (counts.get("pages") !== 11) {
   throw new Error(`pages : ${counts.get("pages")} rows (attendu 11)`);
 }
-if (counts.get("feature_items") !== 13) {
+if (counts.get("feature_items") !== 14) {
   throw new Error(
-    `feature_items : ${counts.get("feature_items")} rows (attendu 13 = 10 features + 3 bilans)`,
+    `feature_items : ${counts.get("feature_items")} rows (attendu 14 = 11 features + 3 bilans)`,
   );
 }
 

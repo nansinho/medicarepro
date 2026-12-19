@@ -782,5 +782,60 @@
     ],
     "pain": "Evaluación del dolor",
     "addPain": "Añadir un dolor"
+  },
+  "documents": {
+    "url": "app.medicarepro.fr/patients/m-l/consultation/documents",
+    "title": "Documentos de la consulta",
+    "sub": "Sr. L. · valoración estática · 12/12/2026",
+    "ready": "4 documentos listos",
+    "columns": {
+      "document": "Documento",
+      "recipient": "Para",
+      "status": "Estado"
+    },
+    "rows": [
+      {
+        "document": "Receta · plantillas",
+        "recipient": "Sr. L.",
+        "status": "En su espacio"
+      },
+      {
+        "document": "Carta de derivación",
+        "recipient": "Dr. M., médico de cabecera",
+        "status": "Redactada por la IA"
+      },
+      {
+        "document": "Presupuesto · 1 par de plantillas",
+        "recipient": "Sr. L.",
+        "status": "Firmado a distancia"
+      },
+      {
+        "document": "Ficha de ejercicios",
+        "recipient": "Sr. L.",
+        "status": "Entregada al paciente"
+      }
+    ],
+    "letter": {
+      "title": "Carta al médico",
+      "chip": "IA",
+      "greeting": "Estimado colega:",
+      "note": "Todos los hallazgos de la valoración, para revisar antes del envío."
+    },
+    "quote": {
+      "title": "Presupuesto",
+      "signed": "Firmado",
+      "item": {
+        "label": "Artículo",
+        "value": "Plantillas ortopédicas"
+      },
+      "signature": {
+        "label": "Firma",
+        "value": "a distancia · 12/12"
+      },
+      "storedIn": {
+        "label": "Guardado en",
+        "value": "historia del Sr. L."
+      }
+    }
   }
 }

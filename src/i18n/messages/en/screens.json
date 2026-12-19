@@ -782,5 +782,60 @@
     ],
     "pain": "Pain assessment",
     "addPain": "Add a pain"
+  },
+  "documents": {
+    "url": "app.medicarepro.fr/patients/m-l/consultation/documents",
+    "title": "Consultation documents",
+    "sub": "Mr L. · static assessment · 12/12/2026",
+    "ready": "4 documents ready",
+    "columns": {
+      "document": "Document",
+      "recipient": "For",
+      "status": "Status"
+    },
+    "rows": [
+      {
+        "document": "Prescription · insoles",
+        "recipient": "Mr L.",
+        "status": "In his space"
+      },
+      {
+        "document": "Referral letter",
+        "recipient": "Dr M., GP",
+        "status": "Written by AI"
+      },
+      {
+        "document": "Quote · 1 pair of insoles",
+        "recipient": "Mr L.",
+        "status": "Signed remotely"
+      },
+      {
+        "document": "Exercise sheet",
+        "recipient": "Mr L.",
+        "status": "Given to patient"
+      }
+    ],
+    "letter": {
+      "title": "Letter to the doctor",
+      "chip": "AI",
+      "greeting": "Dear colleague,",
+      "note": "Every assessment finding included, to review before sending."
+    },
+    "quote": {
+      "title": "Quote",
+      "signed": "Signed",
+      "item": {
+        "label": "Item",
+        "value": "Custom insoles"
+      },
+      "signature": {
+        "label": "Signature",
+        "value": "remote · 12/12"
+      },
+      "storedIn": {
+        "label": "Filed in",
+        "value": "Mr L.'s record"
+      }
+    }
   }
 }

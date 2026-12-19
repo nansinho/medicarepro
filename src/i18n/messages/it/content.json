@@ -299,7 +299,8 @@
               "white",
               "soft",
               "white",
-              "soft"
+              "soft",
+              "white"
             ],
             "collection": "features",
             "backgrounds": [
@@ -329,7 +330,7 @@
             "type": "stats_band",
             "stats": [
               {
-                "to": 10,
+                "to": 11,
                 "icon": "Grid",
                 "label": "funzionalità principali incluse",
                 "suffix": ""
@@ -738,7 +739,7 @@
               "Pazienti, fatture, contabilità e agenda centralizzati",
               "Nessun doppio inserimento da uno strumento all'altro",
               "Una sola fattura mensile, un solo interlocutore",
-              "10 funzionalità principali incluse"
+              "11 funzionalità principali incluse"
             ],
             "reverse": false
           }
@@ -956,7 +957,7 @@
               {
                 "href": "/fonctionnalites",
                 "icon": "Layers",
-                "stat": "10 funzionalità",
+                "stat": "11 funzionalità",
                 "text": "Fatturazione, firma, contabilità, agenda, valutazioni e accesso da mobile (PWA): il dettaglio di tutto ciò che è incluso.",
                 "title": "Tutte le funzionalità"
               },
@@ -3504,11 +3505,11 @@
         "icon": "Calendar",
         "kicker": "Agenda",
         "title": "Agenda integrata: addio a Doctolib a 150 €/mese",
-        "text": "Un'agenda pensata per le tue giornate di trattamenti e valutazioni: prenotazione online, promemoria automatici via email e SMS (7 e 2 giorni prima), sincronizzazione e gestione di più professionisti.",
+        "text": "Un'agenda pensata per le tue giornate di trattamenti e valutazioni: prenotazione online, promemoria automatici via email e SMS (7 e 2 giorni prima), sincronizzazione e gestione di più professionisti. Arrivi da Doctolib, Maiia o Médi+4000? I tuoi pazienti e i prossimi appuntamenti vengono ripresi al tuo arrivo.",
         "points": [
           "Prenotazione online",
           "Promemoria email / SMS (7 e 2 giorni prima)",
-          "Meno appuntamenti mancati",
+          "Migrazione da Doctolib o Maiia",
           "Inclusa, senza costi aggiuntivi"
         ],
         "mockup": "agenda"
@@ -3566,10 +3567,10 @@
         "icon": "Star",
         "kicker": "Intelligenza artificiale",
         "title": "Referti clinici assistiti dall'IA",
-        "text": "Detta o digita le tue osservazioni (ipercheratosi, appoggio pronatore) e l'IA redige in pochi secondi un referto clinico chiaro e strutturato. Il controllo resta a te, e risparmi tempo.",
+        "text": "Detta o digita le tue osservazioni (ipercheratosi, appoggio pronatore) e l'IA redige in pochi secondi un referto clinico chiaro e strutturato. Legge anche le schermate dei tuoi apparecchi di misura (baropodometria, stabilometria: Zebris, Kinvent, Win-Pod…) e le archivia nella cartella del paziente. Il controllo resta a te, e risparmi tempo.",
         "points": [
           "Redazione clinica strutturata",
-          "Tempo risparmiato a ogni visita",
+          "Lettura delle schermate degli apparecchi di misura",
           "Sei tu a convalidare e correggere",
           "Dati sanitari protetti"
         ],
@@ -3578,6 +3579,21 @@
       {
         "collection": "features",
         "position": 8,
+        "icon": "FileText",
+        "kicker": "Documenti",
+        "title": "Prescrizioni, lettere e preventivi, pronti in un clic",
+        "text": "Redigi le tue prescrizioni partendo dai tuoi modelli, lascia che l'IA prepari la lettera al medico a partire dalla visita, fai firmare i preventivi dei plantari ortopedici in studio o a distanza e consegna al paziente i suoi esercizi illustrati. Tutto è archiviato nella cartella, e il paziente ritrova prescrizioni e preventivi nel suo spazio personale.",
+        "points": [
+          "Prescrizioni dai tuoi modelli",
+          "Lettera al medico redatta dall'IA",
+          "Preventivo firmato in studio o a distanza",
+          "Schede di esercizi illustrate"
+        ],
+        "mockup": "documents"
+      },
+      {
+        "collection": "features",
+        "position": 9,
         "icon": "Users",
         "kicker": "Portale paziente",
         "title": "Uno spazio dedicato ai tuoi pazienti",
@@ -3592,7 +3608,7 @@
       },
       {
         "collection": "features",
-        "position": 9,
+        "position": 10,
         "icon": "Monitor",
         "kicker": "Gestione",
         "title": "Statistiche, tracciabilità e più studi",

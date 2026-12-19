@@ -1,7 +1,7 @@
 /**
  * Contenu de la page /fonctionnalites — extraction 1:1 de :
  * src/app/(site)/fonctionnalites/page.tsx + FeaturesHero.tsx.
- * Les 10 sections détaillées viennent de la collection feature_items
+ * Les 11 sections détaillées viennent de la collection feature_items
  * ("features") ; tones/backgrounds reprennent SHOWCASE_TONES/SHOWCASE_BG.
  * Conventions : `\n` = <br />, `**…**` = accent, U+00A0 = &nbsp;.
  */
@@ -43,8 +43,9 @@ export const PAGE_FONCTIONNALITES = {
           "soft", // PWA
           "white", // Vitale
           "soft", // IA
-          "white", // Portail
-          "soft", // Stats
+          "white", // Documents
+          "soft", // Portail
+          "white", // Stats
         ],
       },
     },
@@ -58,7 +59,7 @@ export const PAGE_FONCTIONNALITES = {
         stats: [
           {
             icon: "Grid",
-            to: 10,
+            to: 11,
             suffix: "",
             label: "fonctionnalités majeures incluses",
           },

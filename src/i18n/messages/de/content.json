@@ -299,7 +299,8 @@
               "white",
               "soft",
               "white",
-              "soft"
+              "soft",
+              "white"
             ],
             "collection": "features",
             "backgrounds": [
@@ -329,7 +330,7 @@
             "type": "stats_band",
             "stats": [
               {
-                "to": 10,
+                "to": 11,
                 "icon": "Grid",
                 "label": "wichtige Funktionen inklusive",
                 "suffix": ""
@@ -738,7 +739,7 @@
               "Patienten, Rechnungen, Buchhaltung und Kalender zentral",
               "Keine doppelte Eingabe zwischen Tools",
               "Eine Monatsrechnung, ein Ansprechpartner",
-              "10 wichtige Funktionen inklusive"
+              "11 wichtige Funktionen inklusive"
             ],
             "reverse": false
           }
@@ -956,7 +957,7 @@
               {
                 "href": "/fonctionnalites",
                 "icon": "Layers",
-                "stat": "10 Funktionen",
+                "stat": "11 Funktionen",
                 "text": "Abrechnung, Signatur, Buchhaltung, Terminkalender, Befunde und mobiler Zugriff (PWA): alles, was inklusive ist, im Detail.",
                 "title": "Alle Funktionen"
               },
@@ -3504,11 +3505,11 @@
         "icon": "Calendar",
         "kicker": "Terminkalender",
         "title": "Integrierter Terminkalender: Schluss mit Doctolib für 150 €/Monat",
-        "text": "Ein Terminkalender für Ihre Behandlungs- und Befundtage: Online-Terminbuchung, automatische Erinnerungen per E-Mail und SMS (7 und 2 Tage vorher), Synchronisierung und Verwaltung mehrerer Behandler.",
+        "text": "Ein Terminkalender für Ihre Behandlungs- und Befundtage: Online-Terminbuchung, automatische Erinnerungen per E-Mail und SMS (7 und 2 Tage vorher), Synchronisierung und Verwaltung mehrerer Behandler. Sie kommen von Doctolib, Maiia oder Médi+4000? Ihre Patienten und kommenden Termine werden beim Start übernommen.",
         "points": [
           "Online-Terminbuchung",
           "Erinnerungen per E-Mail / SMS (7 und 2 Tage vorher)",
-          "Weniger verpasste Termine",
+          "Umzug von Doctolib oder Maiia",
           "Inklusive, ohne Aufpreis"
         ],
         "mockup": "agenda"
@@ -3566,10 +3567,10 @@
         "icon": "Star",
         "kicker": "Künstliche Intelligenz",
         "title": "KI-gestützte klinische Berichte",
-        "text": "Diktieren oder tippen Sie Ihre Beobachtungen (Hyperkeratose, pronierte Belastung) und die KI verfasst in Sekunden einen klaren, strukturierten klinischen Bericht. Sie behalten die Kontrolle und sparen Zeit.",
+        "text": "Diktieren oder tippen Sie Ihre Beobachtungen (Hyperkeratose, pronierte Belastung) und die KI verfasst in Sekunden einen klaren, strukturierten klinischen Bericht. Sie liest auch Bildschirmfotos Ihrer Messgeräte (Baropodometrie, Stabilometrie: Zebris, Kinvent, Win-Pod…) und legt sie in der Patientenakte ab. Sie behalten die Kontrolle und sparen Zeit.",
         "points": [
           "Strukturierte klinische Dokumentation",
-          "Zeitersparnis bei jeder Konsultation",
+          "Auswertung von Messgeräte-Bildschirmfotos",
           "Sie prüfen und passen an",
           "Geschützte Gesundheitsdaten"
         ],
@@ -3578,6 +3579,21 @@
       {
         "collection": "features",
         "position": 8,
+        "icon": "FileText",
+        "kicker": "Dokumente",
+        "title": "Verordnungen, Arztbriefe und Kostenvoranschläge mit einem Klick",
+        "text": "Erstellen Sie Verordnungen aus Ihren eigenen Vorlagen, lassen Sie die KI den Arztbrief aus der Konsultation entwerfen, lassen Sie Kostenvoranschläge für orthopädische Einlagen in der Praxis oder aus der Ferne unterschreiben und geben Sie Ihren Patienten bebilderte Übungen mit. Alles liegt in der Patientenakte, und der Patient findet Verordnungen und Kostenvoranschläge in seinem eigenen Bereich.",
+        "points": [
+          "Verordnungen aus Ihren Vorlagen",
+          "Arztbrief von der KI verfasst",
+          "Kostenvoranschlag in der Praxis oder aus der Ferne unterschrieben",
+          "Bebilderte Übungsblätter"
+        ],
+        "mockup": "documents"
+      },
+      {
+        "collection": "features",
+        "position": 9,
         "icon": "Users",
         "kicker": "Patientenportal",
         "title": "Ein eigener Bereich für Ihre Patienten",
@@ -3592,7 +3608,7 @@
       },
       {
         "collection": "features",
-        "position": 9,
+        "position": 10,
         "icon": "Monitor",
         "kicker": "Steuerung",
         "title": "Statistiken, Rückverfolgbarkeit & Mehrpraxis",

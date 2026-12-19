@@ -47,7 +47,7 @@ export const PAGE_AVANTAGES = {
           "Patients, factures, compta et agenda centralisés",
           "Aucune double saisie d'un outil à l'autre",
           "Une seule facture mensuelle, un seul interlocuteur",
-          "10 fonctionnalités majeures incluses",
+          "11 fonctionnalités majeures incluses",
         ],
         mockup: "pwa",
         tone: "soft",
@@ -264,7 +264,7 @@ export const PAGE_AVANTAGES = {
             title: "Toutes les fonctionnalités",
             text: "Facturation, signature, comptabilité, agenda, bilans et accès sur mobile (PWA) : le détail de tout ce qui est inclus.",
             href: "/fonctionnalites",
-            stat: "10 fonctionnalités",
+            stat: "11 fonctionnalités",
           },
           {
             icon: "Calculator",

@@ -476,5 +476,60 @@
     "quick": ["Bilan/orthèses plantaires", "Soins pédicurie", "Autres et appareillage"],
     "pain": "Évaluation de la douleur",
     "addPain": "Ajouter une douleur"
+  },
+  "documents": {
+    "url": "app.medicarepro.fr/patients/m-l/consultation/documents",
+    "title": "Documents de la consultation",
+    "sub": "M. L. · bilan statique · 12/12/2026",
+    "ready": "4 documents prêts",
+    "columns": {
+      "document": "Document",
+      "recipient": "Pour",
+      "status": "Statut"
+    },
+    "rows": [
+      {
+        "document": "Ordonnance · semelles",
+        "recipient": "M. L.",
+        "status": "Dans son espace"
+      },
+      {
+        "document": "Courrier de transmission",
+        "recipient": "Dr M., médecin traitant",
+        "status": "Rédigé par l'IA"
+      },
+      {
+        "document": "Devis · 1 paire de semelles",
+        "recipient": "M. L.",
+        "status": "Signé à distance"
+      },
+      {
+        "document": "Fiche d'exercices",
+        "recipient": "M. L.",
+        "status": "Remise au patient"
+      }
+    ],
+    "letter": {
+      "title": "Courrier au médecin",
+      "chip": "IA",
+      "greeting": "Cher confrère,",
+      "note": "Constatations du bilan reprises une à une, à relire avant l'envoi."
+    },
+    "quote": {
+      "title": "Devis",
+      "signed": "Signé",
+      "item": {
+        "label": "Article",
+        "value": "Semelles orthopédiques"
+      },
+      "signature": {
+        "label": "Signature",
+        "value": "à distance · 12/12"
+      },
+      "storedIn": {
+        "label": "Rangé dans",
+        "value": "dossier de M. L."
+      }
+    }
   }
 }

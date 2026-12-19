@@ -782,5 +782,60 @@
     ],
     "pain": "Schmerzbewertung",
     "addPain": "Schmerz hinzufügen"
+  },
+  "documents": {
+    "url": "app.medicarepro.fr/patients/m-l/consultation/documents",
+    "title": "Dokumente der Konsultation",
+    "sub": "Hr. L. · statischer Befund · 12.12.2026",
+    "ready": "4 Dokumente bereit",
+    "columns": {
+      "document": "Dokument",
+      "recipient": "Für",
+      "status": "Status"
+    },
+    "rows": [
+      {
+        "document": "Verordnung · Einlagen",
+        "recipient": "Hr. L.",
+        "status": "In seinem Bereich"
+      },
+      {
+        "document": "Arztbrief",
+        "recipient": "Dr. M., Hausarzt",
+        "status": "Von der KI verfasst"
+      },
+      {
+        "document": "Kostenvoranschlag · 1 Paar Einlagen",
+        "recipient": "Hr. L.",
+        "status": "Aus der Ferne unterschrieben"
+      },
+      {
+        "document": "Übungsblatt",
+        "recipient": "Hr. L.",
+        "status": "Dem Patienten übergeben"
+      }
+    ],
+    "letter": {
+      "title": "Brief an den Arzt",
+      "chip": "KI",
+      "greeting": "Sehr geehrter Herr Kollege,",
+      "note": "Alle Befunde übernommen, vor dem Versand zu prüfen."
+    },
+    "quote": {
+      "title": "Kostenvoranschlag",
+      "signed": "Unterschrieben",
+      "item": {
+        "label": "Position",
+        "value": "Orthopädische Einlagen"
+      },
+      "signature": {
+        "label": "Unterschrift",
+        "value": "aus der Ferne · 12.12."
+      },
+      "storedIn": {
+        "label": "Abgelegt in",
+        "value": "Akte von Hr. L."
+      }
+    }
   }
 }

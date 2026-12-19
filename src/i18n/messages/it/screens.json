@@ -476,5 +476,60 @@
     "quick": ["Valutazione/ortesi plantari", "Cure podologiche", "Altro e dispositivi"],
     "pain": "Valutazione del dolore",
     "addPain": "Aggiungi un dolore"
+  },
+  "documents": {
+    "url": "app.medicarepro.fr/patients/m-l/consultation/documents",
+    "title": "Documenti della visita",
+    "sub": "Sig. L. · valutazione statica · 12/12/2026",
+    "ready": "4 documenti pronti",
+    "columns": {
+      "document": "Documento",
+      "recipient": "Per",
+      "status": "Stato"
+    },
+    "rows": [
+      {
+        "document": "Prescrizione · plantari",
+        "recipient": "Sig. L.",
+        "status": "Nel suo spazio"
+      },
+      {
+        "document": "Lettera di invio",
+        "recipient": "Dr. M., medico curante",
+        "status": "Redatta dall'IA"
+      },
+      {
+        "document": "Preventivo · 1 paio di plantari",
+        "recipient": "Sig. L.",
+        "status": "Firmato a distanza"
+      },
+      {
+        "document": "Scheda di esercizi",
+        "recipient": "Sig. L.",
+        "status": "Consegnata al paziente"
+      }
+    ],
+    "letter": {
+      "title": "Lettera al medico",
+      "chip": "IA",
+      "greeting": "Gentile collega,",
+      "note": "Tutti i rilievi della valutazione, da rileggere prima dell'invio."
+    },
+    "quote": {
+      "title": "Preventivo",
+      "signed": "Firmato",
+      "item": {
+        "label": "Articolo",
+        "value": "Plantari ortopedici"
+      },
+      "signature": {
+        "label": "Firma",
+        "value": "a distanza · 12/12"
+      },
+      "storedIn": {
+        "label": "Archiviato in",
+        "value": "cartella del Sig. L."
+      }
+    }
   }
 }
