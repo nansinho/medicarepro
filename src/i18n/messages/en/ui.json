@@ -76,7 +76,17 @@
     "messagePlaceholder": "Tell us about your practice…",
     "honeypot": "Do not fill in",
     "sending": "Sending…",
-    "error": "Sending failed. Please try again or write to us directly."
+    "error": "Sending failed. Please try again or write to us directly.",
+    "captcha": {
+      "label": "I am not a robot",
+      "verifying": "Verifying…",
+      "done": "Verification complete",
+      "retry": "Error, click to try again",
+      "aria": "Click to confirm that you are not a robot",
+      "required": "Tick the “I am not a robot” box before sending.",
+      "refused": "The anti-robot check did not go through. Tick the box again, then resend.",
+      "blocked": "The anti-robot check could not load. Reload the page, or write to us directly."
+    }
   },
   "footer": {
     "homeAria": "MediCare Pro, home",

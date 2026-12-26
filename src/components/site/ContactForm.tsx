@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { AlertTriangle, CircleCheck, ShieldCheck } from "@/components/icons";
 import type { SectionContentOf } from "@/lib/cms/sections.schema";
 import { useLocale, useUi } from "@/i18n/client";
+import Captcha, { type EtatCaptcha } from "./Captcha";
 import k from "./kit.module.css";
 import f from "./form.module.css";
 
@@ -18,6 +19,9 @@ export default function ContactForm({ texts }: { texts: FormTexts }) {
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [captcha, setCaptcha] = useState<EtatCaptcha>({ statut: "requis" });
+  /* L'incrémenter remet une case neuve : un jeton ne sert qu'une fois. */
+  const [essai, setEssai] = useState(0);
   const locale = useLocale();
   const ui = useUi();
 
@@ -26,9 +30,18 @@ export default function ContactForm({ texts }: { texts: FormTexts }) {
     if (sending) return;
     const form = e.currentTarget;
     if (!form.reportValidity()) return;
+    if (captcha.statut === "requis") {
+      setError(ui.form.captcha.required);
+      return;
+    }
     setError(null);
     setSending(true);
-    const data = { ...Object.fromEntries(new FormData(form).entries()), langue: locale };
+    const data = {
+      ...Object.fromEntries(new FormData(form).entries()),
+      langue: locale,
+      captcha: captcha.statut === "ok" ? captcha.jeton : "",
+    };
+    let captchaRefuse = false;
     try {
       const res = await fetch("/api/contact", {
         method: "POST",
@@ -36,13 +49,23 @@ export default function ContactForm({ texts }: { texts: FormTexts }) {
         body: JSON.stringify(data),
       });
       if (!res.ok) {
-        const body = (await res.json().catch(() => null)) as { error?: string } | null;
+        const body = (await res.json().catch(() => null)) as {
+          error?: string;
+          code?: string;
+        } | null;
+        captchaRefuse = body?.code === "captcha";
+        if (captchaRefuse) throw new Error(ui.form.captcha.refused);
         /* Les messages de l'API sont en français : ailleurs, le message traduit. */
         throw new Error((locale === "fr" && body?.error) || ui.form.error);
       }
       setSent(true);
     } catch (err) {
-      setError(locale === "fr" && err instanceof Error ? err.message : ui.form.error);
+      /* TypeError = réseau coupé : le message du navigateur n'aide personne. */
+      setError(err instanceof Error && !(err instanceof TypeError) ? err.message : ui.form.error);
+      if (captchaRefuse || captcha.statut === "ok") {
+        setCaptcha({ statut: "requis" });
+        setEssai((n) => n + 1);
+      }
     } finally {
       setSending(false);
     }
@@ -116,6 +139,13 @@ export default function ContactForm({ texts }: { texts: FormTexts }) {
           <input type="checkbox" required />
           <span>{texts.consent}</span>
         </label>
+        <Captcha
+          key={essai}
+          onEtat={(etat) => {
+            setCaptcha(etat);
+            if (etat.statut !== "requis") setError(null);
+          }}
+        />
         {error && (
           <p className={f.error} role="alert">
             <AlertTriangle aria-hidden="true" />

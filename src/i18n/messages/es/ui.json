@@ -76,7 +76,17 @@
     "messagePlaceholder": "Háblenos de su consulta…",
     "honeypot": "No rellenar",
     "sending": "Enviando…",
-    "error": "El envío ha fallado. Inténtelo de nuevo o escríbanos directamente."
+    "error": "El envío ha fallado. Inténtelo de nuevo o escríbanos directamente.",
+    "captcha": {
+      "label": "No soy un robot",
+      "verifying": "Verificando…",
+      "done": "Verificación completada",
+      "retry": "Error, haga clic para reintentar",
+      "aria": "Haga clic para confirmar que no es un robot",
+      "required": "Marque la casilla «No soy un robot» antes de enviar.",
+      "refused": "La verificación antirrobot no se ha completado. Marque de nuevo la casilla y vuelva a enviar.",
+      "blocked": "No se ha podido cargar la verificación antirrobot. Recargue la página o escríbanos directamente."
+    }
   },
   "footer": {
     "homeAria": "MediCare Pro, inicio",

@@ -76,7 +76,17 @@
     "messagePlaceholder": "Erzählen Sie uns von Ihrer Praxis…",
     "honeypot": "Nicht ausfüllen",
     "sending": "Wird gesendet…",
-    "error": "Das Senden ist fehlgeschlagen. Versuchen Sie es erneut oder schreiben Sie uns direkt."
+    "error": "Das Senden ist fehlgeschlagen. Versuchen Sie es erneut oder schreiben Sie uns direkt.",
+    "captcha": {
+      "label": "Ich bin kein Roboter",
+      "verifying": "Wird überprüft…",
+      "done": "Überprüfung erfolgreich",
+      "retry": "Fehler, zum Wiederholen klicken",
+      "aria": "Klicken Sie, um zu bestätigen, dass Sie kein Roboter sind",
+      "required": "Setzen Sie vor dem Senden das Häkchen bei „Ich bin kein Roboter“.",
+      "refused": "Die Roboterprüfung war nicht erfolgreich. Setzen Sie das Häkchen erneut und senden Sie noch einmal.",
+      "blocked": "Die Roboterprüfung konnte nicht geladen werden. Laden Sie die Seite neu oder schreiben Sie uns direkt."
+    }
   },
   "footer": {
     "homeAria": "MediCare Pro, Startseite",

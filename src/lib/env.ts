@@ -265,6 +265,12 @@ const EnvSchema = z.object({
   NEXT_PUBLIC_TURNSTILE_SITE_KEY: z.string().optional(),
   TURNSTILE_SECRET_KEY: z.string().optional(),
 
+  /* Cap (anti-robot du formulaire de démo, voir src/lib/cap.ts). Sans format
+     imposé : une coquille ici ne doit pas mettre tout le site à terre. */
+  CAP_URL: z.string().optional(),
+  CAP_SITE_KEY: z.string().optional(),
+  CAP_SECRET_KEY: z.string().optional(),
+
   /* Nombre de proxys de confiance devant l'app (Traefik/Coolify = 1) */
   TRUSTED_PROXY_HOPS: z.coerce.number().int().min(0).default(1),
 

@@ -76,7 +76,17 @@
     "messagePlaceholder": "Parlaci del tuo studio…",
     "honeypot": "Non compilare",
     "sending": "Invio in corso…",
-    "error": "L'invio non è riuscito. Riprova oppure scrivici direttamente."
+    "error": "L'invio non è riuscito. Riprova oppure scrivici direttamente.",
+    "captcha": {
+      "label": "Non sono un robot",
+      "verifying": "Verifica in corso…",
+      "done": "Verifica completata",
+      "retry": "Errore, clicca per riprovare",
+      "aria": "Clicca per confermare che non sei un robot",
+      "required": "Seleziona la casella «Non sono un robot» prima di inviare.",
+      "refused": "La verifica anti-robot non è riuscita. Seleziona di nuovo la casella e invia ancora.",
+      "blocked": "Impossibile caricare la verifica anti-robot. Ricarica la pagina oppure scrivici direttamente."
+    }
   },
   "footer": {
     "homeAria": "MediCare Pro, home",

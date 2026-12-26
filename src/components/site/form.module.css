@@ -97,6 +97,83 @@
   flex: none;
   accent-color: var(--brand-blue);
 }
+
+/* ---------- Anti-robot (Cap) ----------
+   Le widget vit dans un shadow DOM : il ne s'habille que par ses variables
+   et par ::part(). `.capWait` est la case d'attente, au même gabarit. */
+.cap {
+  display: flex;
+  width: 100%;
+  --cap-widget-width: 100%;
+  --cap-widget-height: 52px;
+  --cap-widget-padding: 14px;
+  --cap-gap: 12px;
+  --cap-border-radius: 8px;
+  --cap-background: #fff;
+  --cap-border-color: #ccd5df;
+  --cap-font: var(--font-body);
+  --cap-focus-ring: var(--brand-blue);
+  /* Colore le lien de crédit « Cap » ; le libellé a sa propre couleur. */
+  --cap-color: var(--site-muted);
+  --cap-checkbox-size: 22px;
+  --cap-checkbox-border-radius: 6px;
+  --cap-checkbox-border: 2px solid #aab6c5;
+  --cap-checkbox-background: #fff;
+  --cap-checkbox-margin: 0;
+  --cap-spinner-color: var(--brand-blue);
+  --cap-spinner-background-color: #e3e9f1;
+  --cap-spinner-thickness: 2;
+  /* Une image ne lit pas les variables CSS : #0e8c81 = --brand-teal-ink. */
+  --cap-checkmark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230e8c81'/%3E%3Cpath d='m7 12.5 3.2 3.2 6.8-7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.cap::part(label) {
+  color: var(--site-ink);
+  font-size: 15px;
+  font-weight: 500;
+}
+.cap::part(label)::before,
+.cap::part(label)::after {
+  display: none;
+}
+.cap:hover {
+  --cap-checkbox-border: 2px solid var(--brand-blue);
+}
+.capOk {
+  --cap-border-color: var(--brand-teal-ink);
+}
+.capWait {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: 52px;
+  padding: 0 14px;
+  border: 1px solid #ccd5df;
+  border-radius: 8px;
+  background: #fff;
+  font: 500 15px/1.2 var(--font-body);
+  color: var(--site-ink);
+  text-align: start;
+  cursor: pointer;
+}
+.capWait i {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #aab6c5;
+  border-radius: 6px;
+  flex: none;
+}
+.capWait:hover i {
+  border-color: var(--brand-blue);
+}
+.capWait:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+.form .capError {
+  margin-top: 10px;
+}
+
 .error {
   display: flex;
   gap: 10px;

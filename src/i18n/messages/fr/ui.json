@@ -76,7 +76,17 @@
     "messagePlaceholder": "Parlez-nous de votre cabinet…",
     "honeypot": "Ne pas remplir",
     "sending": "Envoi en cours…",
-    "error": "L'envoi a échoué. Réessayez ou écrivez-nous directement."
+    "error": "L'envoi a échoué. Réessayez ou écrivez-nous directement.",
+    "captcha": {
+      "label": "Je ne suis pas un robot",
+      "verifying": "Vérification…",
+      "done": "Vérification réussie",
+      "retry": "Erreur, cliquez pour réessayer",
+      "aria": "Cliquez pour confirmer que vous n'êtes pas un robot",
+      "required": "Cochez la case « Je ne suis pas un robot » avant d'envoyer.",
+      "refused": "La vérification anti-robot n'a pas abouti. Cochez à nouveau la case, puis renvoyez.",
+      "blocked": "La vérification anti-robot n'a pas pu se charger. Rechargez la page, ou écrivez-nous directement."
+    }
   },
   "footer": {
     "homeAria": "MediCare Pro, accueil",

@@ -10,12 +10,13 @@ import {
 } from "@/lib/emails/contact-template";
 import { serviceClient } from "@/lib/supabase/service";
 import { clientIpFrom } from "@/lib/http/client-ip";
+import { captchaValide } from "@/lib/cap";
 
 /* ============================================================
    POST /api/contact — réception du formulaire de contact.
-   Valide la demande, applique un rate-limit par IP (si Supabase
-   est configuré), puis envoie un email à CONTACT_TO
-   (contact@medicarepro.fr) depuis SMTP_FROM (noreply@…).
+   Valide la demande, vérifie l'anti-robot (Cap), applique un
+   rate-limit par IP (si Supabase est configuré), puis envoie un
+   email à CONTACT_TO (contact@medicarepro.fr) depuis SMTP_FROM (noreply@…).
    L'email du visiteur est mis en Reply-To pour répondre en un clic.
    Après envoi, la demande est tracée en base (best-effort).
    Toujours dynamique (envoi réseau à chaque requête).
@@ -35,6 +36,8 @@ const ContactSchema = z.object({
   // On l'accepte à la validation, puis on court-circuite l'envoi (ci-dessous)
   // sans rien signaler — inutile d'apprendre au bot que c'est un piège.
   company: z.string().max(200).optional().default(""),
+  // Jeton anti-robot émis par le widget Cap (usage unique).
+  captcha: z.string().max(500).optional().default(""),
   // Langue de la page d'où vient la demande (site traduit).
   langue: z.enum(LOCALES).optional().default("fr"),
 });
@@ -75,6 +78,15 @@ export async function POST(request: NextRequest) {
   // Honeypot rempli → on répond « OK » sans envoyer (on ne signale rien au bot).
   if (parsed.data.company) {
     return Response.json({ ok: true });
+  }
+
+  // Avant le rate-limit : une vérification ratée ne doit pas entamer le quota
+  // d'un visiteur, dont la demande suivante serait alors perdue en silence.
+  if (!(await captchaValide(parsed.data.captcha))) {
+    return Response.json(
+      { error: "La vérification anti-robot n'a pas abouti.", code: "captcha" },
+      { status: 403 },
+    );
   }
 
   const { name, email, tel, praticiens, message, langue } = parsed.data;
