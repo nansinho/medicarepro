@@ -1,9 +1,11 @@
 import { env } from "@/lib/env";
+import { purgerDemandesContact } from "@/lib/contact/retention";
 import { timingSafeEqualString } from "@/lib/crypto";
 import { serviceClient } from "@/lib/supabase/service";
 
 /* ============================================================
-   /api/cron/purge-pending-signups — hygiène RGPD du tunnel.
+   /api/cron/purge-pending-signups — hygiène RGPD du tunnel
+   et du formulaire de démo.
    Verrouillé par job_runs (index unique partiel : un seul run
    'running' par job). Purges, dans l'ordre :
    1. payment_pending > 24 h  → 'abandoned' + secrets effacés ;
@@ -14,7 +16,8 @@ import { serviceClient } from "@/lib/supabase/service";
       pièce comptable ;
    4. provisioned > 90 j → même anonymisation (subscriptions
       porte déjà tout le nécessaire) ;
-   5. ipn_events > 13 mois → DELETE.
+   5. ipn_events > 13 mois → DELETE ;
+   6. demandes de démo sans contact depuis 3 ans → DELETE.
    Auth : Bearer CRON_SECRET (comparaison à temps constant).
    ============================================================ */
 
@@ -38,6 +41,7 @@ type PurgeResult = {
   anonymized_paid: number;
   anonymized_provisioned: number;
   ipn_deleted: number;
+  contacts_deleted: number;
 };
 
 async function handle(request: Request): Promise<Response> {
@@ -78,6 +82,7 @@ async function handle(request: Request): Promise<Response> {
     anonymized_paid: 0,
     anonymized_provisioned: 0,
     ipn_deleted: 0,
+    contacts_deleted: 0,
   };
   let failure: string | null = null;
 
@@ -173,6 +178,9 @@ async function handle(request: Request): Promise<Response> {
       .select("id");
     if (e5) throw new Error(`purge ipn_events : ${e5.message}`);
     result.ipn_deleted = a5?.length ?? 0;
+
+    // 6. Demandes de démo : 3 ans après le dernier contact.
+    result.contacts_deleted = await purgerDemandesContact(supabase, new Date(now));
   } catch (err) {
     failure = (err instanceof Error ? err.message : String(err)).slice(0, 500);
   } finally {
